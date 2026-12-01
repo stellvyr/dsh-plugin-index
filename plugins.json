@@ -57,14 +57,14 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795884656,
+     "publishTimestamp": 1796013146,
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "c62d8ae1ead332ffc8bc0aad7bb41ebbdb7a78e4"
+      "commit": "5d92795af3ffef7714680bd880df7459112c671b"
      },
      "engines": {
-      "dsh": "^0.2.3-alpha.2"
+      "dsh": "^0.2.3-alpha.3"
      }
     }
    ]
@@ -87,11 +87,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795636501,
+     "publishTimestamp": 1796014645,
      "source": {
       "type": "git",
       "url": "https://github.com/QingYunA/answer-me-with-html",
-      "commit": "4ad397361bcb59b0791b84783ed99ef91d4b2f07"
+      "commit": "9efd67cc7cafd1117079a8fba2fbaedfd5377336"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -211,7 +211,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/op7418/dsh-guizang-design",
-      "commit": "e275f1e4d4a81bd4875c251d33c643c242a8a8fd"
+      "commit": "579c8e3441a88765224b0c2bfbaf50cf5614a225"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -357,11 +357,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795751528,
+     "publishTimestamp": 1796010657,
      "source": {
       "type": "git",
       "url": "https://github.com/V1ki/dsh-plugin-subscriptions",
-      "commit": "3381cc1acd9ccf7d1fba7a7a8f2853c747391da0"
+      "commit": "a48f74076eac777257d861a042845e378029ff6a"
      },
      "engines": {
       "dsh": "0.2.3-alpha.2"
@@ -447,7 +447,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795519679,
+     "publishTimestamp": 1795966027,
      "source": {
       "type": "git",
       "url": "https://github.com/Phant0Meow/dsh-meow-memory",
@@ -537,7 +537,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795423629,
+     "publishTimestamp": 1795952020,
      "source": {
       "type": "git",
       "url": "https://github.com/YUsaltyfish/dsh-onebot-qq",
@@ -747,7 +747,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795875792,
+     "publishTimestamp": 1795962347,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
@@ -871,7 +871,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/HsiangNianian/dsh-auto-continue",
-      "commit": "85e5c751c802d4e301a16f6313ba34315a4f7cc5"
+      "commit": "5244f8f801bda86a8d94aa674e871e0bd312546a"
      },
      "engines": {
       "dsh": "0.1.2-rc.1"
@@ -1051,7 +1051,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/LayneChai/superpowers-dsh",
-      "commit": "e7abc2341acee490b114a4f48f89cdac5ffd3558"
+      "commit": "5c57d32ef9b15a2d8256a794c273a10d40503a21"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1227,11 +1227,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795834501,
+     "publishTimestamp": 1795944452,
      "source": {
       "type": "git",
       "url": "https://github.com/2026heshao/dsh-armory",
-      "commit": "2fda0a72143b1be3831c809db4b563ca9ef5a3db"
+      "commit": "3280b45a7cd6ddb1d51504be350cbf80c88372cf"
      },
      "engines": {
       "dsh": ">=0.1.5-rc.1"
@@ -1287,11 +1287,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795903618,
+     "publishTimestamp": 1795990081,
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "e56ae7fdfa4a83ea7669e8ed7d855c295189598c"
+      "commit": "51fa78a49fc9b6441c7bfcb36d1dc8206eea1998"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1570,6 +1570,36 @@
    ]
   },
   {
+   "name": "@titanwings/dsh-automation",
+   "title": {
+    "en": "dsh-automation",
+    "zh": "dsh-automation"
+   },
+   "description": {
+    "en": "DSH 自动化插件：让 Coding 任务按计划在全新 Agent Session 中运行，并由用户或 Agent 创建和管理定时任务。 / Run coding tasks in fresh Agent sessions and manage schedules from DSH Web or an Agent.",
+    "zh": "定时在全新 Agent 会话中自动运行 Coding 任务，支持在网页或通过 Agent 灵活创建和管理计划任务。"
+   },
+   "author": "titanwings",
+   "homepage": "https://github.com/titanwings/dsh-automation",
+   "repository": {
+    "url": "https://github.com/titanwings/dsh-automation"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1788869348,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/titanwings/dsh-automation",
+      "commit": "0d73a4e03639d4f63d0771ae4490e2718b7e7aa0"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@tasihi89/dsh-talk-map",
    "title": {
     "en": "dsh-talk-map",
@@ -1600,28 +1630,28 @@
    ]
   },
   {
-   "name": "@titanwings/dsh-automation",
+   "name": "@luminousyyh/skill-wb-exec",
    "title": {
-    "en": "dsh-automation",
-    "zh": "dsh-automation"
+    "en": "skill-wb-exec",
+    "zh": "skill-wb-exec"
    },
    "description": {
-    "en": "DSH 自动化插件：让 Coding 任务按计划在全新 Agent Session 中运行，并由用户或 Agent 创建和管理定时任务。 / Run coding tasks in fresh Agent sessions and manage schedules from DSH Web or an Agent.",
-    "zh": "定时在全新 Agent 会话中自动运行 Coding 任务，支持在网页或通过 Agent 灵活创建和管理计划任务。"
+    "en": "Delegate bounded coding tasks to a headless WorkBuddy/CodeBuddy CLI agent from DeepSeek Harness — structured result, real diff, path whitelist and worktree isolation.",
+    "zh": "把有限的编码任务交给后台 CLI 代理执行，自动返回结构化结果和真实 diff，省心又安全。"
    },
-   "author": "titanwings",
-   "homepage": "https://github.com/titanwings/dsh-automation",
+   "author": "Luminousyyh",
+   "homepage": "https://github.com/Luminousyyh/skill-wb-exec",
    "repository": {
-    "url": "https://github.com/titanwings/dsh-automation"
+    "url": "https://github.com/Luminousyyh/skill-wb-exec"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1788869348,
+     "publishTimestamp": 1794156537,
      "source": {
       "type": "git",
-      "url": "https://github.com/titanwings/dsh-automation",
-      "commit": "0d73a4e03639d4f63d0771ae4490e2718b7e7aa0"
+      "url": "https://github.com/Luminousyyh/skill-wb-exec",
+      "commit": "f02c7f259bab490722dc2f2adc41481500cfd61d"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1887,11 +1917,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795782722,
+     "publishTimestamp": 1795954573,
      "source": {
       "type": "git",
       "url": "https://github.com/Vncntvx/dsh-zotero",
-      "commit": "5d7c7ac90483f5caa4a75491a5d6798d149b8937"
+      "commit": "36b2f226156b39f0a68ae4f0f10056420303568d"
      },
      "engines": {
       "dsh": ">=0.2.3-alpha.2"
@@ -1930,28 +1960,28 @@
    ]
   },
   {
-   "name": "@luminousyyh/skill-wb-exec",
+   "name": "@yiheng-guo/dsh-boot-animation-pro",
    "title": {
-    "en": "skill-wb-exec",
-    "zh": "skill-wb-exec"
+    "en": "dsh-boot-animation-pro",
+    "zh": "dsh-boot-animation-pro"
    },
    "description": {
-    "en": "Delegate bounded coding tasks to a headless WorkBuddy/CodeBuddy CLI agent from DeepSeek Harness — structured result, real diff, path whitelist and worktree isolation.",
-    "zh": "把有限的编码任务交给后台 CLI 代理执行，自动返回结构化结果和真实 diff，省心又安全。"
+    "en": "DSH 片头开机动画增强版：播放控制、触发规则、会话名单、分时段片头、片库管理、中英双语。A full-frame intro animation for DSH. Fork of NativeDog1/dsh-boot-animation.",
+    "zh": "给 DSH 加开机动画，打开或切换会话时视频铺满窗口播放，还能分时段换片头。"
    },
-   "author": "Luminousyyh",
-   "homepage": "https://github.com/Luminousyyh/skill-wb-exec",
+   "author": "Yiheng-guo",
+   "homepage": "https://github.com/Yiheng-guo/dsh-boot-animation-pro",
    "repository": {
-    "url": "https://github.com/Luminousyyh/skill-wb-exec"
+    "url": "https://github.com/Yiheng-guo/dsh-boot-animation-pro"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1794156537,
+     "publishTimestamp": 1790778084,
      "source": {
       "type": "git",
-      "url": "https://github.com/Luminousyyh/skill-wb-exec",
-      "commit": "f02c7f259bab490722dc2f2adc41481500cfd61d"
+      "url": "https://github.com/Yiheng-guo/dsh-boot-animation-pro",
+      "commit": "0e6a9287fa9c92af569e9f7ad95683a77bf6a1e9"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -2045,36 +2075,6 @@
      },
      "engines": {
       "dsh": "0.1.0-rc.6"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@yiheng-guo/dsh-boot-animation-pro",
-   "title": {
-    "en": "dsh-boot-animation-pro",
-    "zh": "dsh-boot-animation-pro"
-   },
-   "description": {
-    "en": "DSH 片头开机动画增强版：播放控制、触发规则、会话名单、分时段片头、片库管理、中英双语。A full-frame intro animation for DSH. Fork of NativeDog1/dsh-boot-animation.",
-    "zh": "给 DSH 加开机动画，打开或切换会话时视频铺满窗口播放，还能分时段换片头。"
-   },
-   "author": "Yiheng-guo",
-   "homepage": "https://github.com/Yiheng-guo/dsh-boot-animation-pro",
-   "repository": {
-    "url": "https://github.com/Yiheng-guo/dsh-boot-animation-pro"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1790778084,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Yiheng-guo/dsh-boot-animation-pro",
-      "commit": "0e6a9287fa9c92af569e9f7ad95683a77bf6a1e9"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
      }
     }
    ]
