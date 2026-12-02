@@ -57,11 +57,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796013146,
+     "publishTimestamp": 1796101900,
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "5d92795af3ffef7714680bd880df7459112c671b"
+      "commit": "7bfcc8d952b1cadd0ef9ca68cdc901ec4acc6e0c"
      },
      "engines": {
       "dsh": "^0.2.3-alpha.3"
@@ -91,7 +91,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/QingYunA/answer-me-with-html",
-      "commit": "9efd67cc7cafd1117079a8fba2fbaedfd5377336"
+      "commit": "4b65906f31335fd6d55c8811681cd9bd5d53e857"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -117,7 +117,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795429195,
+     "publishTimestamp": 1796098759,
      "source": {
       "type": "git",
       "url": "https://github.com/c1overzz/dsh-bili-scroll",
@@ -160,6 +160,36 @@
    ]
   },
   {
+   "name": "@op7418/dsh-guizang-design",
+   "title": {
+    "en": "dsh-guizang-design",
+    "zh": "dsh-guizang-design"
+   },
+   "description": {
+    "en": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
+    "zh": "把歸藏的内容生产 skill 装进 dsh：网页 PPT、图文卡片、网页排版、去 AI 味，还能学你的写作语气。"
+   },
+   "author": "op7418",
+   "homepage": "https://github.com/op7418/dsh-guizang-design",
+   "repository": {
+    "url": "https://github.com/op7418/dsh-guizang-design"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796016590,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/op7418/dsh-guizang-design",
+      "commit": "579c8e3441a88765224b0c2bfbaf50cf5614a225"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@beiyege-01/dsh-voice-ai-girlfriend",
    "title": {
     "en": "dsh-voice-ai-girlfriend",
@@ -182,36 +212,6 @@
       "type": "git",
       "url": "https://github.com/beiyege-01/dsh-voice-ai-girlfriend",
       "commit": "e0af648479901fa26e80ec35737a3d611db26886"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@op7418/dsh-guizang-design",
-   "title": {
-    "en": "dsh-guizang-design",
-    "zh": "dsh-guizang-design"
-   },
-   "description": {
-    "en": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
-    "zh": "把歸藏的内容生产 skill 装进 dsh：网页 PPT、图文卡片、网页排版、去 AI 味，还能学你的写作语气。"
-   },
-   "author": "op7418",
-   "homepage": "https://github.com/op7418/dsh-guizang-design",
-   "repository": {
-    "url": "https://github.com/op7418/dsh-guizang-design"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1793864688,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/op7418/dsh-guizang-design",
-      "commit": "579c8e3441a88765224b0c2bfbaf50cf5614a225"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -430,36 +430,6 @@
    ]
   },
   {
-   "name": "@phant0meow/dsh-meow-memory",
-   "title": {
-    "en": "dsh-meow-memory",
-    "zh": "dsh-meow-memory"
-   },
-   "description": {
-    "en": "Cross-session memory plugin for DeepSeek Harness: seven-layer SQLite store (soul/user/project/fact/lesson/topic/rules), BM25 retrieval, per-window dream consolidation. 跨会话七层长期记忆插件。",
-    "zh": "给 DeepSeek Harness 加一套跨会话长期记忆，七层分类存进 SQLite，自动检索和整理，聊过的事不再忘。"
-   },
-   "author": "Phant0Meow",
-   "homepage": "https://github.com/Phant0Meow/dsh-meow-memory",
-   "repository": {
-    "url": "https://github.com/Phant0Meow/dsh-meow-memory"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795966027,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Phant0Meow/dsh-meow-memory",
-      "commit": "db18b7cbfcf5c11fd6c01bf2fb8d2880e0d5416a"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@xqpsec/dsh-jailbreak",
    "title": {
     "en": "dsh-jailbreak",
@@ -482,6 +452,36 @@
       "type": "git",
       "url": "https://github.com/xqpsec/dsh-jailbreak",
       "commit": "daca8adabe36b573ab719c4a253ab24aeb61d7c8"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@phant0meow/dsh-meow-memory",
+   "title": {
+    "en": "dsh-meow-memory",
+    "zh": "dsh-meow-memory"
+   },
+   "description": {
+    "en": "Cross-session memory plugin for DeepSeek Harness: seven-layer SQLite store (soul/user/project/fact/lesson/topic/rules), BM25 retrieval, per-window dream consolidation. 跨会话七层长期记忆插件。",
+    "zh": "给 DeepSeek Harness 加一套跨会话长期记忆，七层分类存进 SQLite，自动检索和整理，聊过的事不再忘。"
+   },
+   "author": "Phant0Meow",
+   "homepage": "https://github.com/Phant0Meow/dsh-meow-memory",
+   "repository": {
+    "url": "https://github.com/Phant0Meow/dsh-meow-memory"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1795966027,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Phant0Meow/dsh-meow-memory",
+      "commit": "db18b7cbfcf5c11fd6c01bf2fb8d2880e0d5416a"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -541,7 +541,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/YUsaltyfish/dsh-onebot-qq",
-      "commit": "d5301ac45ffb0fd726a8cc51768a66e68f27f0c1"
+      "commit": "e33a024323a33c7f300a1163d8e543230f84eb19"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -691,7 +691,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-auto-review",
-      "commit": "2555514ab7f6149b3314b0a1ce7d9393f3b8120b"
+      "commit": "c41e808e191137635ed01a65a9deb09977acea62"
      },
      "engines": {
       "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
@@ -747,11 +747,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795962347,
+     "publishTimestamp": 1796058751,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
-      "commit": "40052db3d1561a030868a0b76a5141fb6e445dc5"
+      "commit": "5cfd835d26a29ab53e529e0368af8cf9cb14ac08"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -781,7 +781,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-research-report",
-      "commit": "c8a3aec972df0c7e563ee3f42e42e8941dd702fe"
+      "commit": "9d32365ba998c0f462c06fa7951a66253e7dfe1e"
      },
      "engines": {
       "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
@@ -820,6 +820,36 @@
    ]
   },
   {
+   "name": "@hsiangnianian/dsh-auto-continue",
+   "title": {
+    "en": "dsh-auto-continue",
+    "zh": "dsh-auto-continue"
+   },
+   "description": {
+    "en": "Auto-resumes interrupted DSH Web requests: sends a queued 「继续」 after network/timeout/host-crash failures, with error classification, adaptive backoff, templated continue text and browser notifications; everything configurable from the plugin settings card.",
+    "zh": "网络中断或超时后自动重发「继续」，智能分类错误并自适应等待，让 DeepSeek 网页请求不中断。"
+   },
+   "author": "HsiangNianian",
+   "homepage": "https://www.npmjs.com/package/dsh-client-auto-continue",
+   "repository": {
+    "url": "https://github.com/HsiangNianian/dsh-auto-continue"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796101037,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/HsiangNianian/dsh-auto-continue",
+      "commit": "5244f8f801bda86a8d94aa674e871e0bd312546a"
+     },
+     "engines": {
+      "dsh": "0.1.2-rc.1"
+     }
+    }
+   ]
+  },
+  {
    "name": "@oriliz/dsh-mcp-apps-host",
    "title": {
     "en": "dsh-mcp-apps-host",
@@ -845,36 +875,6 @@
      },
      "engines": {
       "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@hsiangnianian/dsh-auto-continue",
-   "title": {
-    "en": "dsh-auto-continue",
-    "zh": "dsh-auto-continue"
-   },
-   "description": {
-    "en": "Auto-resumes interrupted DSH Web requests: sends a queued 「继续」 after network/timeout/host-crash failures, with error classification, adaptive backoff, templated continue text and browser notifications; everything configurable from the plugin settings card.",
-    "zh": "网络中断或超时后自动重发「继续」，智能分类错误并自适应等待，让 DeepSeek 网页请求不中断。"
-   },
-   "author": "HsiangNianian",
-   "homepage": "https://www.npmjs.com/package/dsh-client-auto-continue",
-   "repository": {
-    "url": "https://github.com/HsiangNianian/dsh-auto-continue"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795685521,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/HsiangNianian/dsh-auto-continue",
-      "commit": "5244f8f801bda86a8d94aa674e871e0bd312546a"
-     },
-     "engines": {
-      "dsh": "0.1.2-rc.1"
      }
     }
    ]
@@ -1047,7 +1047,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1794115164,
+     "publishTimestamp": 1796102269,
      "source": {
       "type": "git",
       "url": "https://github.com/LayneChai/superpowers-dsh",
@@ -1180,6 +1180,36 @@
    ]
   },
   {
+   "name": "@2026heshao/dsh-armory",
+   "title": {
+    "en": "dsh-armory",
+    "zh": "dsh-armory"
+   },
+   "description": {
+    "en": "All-in-one board for DeepSeek Harness: MCP manager + Skills + WorkBuddy experts (attach/switch/detach any time) + tool-usage tailor + three direct markets (WorkBuddy connectors, SkillHub 190k+ skills) with one-click install · DSH 一体化看板：MCP/技能/专家随时挂换/工具账本/三大市场直连安装",
+    "zh": "一个看板管齐 MCP、技能、专家和插件，随时挂载切换，还能逛市场一键装。"
+   },
+   "author": "2026heshao",
+   "homepage": "https://github.com/2026heshao/dsh-armory#readme",
+   "repository": {
+    "url": "https://github.com/2026heshao/dsh-armory"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796037265,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/2026heshao/dsh-armory",
+      "commit": "aef319d2387aeb5dd04c0ec0fdd6b24b4670293c"
+     },
+     "engines": {
+      "dsh": ">=0.1.5-rc.1"
+     }
+    }
+   ]
+  },
+  {
    "name": "@perrylink/dsh-memento",
    "title": {
     "en": "dsh-memento",
@@ -1201,40 +1231,10 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-memento",
-      "commit": "70094e0a6f59cb114cf19df93c9bb8d55b8853d6"
+      "commit": "8fe0c5d33d079e550be64ab3475de4de6f40224a"
      },
      "engines": {
       "dsh": "0.2.2-rc.4"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@2026heshao/dsh-armory",
-   "title": {
-    "en": "dsh-armory",
-    "zh": "dsh-armory"
-   },
-   "description": {
-    "en": "All-in-one board for DeepSeek Harness: MCP manager + Skills + WorkBuddy experts (attach/switch/detach any time) + tool-usage tailor + three direct markets (WorkBuddy connectors, SkillHub 190k+ skills) with one-click install · DSH 一体化看板：MCP/技能/专家随时挂换/工具账本/三大市场直连安装",
-    "zh": "一个看板管齐 MCP、技能、专家和插件，随时挂载切换，还能逛市场一键装。"
-   },
-   "author": "2026heshao",
-   "homepage": "https://github.com/2026heshao/dsh-armory#readme",
-   "repository": {
-    "url": "https://github.com/2026heshao/dsh-armory"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795944452,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/2026heshao/dsh-armory",
-      "commit": "3280b45a7cd6ddb1d51504be350cbf80c88372cf"
-     },
-     "engines": {
-      "dsh": ">=0.1.5-rc.1"
      }
     }
    ]
@@ -1261,40 +1261,10 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-permission-rules",
-      "commit": "a82daa6301885ad5b640afeca5de6a68a6e10c40"
+      "commit": "a12f865c8dd58a9db6e1c0c6e4d729c46327022c"
      },
      "engines": {
       "dsh": ">=0.2.0-0 <0.4.0-0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@noob-stupid/dsh-plugin-gating-hub",
-   "title": {
-    "en": "dsh-plugin-gating-hub",
-    "zh": "dsh-plugin-gating-hub"
-   },
-   "description": {
-    "en": "A plugin manager and GitHub dsh-plugin marketplace for the DSH Web UI.",
-    "zh": "在 DSH Web 界面里管理插件、逛 GitHub 插件市场，还能安全升级和回滚。"
-   },
-   "author": "Noob-stupid",
-   "homepage": "https://github.com/Noob-stupid/dsh-plugin-hub/tree/main/docs",
-   "repository": {
-    "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795990081,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "51fa78a49fc9b6441c7bfcb36d1dc8206eea1998"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -1322,6 +1292,36 @@
       "type": "git",
       "url": "https://github.com/Renzic-Stone/DSH-EasyRewrite",
       "commit": "0fca0d993dd0b883f9aaa80e6cac634dfba20f07"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@noob-stupid/dsh-plugin-gating-hub",
+   "title": {
+    "en": "dsh-plugin-gating-hub",
+    "zh": "dsh-plugin-gating-hub"
+   },
+   "description": {
+    "en": "A plugin manager and GitHub dsh-plugin marketplace for the DSH Web UI.",
+    "zh": "在 DSH Web 界面里管理插件、逛 GitHub 插件市场，还能安全升级和回滚。"
+   },
+   "author": "Noob-stupid",
+   "homepage": "https://github.com/Noob-stupid/dsh-plugin-hub/tree/main/docs",
+   "repository": {
+    "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796103845,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
+      "commit": "a3be2d8a48834460ab65927d9175fab29881b37f"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1407,7 +1407,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1793152278,
+     "publishTimestamp": 1796105903,
      "source": {
       "type": "git",
       "url": "https://github.com/fb0sh/dsh-pentester",
@@ -1501,7 +1501,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/01men/ybkkasi",
-      "commit": "5581591b2cf8b58c6b407733a9bcca1be10fe59f"
+      "commit": "f2866b8b07e89988b0ede720fe5686fda308024f"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1681,7 +1681,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-mcp-panel",
-      "commit": "dd72ed7625215f34180e6dfc8402a668f9a01eea"
+      "commit": "b4a9f627998f8991c3682cbfd8413d16f0bfe710"
      },
      "engines": {
       "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
@@ -1870,6 +1870,36 @@
    ]
   },
   {
+   "name": "@vncntvx/dsh-zotero",
+   "title": {
+    "en": "dsh-zotero",
+    "zh": "dsh-zotero"
+   },
+   "description": {
+    "en": "DeepSeek Harness plugin for Zotero libraries. AI-native research workflows for finding and reading papers in chat, checking source passages in the Literature Trail, and browsing and citing papers in the Literature Panel.",
+    "zh": "将 Zotero 文献管理接入 DeepSeek Harness，方便 AI 助手读取和引用你的文献库。"
+   },
+   "author": "Vncntvx",
+   "homepage": "https://github.com/Vncntvx/dsh-zotero",
+   "repository": {
+    "url": "https://github.com/Vncntvx/dsh-zotero"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796120175,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Vncntvx/dsh-zotero",
+      "commit": "a28ebbfa6237f62bb231857f2e30dfd6617051c2"
+     },
+     "engines": {
+      "dsh": ">=0.2.3-alpha.3"
+     }
+    }
+   ]
+  },
+  {
    "name": "@john-walks-slow/dsh-inject",
    "title": {
     "en": "dsh-inject",
@@ -1900,36 +1930,6 @@
    ]
   },
   {
-   "name": "@vncntvx/dsh-zotero",
-   "title": {
-    "en": "dsh-zotero",
-    "zh": "dsh-zotero"
-   },
-   "description": {
-    "en": "DeepSeek Harness plugin for Zotero libraries. AI-native research workflows for finding and reading papers in chat, checking source passages in the Literature Trail, and browsing and citing papers in the Literature Panel.",
-    "zh": "将 Zotero 文献管理接入 DeepSeek Harness，方便 AI 助手读取和引用你的文献库。"
-   },
-   "author": "Vncntvx",
-   "homepage": "https://github.com/Vncntvx/dsh-zotero",
-   "repository": {
-    "url": "https://github.com/Vncntvx/dsh-zotero"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795954573,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Vncntvx/dsh-zotero",
-      "commit": "36b2f226156b39f0a68ae4f0f10056420303568d"
-     },
-     "engines": {
-      "dsh": ">=0.2.3-alpha.2"
-     }
-    }
-   ]
-  },
-  {
    "name": "@pensivefei/dsh-secure-audit",
    "title": {
     "en": "dsh-secure-audit",
@@ -1955,6 +1955,66 @@
      },
      "engines": {
       "dsh": "0.1.2-rc.1"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@cheshirejcat/blender",
+   "title": {
+    "en": "blender",
+    "zh": "blender"
+   },
+   "description": {
+    "en": "DeepSeek Harness plugin for complete Blender 3D modeling, reconstruction, rendering, validation, and export workflows",
+    "zh": "让 DeepSeek Harness 直接驱动 Blender，搞定 3D 建模、重建、渲染、验证和导出的一站式工作流。"
+   },
+   "author": "CheshireJCat",
+   "homepage": "https://www.npmjs.com/package/dsh-blender",
+   "repository": {
+    "url": "https://github.com/CheshireJCat/blender"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1792824256,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/CheshireJCat/blender",
+      "commit": "1441134b2281bc7c473e95af41fcc5cc6f0757b6"
+     },
+     "engines": {
+      "dsh": "0.1.0-rc.6"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@c3ll256/dsh-toy",
+   "title": {
+    "en": "dsh-toy",
+    "zh": "dsh-toy"
+   },
+   "description": {
+    "en": "Toy Control Protocol for DSH",
+    "zh": "给 DeepSeek Harness 加个玩具控制协议，让你能远程操控和调试插件，玩起来更顺手。"
+   },
+   "author": "c3ll256",
+   "homepage": "https://github.com/c3ll256/dsh-toy",
+   "repository": {
+    "url": "https://github.com/c3ll256/dsh-toy"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1788872757,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/c3ll256/dsh-toy",
+      "commit": "51b582507aa8aad8332e1a5b5a0bc2ae607f4860"
+     },
+     "engines": {
+      "dsh": "^0.1.2-rc.1"
      }
     }
    ]
@@ -2020,66 +2080,6 @@
    ]
   },
   {
-   "name": "@c3ll256/dsh-toy",
-   "title": {
-    "en": "dsh-toy",
-    "zh": "dsh-toy"
-   },
-   "description": {
-    "en": "Toy Control Protocol for DSH",
-    "zh": "给 DeepSeek Harness 加个玩具控制协议，让你能远程操控和调试插件，玩起来更顺手。"
-   },
-   "author": "c3ll256",
-   "homepage": "https://github.com/c3ll256/dsh-toy",
-   "repository": {
-    "url": "https://github.com/c3ll256/dsh-toy"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1788872757,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/c3ll256/dsh-toy",
-      "commit": "51b582507aa8aad8332e1a5b5a0bc2ae607f4860"
-     },
-     "engines": {
-      "dsh": "^0.1.2-rc.1"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@cheshirejcat/blender",
-   "title": {
-    "en": "blender",
-    "zh": "blender"
-   },
-   "description": {
-    "en": "DeepSeek Harness plugin for complete Blender 3D modeling, reconstruction, rendering, validation, and export workflows",
-    "zh": "让 DeepSeek Harness 直接驱动 Blender，搞定 3D 建模、重建、渲染、验证和导出的一站式工作流。"
-   },
-   "author": "CheshireJCat",
-   "homepage": "https://www.npmjs.com/package/dsh-blender",
-   "repository": {
-    "url": "https://github.com/CheshireJCat/blender"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1792824256,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/CheshireJCat/blender",
-      "commit": "1441134b2281bc7c473e95af41fcc5cc6f0757b6"
-     },
-     "engines": {
-      "dsh": "0.1.0-rc.6"
-     }
-    }
-   ]
-  },
-  {
    "name": "@aitabby/dockyard-dsh",
    "title": {
     "en": "dockyard-dsh",
@@ -2135,36 +2135,6 @@
      },
      "engines": {
       "dsh": "0.1.x"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@feibi-mochi/deepseek-harness-control-center",
-   "title": {
-    "en": "deepseek-harness-control-center",
-    "zh": "deepseek-harness-control-center"
-   },
-   "description": {
-    "en": "DeepSeek Harness control center for balance, usage, peak/off-peak pricing, encrypted multi-account switching, health checks, reminders, recharge, and session controls. / 余额、用量、峰谷计费、加密多账户、健康检查、提醒、充值与会话控制",
-    "zh": "一站式管理 DeepSeek 账户：实时监控余额与用量，超支提醒，快捷充值，灵活布局，还能用 AI 助手控制会话。"
-   },
-   "author": "feibi-mochi",
-   "homepage": "https://github.com/feibi-mochi/deepseek-harness-control-center",
-   "repository": {
-    "url": "https://github.com/feibi-mochi/deepseek-harness-control-center"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1788923090,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/feibi-mochi/deepseek-harness-control-center",
-      "commit": "1ec74d2a176072d7dbfdf5cb8bf1e8e9515d9657"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -2260,6 +2230,36 @@
    ]
   },
   {
+   "name": "@feibi-mochi/deepseek-harness-control-center",
+   "title": {
+    "en": "deepseek-harness-control-center",
+    "zh": "deepseek-harness-control-center"
+   },
+   "description": {
+    "en": "DeepSeek Harness control center for balance, usage, peak/off-peak pricing, encrypted multi-account switching, health checks, reminders, recharge, and session controls. / 余额、用量、峰谷计费、加密多账户、健康检查、提醒、充值与会话控制",
+    "zh": "一站式管理 DeepSeek 账户：实时监控余额与用量，超支提醒，快捷充值，灵活布局，还能用 AI 助手控制会话。"
+   },
+   "author": "feibi-mochi",
+   "homepage": "https://github.com/feibi-mochi/deepseek-harness-control-center",
+   "repository": {
+    "url": "https://github.com/feibi-mochi/deepseek-harness-control-center"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1788923090,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/feibi-mochi/deepseek-harness-control-center",
+      "commit": "1ec74d2a176072d7dbfdf5cb8bf1e8e9515d9657"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@perrylink/dsh-plugin-guide",
    "title": {
     "en": "dsh-plugin-guide",
@@ -2281,7 +2281,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-plugin-guide",
-      "commit": "69cd81efffe7f0b14d3dc8dd12bde7e4160d76a1"
+      "commit": "db20b9783552cd7a60f741492814b94479bd79de"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
@@ -2311,7 +2311,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-fund-research",
-      "commit": "dc38e0f4c48eb5a75dacf041ae0a427def7a5573"
+      "commit": "35b5c9abebe02ac3266a7032cdb8570b6d6cfa7d"
      },
      "engines": {
       "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
