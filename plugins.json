@@ -57,11 +57,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796101900,
+     "publishTimestamp": 1796177593,
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "7bfcc8d952b1cadd0ef9ca68cdc901ec4acc6e0c"
+      "commit": "1dc8a63b89367f81e9dbc7937640585fe5bf2f31"
      },
      "engines": {
       "dsh": "^0.2.3-alpha.3"
@@ -87,11 +87,41 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796014645,
+     "publishTimestamp": 1796181237,
      "source": {
       "type": "git",
       "url": "https://github.com/QingYunA/answer-me-with-html",
-      "commit": "4b65906f31335fd6d55c8811681cd9bd5d53e857"
+      "commit": "91bb64b17e570f5a23ee77ea1c0cf46b0b6c6800"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@yexi-by/dsh-unrestricted",
+   "title": {
+    "en": "dsh-unrestricted",
+    "zh": "dsh-unrestricted"
+   },
+   "description": {
+    "en": "DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用",
+    "zh": "给 DSH 加系统提示词破限，放开逆向、安全验证、敏感题材写作等场景的拒答限制。"
+   },
+   "author": "yexi-by",
+   "homepage": "https://github.com/yexi-by/dsh-unrestricted",
+   "repository": {
+    "url": "https://github.com/yexi-by/dsh-unrestricted"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1795841822,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/yexi-by/dsh-unrestricted",
+      "commit": "a4c7c530d83774037f83066e2a4106137aee864d"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -125,36 +155,6 @@
      },
      "engines": {
       "dsh": ">=0.1.7-rc.1"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@yexi-by/dsh-unrestricted",
-   "title": {
-    "en": "dsh-unrestricted",
-    "zh": "dsh-unrestricted"
-   },
-   "description": {
-    "en": "DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用",
-    "zh": "给 DSH 加系统提示词破限，放开逆向、安全验证、敏感题材写作等场景的拒答限制。"
-   },
-   "author": "yexi-by",
-   "homepage": "https://github.com/yexi-by/dsh-unrestricted",
-   "repository": {
-    "url": "https://github.com/yexi-by/dsh-unrestricted"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795841822,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/yexi-by/dsh-unrestricted",
-      "commit": "561a1236ab6ce620b9112ba565943635379d7271"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -361,7 +361,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/V1ki/dsh-plugin-subscriptions",
-      "commit": "a48f74076eac777257d861a042845e378029ff6a"
+      "commit": "25d3715eb25f1d2e4e6535acbde26102ba798051"
      },
      "engines": {
       "dsh": "0.2.3-alpha.2"
@@ -537,7 +537,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795952020,
+     "publishTimestamp": 1796174081,
      "source": {
       "type": "git",
       "url": "https://github.com/YUsaltyfish/dsh-onebot-qq",
@@ -597,7 +597,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1793556512,
+     "publishTimestamp": 1796149850,
      "source": {
       "type": "git",
       "url": "https://github.com/chokwinlee/deepseek-harness-desktop",
@@ -687,7 +687,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795410566,
+     "publishTimestamp": 1796127323,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-auto-review",
@@ -695,6 +695,36 @@
      },
      "engines": {
       "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@larrye135/dsh-flash-presets",
+   "title": {
+    "en": "dsh-flash-presets",
+    "zh": "dsh-flash-presets"
+   },
+   "description": {
+    "en": "降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance",
+    "zh": "在保持 v4.1flash 效果不变的前提下，帮你省下更多 Token，用得更划算。"
+   },
+   "author": "LarryE135",
+   "homepage": "https://github.com/LarryE135/dsh-flash-presets",
+   "repository": {
+    "url": "https://github.com/LarryE135/dsh-flash-presets"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796229527,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/LarryE135/dsh-flash-presets",
+      "commit": "2622c5fd3c236e4e8e6d30bd45020562719e397d"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -730,36 +760,6 @@
    ]
   },
   {
-   "name": "@larrye135/dsh-flash-presets",
-   "title": {
-    "en": "dsh-flash-presets",
-    "zh": "dsh-flash-presets"
-   },
-   "description": {
-    "en": "降低Deepseek v4.1flash的Token消耗/Raising Token efficiency without lossing performance(Works for v4.1flash)",
-    "zh": "在保持 v4.1flash 效果不变的前提下，帮你省下更多 Token，用得更划算。"
-   },
-   "author": "LarryE135",
-   "homepage": "https://github.com/LarryE135/dsh-flash-presets",
-   "repository": {
-    "url": "https://github.com/LarryE135/dsh-flash-presets"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796058751,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/LarryE135/dsh-flash-presets",
-      "commit": "5cfd835d26a29ab53e529e0368af8cf9cb14ac08"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@perrylink/dsh-research-report",
    "title": {
     "en": "dsh-research-report",
@@ -777,14 +777,14 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795517598,
+     "publishTimestamp": 1796129163,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-research-report",
       "commit": "9d32365ba998c0f462c06fa7951a66253e7dfe1e"
      },
      "engines": {
-      "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+      "dsh": ">=0.2.0-0 <0.4.0-0"
      }
     }
    ]
@@ -1197,7 +1197,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796037265,
+     "publishTimestamp": 1796186409,
      "source": {
       "type": "git",
       "url": "https://github.com/2026heshao/dsh-armory",
@@ -1227,14 +1227,14 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795517522,
+     "publishTimestamp": 1796127103,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-memento",
       "commit": "8fe0c5d33d079e550be64ab3475de4de6f40224a"
      },
      "engines": {
-      "dsh": "0.2.2-rc.4"
+      "dsh": ">=0.2.0-0 <0.4.0-0"
      }
     }
    ]
@@ -1257,7 +1257,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795601667,
+     "publishTimestamp": 1796128717,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-permission-rules",
@@ -1317,11 +1317,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796103845,
+     "publishTimestamp": 1796224070,
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "a3be2d8a48834460ab65927d9175fab29881b37f"
+      "commit": "89b9d59869497f173a9e46c2b05c2fd93059ea7b"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1497,7 +1497,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1794969900,
+     "publishTimestamp": 1796140809,
      "source": {
       "type": "git",
       "url": "https://github.com/01men/ybkkasi",
@@ -1677,14 +1677,14 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795519343,
+     "publishTimestamp": 1796128520,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-mcp-panel",
       "commit": "b4a9f627998f8991c3682cbfd8413d16f0bfe710"
      },
      "engines": {
-      "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+      "dsh": ">=0.2.0-0 <0.4.0-0"
      }
     }
    ]
@@ -1840,6 +1840,36 @@
    ]
   },
   {
+   "name": "@vncntvx/dsh-zotero",
+   "title": {
+    "en": "dsh-zotero",
+    "zh": "dsh-zotero"
+   },
+   "description": {
+    "en": "DeepSeek Harness plugin for Zotero libraries. AI-native research workflows for finding and reading papers in chat, checking source passages in the Literature Trail, and browsing and citing papers in the Literature Panel.",
+    "zh": "将 Zotero 文献管理接入 DeepSeek Harness，方便 AI 助手读取和引用你的文献库。"
+   },
+   "author": "Vncntvx",
+   "homepage": "https://github.com/Vncntvx/dsh-zotero",
+   "repository": {
+    "url": "https://github.com/Vncntvx/dsh-zotero"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796207559,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Vncntvx/dsh-zotero",
+      "commit": "2c2e62bdd347a172eac0d6e86f83b13b5a0da9af"
+     },
+     "engines": {
+      "dsh": ">=0.2.3-alpha.3"
+     }
+    }
+   ]
+  },
+  {
    "name": "@unclek/dsh-think-translate",
    "title": {
     "en": "dsh-think-translate",
@@ -1865,36 +1895,6 @@
      },
      "engines": {
       "dsh": ">=0.1.0-rc.6"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@vncntvx/dsh-zotero",
-   "title": {
-    "en": "dsh-zotero",
-    "zh": "dsh-zotero"
-   },
-   "description": {
-    "en": "DeepSeek Harness plugin for Zotero libraries. AI-native research workflows for finding and reading papers in chat, checking source passages in the Literature Trail, and browsing and citing papers in the Literature Panel.",
-    "zh": "将 Zotero 文献管理接入 DeepSeek Harness，方便 AI 助手读取和引用你的文献库。"
-   },
-   "author": "Vncntvx",
-   "homepage": "https://github.com/Vncntvx/dsh-zotero",
-   "repository": {
-    "url": "https://github.com/Vncntvx/dsh-zotero"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796120175,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Vncntvx/dsh-zotero",
-      "commit": "a28ebbfa6237f62bb231857f2e30dfd6617051c2"
-     },
-     "engines": {
-      "dsh": ">=0.2.3-alpha.3"
      }
     }
    ]
@@ -1960,36 +1960,6 @@
    ]
   },
   {
-   "name": "@cheshirejcat/blender",
-   "title": {
-    "en": "blender",
-    "zh": "blender"
-   },
-   "description": {
-    "en": "DeepSeek Harness plugin for complete Blender 3D modeling, reconstruction, rendering, validation, and export workflows",
-    "zh": "让 DeepSeek Harness 直接驱动 Blender，搞定 3D 建模、重建、渲染、验证和导出的一站式工作流。"
-   },
-   "author": "CheshireJCat",
-   "homepage": "https://www.npmjs.com/package/dsh-blender",
-   "repository": {
-    "url": "https://github.com/CheshireJCat/blender"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1792824256,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/CheshireJCat/blender",
-      "commit": "1441134b2281bc7c473e95af41fcc5cc6f0757b6"
-     },
-     "engines": {
-      "dsh": "0.1.0-rc.6"
-     }
-    }
-   ]
-  },
-  {
    "name": "@c3ll256/dsh-toy",
    "title": {
     "en": "dsh-toy",
@@ -2015,6 +1985,36 @@
      },
      "engines": {
       "dsh": "^0.1.2-rc.1"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@cheshirejcat/blender",
+   "title": {
+    "en": "blender",
+    "zh": "blender"
+   },
+   "description": {
+    "en": "DeepSeek Harness plugin for complete Blender 3D modeling, reconstruction, rendering, validation, and export workflows",
+    "zh": "让 DeepSeek Harness 直接驱动 Blender，搞定 3D 建模、重建、渲染、验证和导出的一站式工作流。"
+   },
+   "author": "CheshireJCat",
+   "homepage": "https://www.npmjs.com/package/dsh-blender",
+   "repository": {
+    "url": "https://github.com/CheshireJCat/blender"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1792824256,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/CheshireJCat/blender",
+      "commit": "1441134b2281bc7c473e95af41fcc5cc6f0757b6"
+     },
+     "engines": {
+      "dsh": "0.1.0-rc.6"
      }
     }
    ]
@@ -2170,36 +2170,6 @@
    ]
   },
   {
-   "name": "@masknull/dsh-qoder-connect",
-   "title": {
-    "en": "dsh-qoder-connect",
-    "zh": "dsh-qoder-connect"
-   },
-   "description": {
-    "en": "将 Qoder（国内版/国际版）以 PAT 接入 DeepSeek Harness —— 侧栏额度展示、上下文窗口切换、模型自由开关、每日自动签到。Qoder CN & Global models for DeepSeek Harness via PAT. 支持 DSH 0.2.1-rc.1+。",
-    "zh": "用 PAT 把 Qoder 国内版和国际版模型接进 DSH，双版本独立配置，侧栏看额度，一键切上下文窗口。"
-   },
-   "author": "masknull",
-   "homepage": "https://github.com/masknull/dsh-qoder-connect",
-   "repository": {
-    "url": "https://github.com/masknull/dsh-qoder-connect"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1794223358,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/masknull/dsh-qoder-connect",
-      "commit": "09ce62a2dcb5b8a47f3cdd28f335632b488af194"
-     },
-     "engines": {
-      "dsh": ">=0.2.1-rc.1"
-     }
-    }
-   ]
-  },
-  {
    "name": "@mishibeikejie/zat-dsh-engine",
    "title": {
     "en": "zat-dsh-engine",
@@ -2260,6 +2230,36 @@
    ]
   },
   {
+   "name": "@masknull/dsh-qoder-connect",
+   "title": {
+    "en": "dsh-qoder-connect",
+    "zh": "dsh-qoder-connect"
+   },
+   "description": {
+    "en": "将 Qoder（国内版/国际版）以 PAT 接入 DeepSeek Harness —— 侧栏额度展示、上下文窗口切换、模型自由开关、每日自动签到。Qoder CN & Global models for DeepSeek Harness via PAT. 支持 DSH 0.2.1-rc.1+。",
+    "zh": "用 PAT 把 Qoder 国内版和国际版模型接进 DSH，双版本独立配置，侧栏看额度，一键切上下文窗口。"
+   },
+   "author": "masknull",
+   "homepage": "https://github.com/masknull/dsh-qoder-connect",
+   "repository": {
+    "url": "https://github.com/masknull/dsh-qoder-connect"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1794223358,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/masknull/dsh-qoder-connect",
+      "commit": "09ce62a2dcb5b8a47f3cdd28f335632b488af194"
+     },
+     "engines": {
+      "dsh": ">=0.2.1-rc.1"
+     }
+    }
+   ]
+  },
+  {
    "name": "@perrylink/dsh-plugin-guide",
    "title": {
     "en": "dsh-plugin-guide",
@@ -2277,7 +2277,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795410585,
+     "publishTimestamp": 1796128857,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-plugin-guide",
@@ -2307,7 +2307,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795410573,
+     "publishTimestamp": 1796127994,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-fund-research",
