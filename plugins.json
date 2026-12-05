@@ -27,11 +27,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795255076,
+     "publishTimestamp": 1796384070,
      "source": {
       "type": "git",
       "url": "https://github.com/alchaincyf/nuwa-skill",
-      "commit": "e7d237e475118935ce14ceb9d53f5cae9a5d3acd"
+      "commit": "03081bf8e090319ab871d8289ef09cc12a42a119"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -61,7 +61,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "655b60cc57fde13935ef3bcebc1a8910e0b0cc1f"
+      "commit": "53445526f22081a672f14d570e32fdd10d7fc3b2"
      },
      "engines": {
       "dsh": "^0.2.3-alpha.3"
@@ -87,7 +87,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796302037,
+     "publishTimestamp": 1796387181,
      "source": {
       "type": "git",
       "url": "https://github.com/QingYunA/answer-me-with-html",
@@ -250,36 +250,6 @@
    ]
   },
   {
-   "name": "@seaof0/dsh-redteam-model",
-   "title": {
-    "en": "dsh-redteam-model",
-    "zh": "dsh-redteam-model"
-   },
-   "description": {
-    "en": "基于dsh web实现的多种模式，目的是服务于redteam进行授权的安全研究，覆盖渗透测试、红队评估、代码审计等范围领域，请勿用于非法行为。（允许二开，赋予模块各位自己的业务逻辑，方法论只有自己熟练的才好用，好的方法论=好的生态）",
-    "zh": "给红队和渗透测试提供多种预设工作流，让 AI 按套路干活，省 token 又出活。"
-   },
-   "author": "SeaOf0",
-   "homepage": "https://github.com/SeaOf0/dsh-redteam-model",
-   "repository": {
-    "url": "https://github.com/SeaOf0/dsh-redteam-model"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1793066714,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/SeaOf0/dsh-redteam-model",
-      "commit": "ce24bb25e35df8c8514e00e0d98f1a36d2e2a562"
-     },
-     "engines": {
-      "dsh": "0.2.1-rc.3"
-     }
-    }
-   ]
-  },
-  {
    "name": "@csyangwen/dsh-memory-evolve",
    "title": {
     "en": "dsh-memory-evolve",
@@ -305,6 +275,36 @@
      },
      "engines": {
       "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@seaof0/dsh-redteam-model",
+   "title": {
+    "en": "dsh-redteam-model",
+    "zh": "dsh-redteam-model"
+   },
+   "description": {
+    "en": "基于dsh web实现的多种模式，目的是服务于redteam进行授权的安全研究，覆盖渗透测试、红队评估、代码审计等范围领域，请勿用于非法行为。（允许二开，赋予模块各位自己的业务逻辑，方法论只有自己熟练的才好用，好的方法论=好的生态）",
+    "zh": "给红队和渗透测试提供多种预设工作流，让 AI 按套路干活，省 token 又出活。"
+   },
+   "author": "SeaOf0",
+   "homepage": "https://github.com/SeaOf0/dsh-redteam-model",
+   "repository": {
+    "url": "https://github.com/SeaOf0/dsh-redteam-model"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1793066714,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/SeaOf0/dsh-redteam-model",
+      "commit": "ce24bb25e35df8c8514e00e0d98f1a36d2e2a562"
+     },
+     "engines": {
+      "dsh": "0.2.1-rc.3"
      }
     }
    ]
@@ -361,7 +361,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/XDTrees/dsh-xdpool",
-      "commit": "81cb4e0fa08d4ee46eac9d9308c09a13844cf7ae"
+      "commit": "258792be308105b9b12925fad98e3e569c4c489c"
      },
      "engines": {
       "dsh": "0.1.5-rc.2"
@@ -400,36 +400,6 @@
    ]
   },
   {
-   "name": "@alchaincyf/huashu-excel",
-   "title": {
-    "en": "huashu-excel",
-    "zh": "huashu-excel"
-   },
-   "description": {
-    "en": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。",
-    "zh": "给 AI 一份 Excel，它帮你体检脏表、清洗数据、对账分析，最后交出经得起追问的专业报告。"
-   },
-   "author": "alchaincyf",
-   "homepage": "https://github.com/alchaincyf/huashu-excel",
-   "repository": {
-    "url": "https://github.com/alchaincyf/huashu-excel"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1794727342,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/alchaincyf/huashu-excel",
-      "commit": "edd634185d1f09f299af8b59128fbe85f89d126a"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@dhicoc/dsh-reverse-skill",
    "title": {
     "en": "dsh-reverse-skill",
@@ -455,6 +425,36 @@
      },
      "engines": {
       "dsh": "^0.2.0-rc.2"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@alchaincyf/huashu-excel",
+   "title": {
+    "en": "huashu-excel",
+    "zh": "huashu-excel"
+   },
+   "description": {
+    "en": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。",
+    "zh": "给 AI 一份 Excel，它帮你体检脏表、清洗数据、对账分析，最后交出经得起追问的专业报告。"
+   },
+   "author": "alchaincyf",
+   "homepage": "https://github.com/alchaincyf/huashu-excel",
+   "repository": {
+    "url": "https://github.com/alchaincyf/huashu-excel"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1794727342,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/alchaincyf/huashu-excel",
+      "commit": "fbf50e93592fa773b0002d5e64b5c777e1a887d8"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -507,7 +507,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795966027,
+     "publishTimestamp": 1796405922,
      "source": {
       "type": "git",
       "url": "https://github.com/Phant0Meow/dsh-meow-memory",
@@ -687,11 +687,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796373430,
+     "publishTimestamp": 1796407562,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
-      "commit": "740fd0faae30dcc10cf92c205bea12cef5c510e8"
+      "commit": "4fbd7934443367ee13156ae19d6a749f05401894"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -820,36 +820,6 @@
    ]
   },
   {
-   "name": "@hsiangnianian/dsh-auto-continue",
-   "title": {
-    "en": "dsh-auto-continue",
-    "zh": "dsh-auto-continue"
-   },
-   "description": {
-    "en": "Auto-resumes interrupted DSH Web requests: sends a queued 「继续」 after network/timeout/host-crash failures, with error classification, adaptive backoff, templated continue text and browser notifications; everything configurable from the plugin settings card.",
-    "zh": "网络中断或超时后自动重发「继续」，智能分类错误并自适应等待，让 DeepSeek 网页请求不中断。"
-   },
-   "author": "HsiangNianian",
-   "homepage": "https://www.npmjs.com/package/dsh-client-auto-continue",
-   "repository": {
-    "url": "https://github.com/HsiangNianian/dsh-auto-continue"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796101037,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/HsiangNianian/dsh-auto-continue",
-      "commit": "5244f8f801bda86a8d94aa674e871e0bd312546a"
-     },
-     "engines": {
-      "dsh": "0.1.2-rc.1"
-     }
-    }
-   ]
-  },
-  {
    "name": "@oriliz/dsh-mcp-apps-host",
    "title": {
     "en": "dsh-mcp-apps-host",
@@ -875,6 +845,36 @@
      },
      "engines": {
       "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@hsiangnianian/dsh-auto-continue",
+   "title": {
+    "en": "dsh-auto-continue",
+    "zh": "dsh-auto-continue"
+   },
+   "description": {
+    "en": "Auto-resumes interrupted DSH Web requests: sends a queued 「继续」 after network/timeout/host-crash failures, with error classification, adaptive backoff, templated continue text and browser notifications; everything configurable from the plugin settings card.",
+    "zh": "网络中断或超时后自动重发「继续」，智能分类错误并自适应等待，让 DeepSeek 网页请求不中断。"
+   },
+   "author": "HsiangNianian",
+   "homepage": "https://www.npmjs.com/package/dsh-client-auto-continue",
+   "repository": {
+    "url": "https://github.com/HsiangNianian/dsh-auto-continue"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796101037,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/HsiangNianian/dsh-auto-continue",
+      "commit": "5244f8f801bda86a8d94aa674e871e0bd312546a"
+     },
+     "engines": {
+      "dsh": "0.1.2-rc.1"
      }
     }
    ]
@@ -1201,7 +1201,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/2026heshao/dsh-armory",
-      "commit": "aef319d2387aeb5dd04c0ec0fdd6b24b4670293c"
+      "commit": "32bdcadbb0268dd1ceb4390c3309c1f87e73fe44"
      },
      "engines": {
       "dsh": ">=0.1.5-rc.1"
@@ -1317,11 +1317,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796317988,
+     "publishTimestamp": 1796423216,
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "3fb18439317d812ae01ab20df183e0faf30a45be"
+      "commit": "f321f635b469573eba98d7e2778a64a530aa6563"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1377,7 +1377,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795516530,
+     "publishTimestamp": 1796404111,
      "source": {
       "type": "git",
       "url": "https://github.com/aa2246740/dsh-watcher",
@@ -1407,7 +1407,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796279174,
+     "publishTimestamp": 1796389114,
      "source": {
       "type": "git",
       "url": "https://github.com/fb0sh/dsh-pentester",
@@ -1540,36 +1540,6 @@
    ]
   },
   {
-   "name": "@sanqi-normal/dsh-webui-market-plugin",
-   "title": {
-    "en": "dsh-webui-market-plugin",
-    "zh": "dsh-webui-market-plugin"
-   },
-   "description": {
-    "en": "dsh Web GUI 社区插件市场：浏览 awesome-dsh-plugin.com 插件目录，一键安装/卸载到 profile。Community plugin market for the DeepSeek Harness (dsh) web GUI: browse, install and uninstall plugins into a profile.",
-    "zh": "在 dsh Web 界面里直接逛社区插件市场，看中哪个一键装进 profile，不想要了也能随手卸掉。"
-   },
-   "author": "Sanqi-normal",
-   "homepage": "https://github.com/Sanqi-normal/dsh-webui-market-plugin",
-   "repository": {
-    "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1787376980,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin",
-      "commit": "f0cfc501a9e66b3c77da37e346d311d092cb1e41"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@deiael/dsh-live-vibecoding",
    "title": {
     "en": "dsh-live-vibeCoding",
@@ -1595,6 +1565,36 @@
      },
      "engines": {
       "dsh": "0.2.0-rc.2"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@sanqi-normal/dsh-webui-market-plugin",
+   "title": {
+    "en": "dsh-webui-market-plugin",
+    "zh": "dsh-webui-market-plugin"
+   },
+   "description": {
+    "en": "dsh Web GUI 社区插件市场：浏览 awesome-dsh-plugin.com 插件目录，一键安装/卸载到 profile。Community plugin market for the DeepSeek Harness (dsh) web GUI: browse, install and uninstall plugins into a profile.",
+    "zh": "在 dsh Web 界面里直接逛社区插件市场，看中哪个一键装进 profile，不想要了也能随手卸掉。"
+   },
+   "author": "Sanqi-normal",
+   "homepage": "https://github.com/Sanqi-normal/dsh-webui-market-plugin",
+   "repository": {
+    "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1787376980,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin",
+      "commit": "f0cfc501a9e66b3c77da37e346d311d092cb1e41"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -1831,40 +1831,10 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Vncntvx/dsh-zotero",
-      "commit": "2c2e62bdd347a172eac0d6e86f83b13b5a0da9af"
+      "commit": "59ae72ef98f09115840a8aed36eaf717d6bea8b1"
      },
      "engines": {
       "dsh": ">=0.2.3-alpha.3"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@yj-liuzepeng/dsh-project-brain",
-   "title": {
-    "en": "dsh-project-brain",
-    "zh": "dsh-project-brain"
-   },
-   "description": {
-    "en": "Persistent project intelligence and memory plugin for DSH: architecture analysis, cross-session context, TODOs, and optional hybrid retrieval",
-    "zh": "给 DeepSeek Harness 装上项目大脑，跨会话记住架构、待办和上下文，随时检索项目情报。"
-   },
-   "author": "yj-liuzepeng",
-   "homepage": "https://github.com/yj-liuzepeng/dsh-project-brain",
-   "repository": {
-    "url": "https://github.com/yj-liuzepeng/dsh-project-brain"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1791449413,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/yj-liuzepeng/dsh-project-brain",
-      "commit": "978c2b6938f44e45ddd30a6bfbd45c6bec951cea"
-     },
-     "engines": {
-      "dsh": "^0.1.0-rc.2"
      }
     }
    ]
@@ -1895,6 +1865,36 @@
      },
      "engines": {
       "dsh": "0.1.0-rc.7"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@yj-liuzepeng/dsh-project-brain",
+   "title": {
+    "en": "dsh-project-brain",
+    "zh": "dsh-project-brain"
+   },
+   "description": {
+    "en": "Persistent project intelligence and memory plugin for DSH: architecture analysis, cross-session context, TODOs, and optional hybrid retrieval",
+    "zh": "给 DeepSeek Harness 装上项目大脑，跨会话记住架构、待办和上下文，随时检索项目情报。"
+   },
+   "author": "yj-liuzepeng",
+   "homepage": "https://github.com/yj-liuzepeng/dsh-project-brain",
+   "repository": {
+    "url": "https://github.com/yj-liuzepeng/dsh-project-brain"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1791449413,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/yj-liuzepeng/dsh-project-brain",
+      "commit": "978c2b6938f44e45ddd30a6bfbd45c6bec951cea"
+     },
+     "engines": {
+      "dsh": "^0.1.0-rc.2"
      }
     }
    ]
@@ -2110,6 +2110,36 @@
    ]
   },
   {
+   "name": "@aitabby/dockyard-dsh",
+   "title": {
+    "en": "dockyard-dsh",
+    "zh": "dockyard-dsh"
+   },
+   "description": {
+    "en": "A native account-pool and provider plugin for DeepSeek Harness — Codex, Antigravity, Grok, Claude, Cursor, WorkBuddy, Command Code, Hermes and OpenRouter Free, on macOS and Windows.dsh-plugin",
+    "zh": "macOS 专属账号池与原生登录插件，帮你轻松管理多个 DeepSeek Harness 账号，自动切换免折腾。"
+   },
+   "author": "AITabby",
+   "homepage": "https://github.com/AITabby/dockyard-dsh",
+   "repository": {
+    "url": "https://github.com/AITabby/dockyard-dsh"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796411632,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/AITabby/dockyard-dsh",
+      "commit": "c008ae68cf06f934674a285022d8fcd02acdb3d0"
+     },
+     "engines": {
+      "dsh": ">=0.1.7-alpha.2"
+     }
+    }
+   ]
+  },
+  {
    "name": "@wm-coder/custom-first-control-prompt",
    "title": {
     "en": "custom-first-control-prompt",
@@ -2135,36 +2165,6 @@
      },
      "engines": {
       "dsh": "0.1.x"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@aitabby/dockyard-dsh",
-   "title": {
-    "en": "dockyard-dsh",
-    "zh": "dockyard-dsh"
-   },
-   "description": {
-    "en": "A native account-pool and provider plugin for DeepSeek Harness — Codex, Antigravity, Grok, Claude, Cursor, WorkBuddy, Command Code, Hermes and OpenRouter Free, on macOS and Windows.dsh-plugin",
-    "zh": "macOS 专属账号池与原生登录插件，帮你轻松管理多个 DeepSeek Harness 账号，自动切换免折腾。"
-   },
-   "author": "AITabby",
-   "homepage": "https://github.com/AITabby/dockyard-dsh",
-   "repository": {
-    "url": "https://github.com/AITabby/dockyard-dsh"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795719445,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/AITabby/dockyard-dsh",
-      "commit": "c008ae68cf06f934674a285022d8fcd02acdb3d0"
-     },
-     "engines": {
-      "dsh": ">=0.1.7-alpha.2"
      }
     }
    ]
