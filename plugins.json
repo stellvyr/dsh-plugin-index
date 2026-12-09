@@ -27,7 +27,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796461170,
+     "publishTimestamp": 1796702199,
      "source": {
       "type": "git",
       "url": "https://github.com/alchaincyf/nuwa-skill",
@@ -57,11 +57,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796644134,
+     "publishTimestamp": 1796733467,
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "627547245777692b07f261bb48df96b1909081fb"
+      "commit": "6cd4aa7798ce3dcdf3c2d36e1f42e94292574828"
      },
      "engines": {
       "dsh": "^0.2.3-alpha.4"
@@ -87,11 +87,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796387181,
+     "publishTimestamp": 1796737808,
      "source": {
       "type": "git",
       "url": "https://github.com/QingYunA/answer-me-with-html",
-      "commit": "dd02b7a5bdb11f8a4fdcb611b20f81f85fb15697"
+      "commit": "973a53f189ef814bb7283583368711b9de8fe6b6"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -220,36 +220,6 @@
    ]
   },
   {
-   "name": "@keli-wen/agy-staff",
-   "title": {
-    "en": "agy-staff",
-    "zh": "agy-staff"
-   },
-   "description": {
-    "en": "Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and DeepSeek Harness.",
-    "zh": "把 Google Antigravity CLI 当作 Gemini 小助手雇进来，给 Claude Code、Codex 和 DSH 加个能干活的多 Agent 搭档。"
-   },
-   "author": "keli-wen",
-   "homepage": "https://github.com/keli-wen/agy-staff",
-   "repository": {
-    "url": "https://github.com/keli-wen/agy-staff"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796313229,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/keli-wen/agy-staff",
-      "commit": "add605357340e0686a10c2e1549e2ac462153268"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@csyangwen/dsh-memory-evolve",
    "title": {
     "en": "dsh-memory-evolve",
@@ -310,31 +280,31 @@
    ]
   },
   {
-   "name": "@adoresever/graph-memory",
+   "name": "@keli-wen/agy-staff",
    "title": {
-    "en": "graph-memory",
-    "zh": "graph-memory"
+    "en": "agy-staff",
+    "zh": "agy-staff"
    },
    "description": {
-    "en": "Deepseek Harness、Openclaw知识图谱记忆插件。2026年4月受邀发布在清华大学讨论会。Knowledge Graph + Memory；Knowledge Graph Context Engine for OpenClaw — extracts structured triples from conversations, compresses context 75%, enables cross-session experience reuse",
-    "zh": "把对话变成知识图谱，压缩上下文75%，让AI跨会话记住经验，越用越聪明。"
+    "en": "Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and DeepSeek Harness.",
+    "zh": "把 Google Antigravity CLI 当作 Gemini 小助手雇进来，给 Claude Code、Codex 和 DSH 加个能干活的多 Agent 搭档。"
    },
-   "author": "adoresever",
-   "homepage": "https://github.com/adoresever/graph-memory",
+   "author": "keli-wen",
+   "homepage": "https://github.com/keli-wen/agy-staff",
    "repository": {
-    "url": "https://github.com/adoresever/graph-memory"
+    "url": "https://github.com/keli-wen/agy-staff"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1790815549,
+     "publishTimestamp": 1796313229,
      "source": {
       "type": "git",
-      "url": "https://github.com/adoresever/graph-memory",
-      "commit": "5841b1987c3967998818764c9d4238add5f3aa7c"
+      "url": "https://github.com/keli-wen/agy-staff",
+      "commit": "add605357340e0686a10c2e1549e2ac462153268"
      },
      "engines": {
-      "dsh": ">=0.1.0-rc.5"
+      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -365,6 +335,36 @@
      },
      "engines": {
       "dsh": "0.1.5-rc.2"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@adoresever/graph-memory",
+   "title": {
+    "en": "graph-memory",
+    "zh": "graph-memory"
+   },
+   "description": {
+    "en": "Deepseek Harness、Openclaw知识图谱记忆插件。2026年4月受邀发布在清华大学讨论会。Knowledge Graph + Memory；Knowledge Graph Context Engine for OpenClaw — extracts structured triples from conversations, compresses context 75%, enables cross-session experience reuse",
+    "zh": "把对话变成知识图谱，压缩上下文75%，让AI跨会话记住经验，越用越聪明。"
+   },
+   "author": "adoresever",
+   "homepage": "https://github.com/adoresever/graph-memory",
+   "repository": {
+    "url": "https://github.com/adoresever/graph-memory"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1790815549,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/adoresever/graph-memory",
+      "commit": "5841b1987c3967998818764c9d4238add5f3aa7c"
+     },
+     "engines": {
+      "dsh": ">=0.1.0-rc.5"
      }
     }
    ]
@@ -447,7 +447,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796461182,
+     "publishTimestamp": 1796702306,
      "source": {
       "type": "git",
       "url": "https://github.com/alchaincyf/huashu-excel",
@@ -567,11 +567,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1794837119,
+     "publishTimestamp": 1796729187,
      "source": {
       "type": "git",
       "url": "https://github.com/Fishquito7/dsh-skill-mcp-panel",
-      "commit": "8797c338e4d41acce6d097a5ba26f1a2f0bbf5f5"
+      "commit": "9f24d6e8199771cfac614e51c2a502618e76b05d"
      },
      "engines": {
       "dsh": "^0.2.2-rc.1"
@@ -597,11 +597,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796654165,
+     "publishTimestamp": 1796749021,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
-      "commit": "ddf7dced0a5a145f6a505f25d50175b929fc6b96"
+      "commit": "bd8eee07843d63cc9f294e808aa2ad360e404c9f"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -820,36 +820,6 @@
    ]
   },
   {
-   "name": "@oriliz/dsh-mcp-apps-host",
-   "title": {
-    "en": "dsh-mcp-apps-host",
-    "zh": "dsh-mcp-apps-host"
-   },
-   "description": {
-    "en": "MCP Apps Host plugin for DeepSeek Harness: renders interactive HTML cards from MCP _meta.ui in sandboxed iframes, bridges postMessage to MCP tools/call and resources/read",
-    "zh": "在沙箱中渲染MCP应用卡片，通过消息桥接调用工具和读取资源，让交互界面更安全灵活。"
-   },
-   "author": "oriliz",
-   "homepage": "https://github.com/oriliz/dsh-mcp-apps-host",
-   "repository": {
-    "url": "https://github.com/oriliz/dsh-mcp-apps-host"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1794935207,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/oriliz/dsh-mcp-apps-host",
-      "commit": "dbae84d859c4a42a7a279289c8feed13dc36583b"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@hsiangnianian/dsh-auto-continue",
    "title": {
     "en": "dsh-auto-continue",
@@ -875,6 +845,36 @@
      },
      "engines": {
       "dsh": "0.1.2-rc.1"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@oriliz/dsh-mcp-apps-host",
+   "title": {
+    "en": "dsh-mcp-apps-host",
+    "zh": "dsh-mcp-apps-host"
+   },
+   "description": {
+    "en": "MCP Apps Host plugin for DeepSeek Harness: renders interactive HTML cards from MCP _meta.ui in sandboxed iframes, bridges postMessage to MCP tools/call and resources/read",
+    "zh": "在沙箱中渲染MCP应用卡片，通过消息桥接调用工具和读取资源，让交互界面更安全灵活。"
+   },
+   "author": "oriliz",
+   "homepage": "https://github.com/oriliz/dsh-mcp-apps-host",
+   "repository": {
+    "url": "https://github.com/oriliz/dsh-mcp-apps-host"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1794935207,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/oriliz/dsh-mcp-apps-host",
+      "commit": "dbae84d859c4a42a7a279289c8feed13dc36583b"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -987,11 +987,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1795794162,
+     "publishTimestamp": 1796733402,
      "source": {
       "type": "git",
       "url": "https://github.com/Yuuyuko-uu/dsh-qq-link",
-      "commit": "61a859a861eee8ae639f70246efaada1d1b68172"
+      "commit": "706dde5363c8b61c591fe9e60bae42b3c23388e3"
      },
      "engines": {
       "dsh": ">=0.2.1-rc.2"
@@ -1120,6 +1120,36 @@
    ]
   },
   {
+   "name": "@2026heshao/dsh-armory",
+   "title": {
+    "en": "dsh-armory",
+    "zh": "dsh-armory"
+   },
+   "description": {
+    "en": "All-in-one board for DeepSeek Harness: MCP manager + Skills + WorkBuddy experts (attach/switch/detach any time) + tool-usage tailor + three direct markets (WorkBuddy connectors, SkillHub 190k+ skills) with one-click install · DSH 一体化看板：MCP/技能/专家随时挂换/工具账本/三大市场直连安装",
+    "zh": "一个看板管齐 MCP、技能、专家和插件，随时挂载切换，还能逛市场一键装。"
+   },
+   "author": "2026heshao",
+   "homepage": "https://github.com/2026heshao/dsh-armory#readme",
+   "repository": {
+    "url": "https://github.com/2026heshao/dsh-armory"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796699493,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/2026heshao/dsh-armory",
+      "commit": "c261b28389844ca25464bebd3fff8e1ba9a63a78"
+     },
+     "engines": {
+      "dsh": ">=0.1.5-rc.1"
+     }
+    }
+   ]
+  },
+  {
    "name": "@totoro-qaq/dsh-plugin-bridge",
    "title": {
     "en": "dsh-plugin-bridge",
@@ -1145,36 +1175,6 @@
      },
      "engines": {
       "dsh": "0.2.1-alpha.4"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@2026heshao/dsh-armory",
-   "title": {
-    "en": "dsh-armory",
-    "zh": "dsh-armory"
-   },
-   "description": {
-    "en": "All-in-one board for DeepSeek Harness: MCP manager + Skills + WorkBuddy experts (attach/switch/detach any time) + tool-usage tailor + three direct markets (WorkBuddy connectors, SkillHub 190k+ skills) with one-click install · DSH 一体化看板：MCP/技能/专家随时挂换/工具账本/三大市场直连安装",
-    "zh": "一个看板管齐 MCP、技能、专家和插件，随时挂载切换，还能逛市场一键装。"
-   },
-   "author": "2026heshao",
-   "homepage": "https://github.com/2026heshao/dsh-armory#readme",
-   "repository": {
-    "url": "https://github.com/2026heshao/dsh-armory"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796479797,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/2026heshao/dsh-armory",
-      "commit": "c261b28389844ca25464bebd3fff8e1ba9a63a78"
-     },
-     "engines": {
-      "dsh": ">=0.1.5-rc.1"
      }
     }
    ]
@@ -1240,6 +1240,36 @@
    ]
   },
   {
+   "name": "@gluztm/dsh-chief",
+   "title": {
+    "en": "dsh-chief",
+    "zh": "dsh-chief"
+   },
+   "description": {
+    "en": "蹲在 DeepSeek Harness 旁的小助手：0 字节默认静默，独立 L0 顾问把关（双进度条/识图）、长会话 KV 缓存保护、跨对话协同、常驻认知桌面、五套主题、记忆/档案分家、6 通道传呼与四级安全防护。 Quiet DSH sidekick: 0-byte muted defaults, standalone L0 advisor, KV prefix-cache protection, cross-chat collab, Cognitive Desktop, 5 V3 themes, memory/archive split, 6-channel pagers & 4-tier guardrails.",
+    "zh": "长对话压缩前先存好参数，子代理进度一屏看完，改文件跑命令前逐项问你，跑飞了先拦住。"
+   },
+   "author": "gluztm",
+   "homepage": "https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/",
+   "repository": {
+    "url": "https://github.com/gluztm/dsh-chief"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796625344,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/gluztm/dsh-chief",
+      "commit": "859a0b2f6465ee4eb76106aa9aa89d5100b65c28"
+     },
+     "engines": {
+      "dsh": ">=0.2.2-rc.2"
+     }
+    }
+   ]
+  },
+  {
    "name": "@perrylink/dsh-permission-rules",
    "title": {
     "en": "dsh-permission-rules",
@@ -1265,36 +1295,6 @@
      },
      "engines": {
       "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.2.3-0 <0.3.0-0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@gluztm/dsh-chief",
-   "title": {
-    "en": "dsh-chief",
-    "zh": "dsh-chief"
-   },
-   "description": {
-    "en": "蹲在 DeepSeek Harness 旁的小助手：默认静默零打扰，五套主题与摸头三档频率、L0 只读自主顾问会诊、常驻认知桌面调容、记忆与工程档案分家、6 通道传呼及事前安全拦截。 Quiet DSH sidekick: muted defaults, 5 V3 themes, L0 advisor consult, Cognitive Desktop, memory/archive split & audited guardrails.",
-    "zh": "长对话压缩前先存好参数，子代理进度一屏看完，改文件跑命令前逐项问你，跑飞了先拦住。"
-   },
-   "author": "gluztm",
-   "homepage": "https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/",
-   "repository": {
-    "url": "https://github.com/gluztm/dsh-chief"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796625344,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/gluztm/dsh-chief",
-      "commit": "859a0b2f6465ee4eb76106aa9aa89d5100b65c28"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.2"
      }
     }
    ]
@@ -1347,11 +1347,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796595659,
+     "publishTimestamp": 1796703344,
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "13cb78276977363cd60d895b41451064939c2991"
+      "commit": "7bf755e5ce2680a35fe4793f21e09e65f6acd2a1"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1437,7 +1437,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796404111,
+     "publishTimestamp": 1796726056,
      "source": {
       "type": "git",
       "url": "https://github.com/aa2246740/dsh-watcher",
@@ -1527,11 +1527,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796140809,
+     "publishTimestamp": 1796686776,
      "source": {
       "type": "git",
       "url": "https://github.com/01men/ybkkasi",
-      "commit": "44e1a5f65d0eb4600dfb9a1ae7d27b43ee06b180"
+      "commit": "212431428ae899d8bc73d52897cadd9be99a5c82"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1750,6 +1750,36 @@
    ]
   },
   {
+   "name": "@vncntvx/dsh-zotero",
+   "title": {
+    "en": "dsh-zotero",
+    "zh": "dsh-zotero"
+   },
+   "description": {
+    "en": "DeepSeek Harness plugin for Zotero libraries. AI-native research workflows for finding and reading papers in chat, checking source passages in the Literature Trail, and browsing and citing papers in the Literature Panel.",
+    "zh": "将 Zotero 文献管理接入 DeepSeek Harness，方便 AI 助手读取和引用你的文献库。"
+   },
+   "author": "Vncntvx",
+   "homepage": "https://github.com/Vncntvx/dsh-zotero",
+   "repository": {
+    "url": "https://github.com/Vncntvx/dsh-zotero"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796720116,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Vncntvx/dsh-zotero",
+      "commit": "56f8ee7d44c8f4c60a0bcf573b962cb64e21e01c"
+     },
+     "engines": {
+      "dsh": ">=0.2.3-alpha.4"
+     }
+    }
+   ]
+  },
+  {
    "name": "@czcdr/dsh-plugin-rea",
    "title": {
     "en": "dsh-plugin-rea",
@@ -1805,36 +1835,6 @@
      },
      "engines": {
       "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@vncntvx/dsh-zotero",
-   "title": {
-    "en": "dsh-zotero",
-    "zh": "dsh-zotero"
-   },
-   "description": {
-    "en": "DeepSeek Harness plugin for Zotero libraries. AI-native research workflows for finding and reading papers in chat, checking source passages in the Literature Trail, and browsing and citing papers in the Literature Panel.",
-    "zh": "将 Zotero 文献管理接入 DeepSeek Harness，方便 AI 助手读取和引用你的文献库。"
-   },
-   "author": "Vncntvx",
-   "homepage": "https://github.com/Vncntvx/dsh-zotero",
-   "repository": {
-    "url": "https://github.com/Vncntvx/dsh-zotero"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796562693,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Vncntvx/dsh-zotero",
-      "commit": "e5b56630ff2814d2f93fc96cba20ab1810546b7c"
-     },
-     "engines": {
-      "dsh": ">=0.2.3-alpha.4"
      }
     }
    ]
@@ -2320,6 +2320,36 @@
    ]
   },
   {
+   "name": "@xiazhi88/dshgo",
+   "title": {
+    "en": "dshgo",
+    "zh": "dshgo"
+   },
+   "description": {
+    "en": "DSH Go —— 在手机/平板上用 DeepSeek Harness。Android App + 让电脑可达的 DSH 插件。",
+    "zh": "装个安卓 App，再给电脑加个插件，就能在手机平板上随时用 DSH，还能收通知、传附件。"
+   },
+   "author": "xiazhi88",
+   "homepage": "https://github.com/xiazhi88/dshgo",
+   "repository": {
+    "url": "https://github.com/xiazhi88/dshgo"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1789748145,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/xiazhi88/dshgo",
+      "commit": "f213fb4b861178e71025465d0f1d6fb659444e2c"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@masknull/dsh-qoder-connect",
    "title": {
     "en": "dsh-qoder-connect",
@@ -2375,36 +2405,6 @@
      },
      "engines": {
       "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@xiazhi88/dshgo",
-   "title": {
-    "en": "dshgo",
-    "zh": "dshgo"
-   },
-   "description": {
-    "en": "DSH Go —— 在手机/平板上用 DeepSeek Harness。Android App + 让电脑可达的 DSH 插件。",
-    "zh": "装个安卓 App，再给电脑加个插件，就能在手机平板上随时用 DSH，还能收通知、传附件。"
-   },
-   "author": "xiazhi88",
-   "homepage": "https://github.com/xiazhi88/dshgo",
-   "repository": {
-    "url": "https://github.com/xiazhi88/dshgo"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1789748145,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/xiazhi88/dshgo",
-      "commit": "f213fb4b861178e71025465d0f1d6fb659444e2c"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
      }
     }
    ]
