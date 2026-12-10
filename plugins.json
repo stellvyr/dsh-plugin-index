@@ -87,11 +87,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796737808,
+     "publishTimestamp": 1796788759,
      "source": {
       "type": "git",
       "url": "https://github.com/QingYunA/answer-me-with-html",
-      "commit": "973a53f189ef814bb7283583368711b9de8fe6b6"
+      "commit": "735ae1ae60beef1b8d148855d6c655fe75752293"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -391,7 +391,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/V1ki/dsh-plugin-subscriptions",
-      "commit": "25d3715eb25f1d2e4e6535acbde26102ba798051"
+      "commit": "295c11e5e5f659417df1dc7f2fe2d6d30f5cd808"
      },
      "engines": {
       "dsh": "0.2.3-alpha.2"
@@ -597,11 +597,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796749021,
+     "publishTimestamp": 1796784608,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
-      "commit": "bd8eee07843d63cc9f294e808aa2ad360e404c9f"
+      "commit": "fd2a2b33c1975ce1c8668ba2216f7b719344a2db"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -721,7 +721,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-auto-review",
-      "commit": "6774846a828d476ee7c6d14444d7e9bcb5166b6b"
+      "commit": "cc7829d985b79a694ecc1c15dd4ed8b347661759"
      },
      "engines": {
       "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
@@ -781,7 +781,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-research-report",
-      "commit": "9e9677694fe0bb06b23c4223542cf5e3994c26fa"
+      "commit": "0d9b2d2b3b512b6609b28684055fc2d99152f71a"
      },
      "engines": {
       "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.2.3-0 <0.3.0-0"
@@ -1120,36 +1120,6 @@
    ]
   },
   {
-   "name": "@2026heshao/dsh-armory",
-   "title": {
-    "en": "dsh-armory",
-    "zh": "dsh-armory"
-   },
-   "description": {
-    "en": "All-in-one board for DeepSeek Harness: MCP manager + Skills + WorkBuddy experts (attach/switch/detach any time) + tool-usage tailor + three direct markets (WorkBuddy connectors, SkillHub 190k+ skills) with one-click install · DSH 一体化看板：MCP/技能/专家随时挂换/工具账本/三大市场直连安装",
-    "zh": "一个看板管齐 MCP、技能、专家和插件，随时挂载切换，还能逛市场一键装。"
-   },
-   "author": "2026heshao",
-   "homepage": "https://github.com/2026heshao/dsh-armory#readme",
-   "repository": {
-    "url": "https://github.com/2026heshao/dsh-armory"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796699493,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/2026heshao/dsh-armory",
-      "commit": "c261b28389844ca25464bebd3fff8e1ba9a63a78"
-     },
-     "engines": {
-      "dsh": ">=0.1.5-rc.1"
-     }
-    }
-   ]
-  },
-  {
    "name": "@totoro-qaq/dsh-plugin-bridge",
    "title": {
     "en": "dsh-plugin-bridge",
@@ -1175,6 +1145,36 @@
      },
      "engines": {
       "dsh": "0.2.1-alpha.4"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@2026heshao/dsh-armory",
+   "title": {
+    "en": "dsh-armory",
+    "zh": "dsh-armory"
+   },
+   "description": {
+    "en": "All-in-one board for DeepSeek Harness: MCP manager + Skills + WorkBuddy experts (attach/switch/detach any time) + tool-usage tailor + three direct markets (WorkBuddy connectors, SkillHub 190k+ skills) with one-click install · DSH 一体化看板：MCP/技能/专家随时挂换/工具账本/三大市场直连安装",
+    "zh": "一个看板管齐 MCP、技能、专家和插件，随时挂载切换，还能逛市场一键装。"
+   },
+   "author": "2026heshao",
+   "homepage": "https://github.com/2026heshao/dsh-armory#readme",
+   "repository": {
+    "url": "https://github.com/2026heshao/dsh-armory"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796699493,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/2026heshao/dsh-armory",
+      "commit": "c261b28389844ca25464bebd3fff8e1ba9a63a78"
+     },
+     "engines": {
+      "dsh": ">=0.1.5-rc.1"
      }
     }
    ]
@@ -1210,36 +1210,6 @@
    ]
   },
   {
-   "name": "@perrylink/dsh-memento",
-   "title": {
-    "en": "dsh-memento",
-    "zh": "dsh-memento"
-   },
-   "description": {
-    "en": "Bounded, layered, approval-gated, auditable cross-session memory: typed ctx.memory seam, zero-dependency SQLite provider, memory tool and frozen snapshot injection, plus the dsh-memory-protocol v1 rehearsal with an adapter registry and a conformance suite.",
-    "zh": "给 AI 助手加上跨会话记忆，分层存储、审批把关、可审计，还能注入快照。"
-   },
-   "author": "PerryLink",
-   "homepage": "https://www.npmjs.com/package/dsh-memento",
-   "repository": {
-    "url": "https://github.com/PerryLink/dsh-memento"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796526551,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/PerryLink/dsh-memento",
-      "commit": "707d695fe412b8e109490185f40da300cf460732"
-     },
-     "engines": {
-      "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.2.3-0 <0.3.0-0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@gluztm/dsh-chief",
    "title": {
     "en": "dsh-chief",
@@ -1261,10 +1231,40 @@
      "source": {
       "type": "git",
       "url": "https://github.com/gluztm/dsh-chief",
-      "commit": "859a0b2f6465ee4eb76106aa9aa89d5100b65c28"
+      "commit": "8e99281f0690cf3f41ace25bb9640968a7de1936"
      },
      "engines": {
       "dsh": ">=0.2.2-rc.2"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@perrylink/dsh-memento",
+   "title": {
+    "en": "dsh-memento",
+    "zh": "dsh-memento"
+   },
+   "description": {
+    "en": "Bounded, layered, approval-gated, auditable cross-session memory: typed ctx.memory seam, zero-dependency SQLite provider, memory tool and frozen snapshot injection, plus the dsh-memory-protocol v1 rehearsal with an adapter registry and a conformance suite.",
+    "zh": "给 AI 助手加上跨会话记忆，分层存储、审批把关、可审计，还能注入快照。"
+   },
+   "author": "PerryLink",
+   "homepage": "https://www.npmjs.com/package/dsh-memento",
+   "repository": {
+    "url": "https://github.com/PerryLink/dsh-memento"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796526551,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/PerryLink/dsh-memento",
+      "commit": "068f32dc978a6908e8d2bc86dd0a5db9ac15a8bf"
+     },
+     "engines": {
+      "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.2.3-0 <0.3.0-0"
      }
     }
    ]
@@ -1291,7 +1291,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-permission-rules",
-      "commit": "c33ffc8c67fdc603c345f11a740323c9d7641b98"
+      "commit": "8a9dae411b8a7d1e7f70a37f9e42795bebd9aa4a"
      },
      "engines": {
       "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.2.3-0 <0.3.0-0"
@@ -1351,7 +1351,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "7bf755e5ce2680a35fe4793f21e09e65f6acd2a1"
+      "commit": "33d498bf1545acb79387cf4a76948eb070df9fb6"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1381,7 +1381,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Tabbit-Browser/dsh-tabbit",
-      "commit": "cc0f21d18628a9cf30cf22f98a8687a6e3bb6fa1"
+      "commit": "84579bca331999259ce43bdb1c5a45be60c0ee6c"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1411,7 +1411,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/fb0sh/dsh-pentester",
-      "commit": "1c69c8e4bd7923fa1e8da38c4b4521a90acd55f0"
+      "commit": "eb9a7b4732e3c932d9c983cc1250c33a0cff6bbc"
      },
      "engines": {
       "dsh": "^0.2.0-rc.1"
@@ -1527,7 +1527,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796686776,
+     "publishTimestamp": 1796773140,
      "source": {
       "type": "git",
       "url": "https://github.com/01men/ybkkasi",
@@ -1741,7 +1741,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-mcp-panel",
-      "commit": "3d5cdcb28f532ef73a638ad6be56e64923367bf3"
+      "commit": "887a7057b5afb78a969b6ae4c27a73b730146c08"
      },
      "engines": {
       "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.2.3-0 <0.3.0-0"
@@ -2311,40 +2311,10 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-plugin-guide",
-      "commit": "7c3210ef07841a116542621176858c4c86077af8"
+      "commit": "f0f251e38d3f334379a362f130d95ab521491e89"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@xiazhi88/dshgo",
-   "title": {
-    "en": "dshgo",
-    "zh": "dshgo"
-   },
-   "description": {
-    "en": "DSH Go —— 在手机/平板上用 DeepSeek Harness。Android App + 让电脑可达的 DSH 插件。",
-    "zh": "装个安卓 App，再给电脑加个插件，就能在手机平板上随时用 DSH，还能收通知、传附件。"
-   },
-   "author": "xiazhi88",
-   "homepage": "https://github.com/xiazhi88/dshgo",
-   "repository": {
-    "url": "https://github.com/xiazhi88/dshgo"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1789748145,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/xiazhi88/dshgo",
-      "commit": "f213fb4b861178e71025465d0f1d6fb659444e2c"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -2380,6 +2350,36 @@
    ]
   },
   {
+   "name": "@xiazhi88/dshgo",
+   "title": {
+    "en": "dshgo",
+    "zh": "dshgo"
+   },
+   "description": {
+    "en": "DSH Go —— 在手机/平板上用 DeepSeek Harness。Android App + 让电脑可达的 DSH 插件。",
+    "zh": "装个安卓 App，再给电脑加个插件，就能在手机平板上随时用 DSH，还能收通知、传附件。"
+   },
+   "author": "xiazhi88",
+   "homepage": "https://github.com/xiazhi88/dshgo",
+   "repository": {
+    "url": "https://github.com/xiazhi88/dshgo"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1789748145,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/xiazhi88/dshgo",
+      "commit": "f213fb4b861178e71025465d0f1d6fb659444e2c"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@perrylink/dsh-fund-research",
    "title": {
     "en": "dsh-fund-research",
@@ -2401,7 +2401,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-fund-research",
-      "commit": "8ce4a87afd03e8c0b199123b79587fcfc3728cec"
+      "commit": "4d374eb559a70634364a7ed78d12232bb9b12db1"
      },
      "engines": {
       "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
