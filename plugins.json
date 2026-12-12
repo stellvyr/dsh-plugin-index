@@ -27,7 +27,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796702199,
+     "publishTimestamp": 1796939320,
      "source": {
       "type": "git",
       "url": "https://github.com/alchaincyf/nuwa-skill",
@@ -61,7 +61,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "0f27a9b76b2f8154dd80710a6d260756fdf42f1b"
+      "commit": "029e53b8d0f65e5f10d24d4d857bdee48ffb0c25"
      },
      "engines": {
       "dsh": "^0.2.3-alpha.4"
@@ -280,36 +280,6 @@
    ]
   },
   {
-   "name": "@keli-wen/agy-staff",
-   "title": {
-    "en": "agy-staff",
-    "zh": "agy-staff"
-   },
-   "description": {
-    "en": "Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and DeepSeek Harness.",
-    "zh": "把 Google Antigravity CLI 当作 Gemini 小助手雇进来，给 Claude Code、Codex 和 DSH 加个能干活的多 Agent 搭档。"
-   },
-   "author": "keli-wen",
-   "homepage": "https://github.com/keli-wen/agy-staff",
-   "repository": {
-    "url": "https://github.com/keli-wen/agy-staff"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796313229,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/keli-wen/agy-staff",
-      "commit": "add605357340e0686a10c2e1549e2ac462153268"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@seaof0/dsh-redteam-model",
    "title": {
     "en": "dsh-redteam-model",
@@ -335,6 +305,36 @@
      },
      "engines": {
       "dsh": "0.2.1-rc.3"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@keli-wen/agy-staff",
+   "title": {
+    "en": "agy-staff",
+    "zh": "agy-staff"
+   },
+   "description": {
+    "en": "Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and DeepSeek Harness.",
+    "zh": "把 Google Antigravity CLI 当作 Gemini 小助手雇进来，给 Claude Code、Codex 和 DSH 加个能干活的多 Agent 搭档。"
+   },
+   "author": "keli-wen",
+   "homepage": "https://github.com/keli-wen/agy-staff",
+   "repository": {
+    "url": "https://github.com/keli-wen/agy-staff"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796313229,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/keli-wen/agy-staff",
+      "commit": "add605357340e0686a10c2e1549e2ac462153268"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -421,7 +421,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/V1ki/dsh-plugin-subscriptions",
-      "commit": "295c11e5e5f659417df1dc7f2fe2d6d30f5cd808"
+      "commit": "26c59feca6327970c25099e7036ad15f5f1151af"
      },
      "engines": {
       "dsh": "0.2.3-alpha.2"
@@ -477,11 +477,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796896949,
+     "publishTimestamp": 1796960223,
      "source": {
       "type": "git",
       "url": "https://github.com/xqpsec/dsh-jailbreak",
-      "commit": "36950bb5f6dcc4b2600f0d0be0c5ba62d42e7b36"
+      "commit": "7c25b859f556b74632d65ef1deb294182b5ae9c3"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -597,7 +597,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796898445,
+     "publishTimestamp": 1796936688,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
@@ -751,7 +751,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-auto-review",
-      "commit": "cc7829d985b79a694ecc1c15dd4ed8b347661759"
+      "commit": "3c09707a5f488dd1c19d972e2f782386cdf81768"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -811,7 +811,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-research-report",
-      "commit": "0d9b2d2b3b512b6609b28684055fc2d99152f71a"
+      "commit": "8bbc5e7610c784f013b6d326b1fcab73bc377494"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -867,7 +867,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796101037,
+     "publishTimestamp": 1796961162,
      "source": {
       "type": "git",
       "url": "https://github.com/HsiangNianian/dsh-auto-continue",
@@ -1210,36 +1210,6 @@
    ]
   },
   {
-   "name": "@yjh051108/dsh-super-injector",
-   "title": {
-    "en": "dsh-super-injector",
-    "zh": "dsh-super-injector"
-   },
-   "description": {
-    "en": "推荐组件（非必须）：DeepSeek Harness 运行时注入器；已随 dsh-routing-suite 单仓库化保留，本仓库继续维护/发布。",
-    "zh": "给 DeepSeek Harness 运行时注入模组，按官方 REPLACE 结构排程重载，插件升级不用手动折腾。"
-   },
-   "author": "yjh051108",
-   "homepage": "https://github.com/yjh051108/dsh-super-injector",
-   "repository": {
-    "url": "https://github.com/yjh051108/dsh-super-injector"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1792186183,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/yjh051108/dsh-super-injector",
-      "commit": "e2fca6e2dc5d926bb33fbd1376780bb5e93f4974"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@gluztm/dsh-chief",
    "title": {
     "en": "dsh-chief",
@@ -1270,6 +1240,36 @@
    ]
   },
   {
+   "name": "@yjh051108/dsh-super-injector",
+   "title": {
+    "en": "dsh-super-injector",
+    "zh": "dsh-super-injector"
+   },
+   "description": {
+    "en": "推荐组件（非必须）：DeepSeek Harness 运行时注入器；已随 dsh-routing-suite 单仓库化保留，本仓库继续维护/发布。",
+    "zh": "给 DeepSeek Harness 运行时注入模组，按官方 REPLACE 结构排程重载，插件升级不用手动折腾。"
+   },
+   "author": "yjh051108",
+   "homepage": "https://github.com/yjh051108/dsh-super-injector",
+   "repository": {
+    "url": "https://github.com/yjh051108/dsh-super-injector"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1792186183,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/yjh051108/dsh-super-injector",
+      "commit": "e2fca6e2dc5d926bb33fbd1376780bb5e93f4974"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@perrylink/dsh-memento",
    "title": {
     "en": "dsh-memento",
@@ -1291,7 +1291,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-memento",
-      "commit": "068f32dc978a6908e8d2bc86dd0a5db9ac15a8bf"
+      "commit": "4bcd255ffd9f3847df2551c6927d932304d0d882"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -1321,7 +1321,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-permission-rules",
-      "commit": "8a9dae411b8a7d1e7f70a37f9e42795bebd9aa4a"
+      "commit": "bd425145c55f8805a85fd854672403f80b842e05"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -1377,11 +1377,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796879246,
+     "publishTimestamp": 1796925493,
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "30b0c59289bdc21ebd37dc574cd47a3dd1b08674"
+      "commit": "1d6d71e8fab0fa7d815e1f27884786382462c327"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1741,7 +1741,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-mcp-panel",
-      "commit": "887a7057b5afb78a969b6ae4c27a73b730146c08"
+      "commit": "7a26121606fb448cfe25315b3c80290064962934"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -1771,40 +1771,10 @@
      "source": {
       "type": "git",
       "url": "https://github.com/czcdr/dsh-plugin-rea",
-      "commit": "82a13e5cdb29685cd518a964f7552685a5c9e331"
+      "commit": "ad82724e520d484d62f18fdc6ed09744259f24ab"
      },
      "engines": {
       "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@john-walks-slow/dsh-inject",
-   "title": {
-    "en": "dsh-inject",
-    "zh": "dsh-inject"
-   },
-   "description": {
-    "en": "Advanced model-context injection and request-only rewriting for DeepSeek Harness with native Keysmith rules compatibility.",
-    "zh": "只改发给模型的请求副本，不碰会话记录和本地文件，随时开关无痕的上下文注入插件"
-   },
-   "author": "john-walks-slow",
-   "homepage": "https://www.npmjs.com/package/dsh-inject",
-   "repository": {
-    "url": "https://github.com/john-walks-slow/dsh-inject"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1794594462,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/john-walks-slow/dsh-inject",
-      "commit": "334b7a677e3f7673f934697611382d43e55c0ffa"
-     },
-     "engines": {
-      "dsh": "^0.2.1-rc.2"
      }
     }
    ]
@@ -1835,6 +1805,36 @@
      },
      "engines": {
       "dsh": ">=0.2.3-alpha.4"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@john-walks-slow/dsh-inject",
+   "title": {
+    "en": "dsh-inject",
+    "zh": "dsh-inject"
+   },
+   "description": {
+    "en": "Advanced model-context injection and request-only rewriting for DeepSeek Harness with native Keysmith rules compatibility.",
+    "zh": "只改发给模型的请求副本，不碰会话记录和本地文件，随时开关无痕的上下文注入插件"
+   },
+   "author": "john-walks-slow",
+   "homepage": "https://www.npmjs.com/package/dsh-inject",
+   "repository": {
+    "url": "https://github.com/john-walks-slow/dsh-inject"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1794594462,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/john-walks-slow/dsh-inject",
+      "commit": "334b7a677e3f7673f934697611382d43e55c0ffa"
+     },
+     "engines": {
+      "dsh": "^0.2.1-rc.2"
      }
     }
    ]
@@ -2140,36 +2140,6 @@
    ]
   },
   {
-   "name": "@opdsh/unity-plugin",
-   "title": {
-    "en": "unity-plugin",
-    "zh": "unity-plugin"
-   },
-   "description": {
-    "en": "DeepSeek Harness plugin: control the Unity Editor through the unity CLI",
-    "zh": "通过 unity 命令行驱动 Unity 编辑器，让智能体帮你自动构建和调试游戏。"
-   },
-   "author": "opdsh",
-   "homepage": "https://github.com/opdsh/unity-plugin",
-   "repository": {
-    "url": "https://github.com/opdsh/unity-plugin"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1790563306,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/opdsh/unity-plugin",
-      "commit": "1cfcc6c33962152c8db22ada853179957d69c43b"
-     },
-     "engines": {
-      "dsh": "0.1.7-rc.2"
-     }
-    }
-   ]
-  },
-  {
    "name": "@eri64/dsh-claude-ux",
    "title": {
     "en": "dsh-claude-ux",
@@ -2225,6 +2195,36 @@
      },
      "engines": {
       "dsh": "0.1.x"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@opdsh/unity-plugin",
+   "title": {
+    "en": "unity-plugin",
+    "zh": "unity-plugin"
+   },
+   "description": {
+    "en": "DeepSeek Harness plugin: control the Unity Editor through the unity CLI",
+    "zh": "通过 unity 命令行驱动 Unity 编辑器，让智能体帮你自动构建和调试游戏。"
+   },
+   "author": "opdsh",
+   "homepage": "https://github.com/opdsh/unity-plugin",
+   "repository": {
+    "url": "https://github.com/opdsh/unity-plugin"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1790563306,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/opdsh/unity-plugin",
+      "commit": "1cfcc6c33962152c8db22ada853179957d69c43b"
+     },
+     "engines": {
+      "dsh": "0.1.7-rc.2"
      }
     }
    ]
@@ -2311,7 +2311,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-plugin-guide",
-      "commit": "f0f251e38d3f334379a362f130d95ab521491e89"
+      "commit": "39af09b33b5047721c768d118d7c85d3e768ce6a"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -2401,7 +2401,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-fund-research",
-      "commit": "4d374eb559a70634364a7ed78d12232bb9b12db1"
+      "commit": "0ed85898557eca92850b7a740e8bf86273088465"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
