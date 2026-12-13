@@ -57,14 +57,14 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796917545,
+     "publishTimestamp": 1797012788,
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "029e53b8d0f65e5f10d24d4d857bdee48ffb0c25"
+      "commit": "35f4d0e537d01cb2fc0f518f55127efd285325e1"
      },
      "engines": {
-      "dsh": "^0.2.3-alpha.4"
+      "dsh": "^0.3.0-alpha.1"
      }
     }
    ]
@@ -357,11 +357,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796835974,
+     "publishTimestamp": 1797057112,
      "source": {
       "type": "git",
       "url": "https://github.com/XDTrees/dsh-xdpool",
-      "commit": "783cc7bc26c968f774d1ddc2f96c007e7b567e42"
+      "commit": "7ebeba5284810695c0306df1bad1f31fe8542dff"
      },
      "engines": {
       "dsh": "0.1.5-rc.2"
@@ -417,11 +417,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796863561,
+     "publishTimestamp": 1796999774,
      "source": {
       "type": "git",
       "url": "https://github.com/V1ki/dsh-plugin-subscriptions",
-      "commit": "26c59feca6327970c25099e7036ad15f5f1151af"
+      "commit": "f36de34aa00d68849c7dc7b3148607ec06f17085"
      },
      "engines": {
       "dsh": "0.2.3-alpha.2"
@@ -451,7 +451,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/dhicoc/dsh-reverse-skill",
-      "commit": "a4da9b7ec4b01d2516596213b14769945f071b7f"
+      "commit": "8ad9184b604882e4c965f8a59f6e1d1e61c79607"
      },
      "engines": {
       "dsh": "^0.2.0-rc.2"
@@ -477,7 +477,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796960223,
+     "publishTimestamp": 1796994487,
      "source": {
       "type": "git",
       "url": "https://github.com/xqpsec/dsh-jailbreak",
@@ -541,7 +541,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Phant0Meow/dsh-meow-memory",
-      "commit": "1c49db2bb397ec8e1576a9fdd37b0cacc3e6f37d"
+      "commit": "fafc0257baa09483eda6d217738168268e0feb8b"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -597,11 +597,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796936688,
+     "publishTimestamp": 1797066882,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
-      "commit": "0c3dcea343c070b5c7e21814e4e9574bac859570"
+      "commit": "a1e9502e38fba34748abd1640232e0bfb7a585b7"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -631,7 +631,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Fishquito7/dsh-skill-mcp-panel",
-      "commit": "9f24d6e8199771cfac614e51c2a502618e76b05d"
+      "commit": "bf9ab585671d955b0c87703606127f13193db1fd"
      },
      "engines": {
       "dsh": "^0.2.2-rc.1"
@@ -747,11 +747,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796823026,
+     "publishTimestamp": 1797055439,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-auto-review",
-      "commit": "3c09707a5f488dd1c19d972e2f782386cdf81768"
+      "commit": "35bb2f8fa5053a89ef92ff5851cc4a46d80a8b76"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -807,11 +807,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796823043,
+     "publishTimestamp": 1797055803,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-research-report",
-      "commit": "8bbc5e7610c784f013b6d326b1fcab73bc377494"
+      "commit": "906241cb5474aa5992acaf2dedd68f51bc487c1c"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -1051,7 +1051,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/ymh0000123/dsh-theme-endfield",
-      "commit": "9d96b91ca716ff7104f162bf630031479935ce43"
+      "commit": "c7868c2870f0677f743f0a1825ef5f5b5e2e55a5"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1085,6 +1085,36 @@
      },
      "engines": {
       "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@gluztm/dsh-chief",
+   "title": {
+    "en": "dsh-chief",
+    "zh": "dsh-chief"
+   },
+   "description": {
+    "en": "DeepSeek Harness (DSH) safety gate & sidekick (v2.6.0): 0-byte muted defaults, pre-execute walls, L0 advisor, Cold-Resume Compact, Extension Bus (dsh-chief.extension/v1), 5 themes & DSH 0.2.3+ compat | DSH 参谋长：静默零打扰、物理防线、冷对话防膨胀压缩、扩展总线与五套主题",
+    "zh": "长对话压缩前先存好参数，子代理进度一屏看完，改文件跑命令前逐项问你，跑飞了先拦住。"
+   },
+   "author": "gluztm",
+   "homepage": "https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/",
+   "repository": {
+    "url": "https://github.com/gluztm/dsh-chief"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796904861,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/gluztm/dsh-chief",
+      "commit": "67c40bf3f01f8291fec7341e044309f93738a459"
+     },
+     "engines": {
+      "dsh": ">=0.2.2-rc.2"
      }
     }
    ]
@@ -1210,36 +1240,6 @@
    ]
   },
   {
-   "name": "@gluztm/dsh-chief",
-   "title": {
-    "en": "dsh-chief",
-    "zh": "dsh-chief"
-   },
-   "description": {
-    "en": "DeepSeek Harness (DSH) safety gate & sidekick: 0-byte in plain chats, hard pre-execute walls, L0 advisor, blocker dock, Quote-to-Steer, Alt+K palette, native Markdown docs, 5 themes & safe 3-domain migration | DSH 安全参谋长：静默零打扰、物理防线、双端阻塞条、原生 Markdown、五主题与三域安全迁移",
-    "zh": "长对话压缩前先存好参数，子代理进度一屏看完，改文件跑命令前逐项问你，跑飞了先拦住。"
-   },
-   "author": "gluztm",
-   "homepage": "https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/",
-   "repository": {
-    "url": "https://github.com/gluztm/dsh-chief"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796904861,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/gluztm/dsh-chief",
-      "commit": "67c40bf3f01f8291fec7341e044309f93738a459"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.2"
-     }
-    }
-   ]
-  },
-  {
    "name": "@yjh051108/dsh-super-injector",
    "title": {
     "en": "dsh-super-injector",
@@ -1287,11 +1287,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796822896,
+     "publishTimestamp": 1797055680,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-memento",
-      "commit": "4bcd255ffd9f3847df2551c6927d932304d0d882"
+      "commit": "77345c632e97d3fd92971478b2ef70bace50782d"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -1317,11 +1317,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796823590,
+     "publishTimestamp": 1797055710,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-permission-rules",
-      "commit": "bd425145c55f8805a85fd854672403f80b842e05"
+      "commit": "841175c00b81b10013397f1cc2cf9b7263641ba0"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -1377,11 +1377,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796925493,
+     "publishTimestamp": 1797059226,
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "1d6d71e8fab0fa7d815e1f27884786382462c327"
+      "commit": "673915241257986db62fce31f2dfd2e8061fcf3d"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1737,11 +1737,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796823059,
+     "publishTimestamp": 1797055677,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-mcp-panel",
-      "commit": "7a26121606fb448cfe25315b3c80290064962934"
+      "commit": "490aa84847b96a5f2950903cd6f70cafe0f0621a"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -1757,7 +1757,7 @@
    },
    "description": {
     "en": "第三方适配插件：把上游 REA（github.com/morluto/rea）的 MCP 服务接入 DeepSeek Harness，提供 mcp__rea__* 工具。2.x 会自动准备 Node、REA CLI、JDK 与 Ghidra 并把那一行接好；逆向分析能力全部由上游 REA 提供。",
-    "zh": "把 REA 逆向分析能力接进 DSH，让 AI 直接分析二进制、APK、固件和网站。"
+    "zh": "把 REA 的逆向分析能力接进 DSH，自动装好 Node、JDK 和 Ghidra，开箱就能做二进制分析。"
    },
    "author": "czcdr",
    "homepage": "https://github.com/czcdr/dsh-plugin-rea",
@@ -1767,11 +1767,41 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1794573554,
+     "publishTimestamp": 1797051526,
      "source": {
       "type": "git",
       "url": "https://github.com/czcdr/dsh-plugin-rea",
       "commit": "ad82724e520d484d62f18fdc6ed09744259f24ab"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@vibe-any/dsh-plugin-save-token",
+   "title": {
+    "en": "dsh-plugin-save-token",
+    "zh": "dsh-plugin-save-token"
+   },
+   "description": {
+    "en": "A DeepSeek Harness (dsh) dynamic plugin that cuts token cost without cutting model intelligence",
+    "zh": "自动精简过大的工具输出，在不牺牲模型能力的前提下大幅降低Token消耗，省钱又省心。"
+   },
+   "author": "vibe-any",
+   "homepage": "https://playwithai.fun",
+   "repository": {
+    "url": "https://github.com/vibe-any/dsh-plugin-save-token"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1792804576,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/vibe-any/dsh-plugin-save-token",
+      "commit": "eb85c421758e56d6a1ae8c87dd10f0d38e621559"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1840,36 +1870,6 @@
    ]
   },
   {
-   "name": "@vibe-any/dsh-plugin-save-token",
-   "title": {
-    "en": "dsh-plugin-save-token",
-    "zh": "dsh-plugin-save-token"
-   },
-   "description": {
-    "en": "A DeepSeek Harness (dsh) dynamic plugin that cuts token cost without cutting model intelligence",
-    "zh": "自动精简过大的工具输出，在不牺牲模型能力的前提下大幅降低Token消耗，省钱又省心。"
-   },
-   "author": "vibe-any",
-   "homepage": "https://playwithai.fun",
-   "repository": {
-    "url": "https://github.com/vibe-any/dsh-plugin-save-token"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1792804576,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/vibe-any/dsh-plugin-save-token",
-      "commit": "eb85c421758e56d6a1ae8c87dd10f0d38e621559"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@unclek/dsh-think-translate",
    "title": {
     "en": "dsh-think-translate",
@@ -1891,7 +1891,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/UncleK/dsh-think-translate",
-      "commit": "59cb3b0aac50cac3fa48221b7dadfef71e78e0b1"
+      "commit": "7ce75e7739cd23cf2413ce13583bb08500ba4d92"
      },
      "engines": {
       "dsh": ">=0.1.0-rc.6"
@@ -1990,36 +1990,6 @@
    ]
   },
   {
-   "name": "@c3ll256/dsh-toy",
-   "title": {
-    "en": "dsh-toy",
-    "zh": "dsh-toy"
-   },
-   "description": {
-    "en": "Toy Control Protocol for DSH",
-    "zh": "给 DeepSeek Harness 加个玩具控制协议，让你能远程操控和调试插件，玩起来更顺手。"
-   },
-   "author": "c3ll256",
-   "homepage": "https://github.com/c3ll256/dsh-toy",
-   "repository": {
-    "url": "https://github.com/c3ll256/dsh-toy"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1788872757,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/c3ll256/dsh-toy",
-      "commit": "51b582507aa8aad8332e1a5b5a0bc2ae607f4860"
-     },
-     "engines": {
-      "dsh": "^0.1.2-rc.1"
-     }
-    }
-   ]
-  },
-  {
    "name": "@cheshirejcat/blender",
    "title": {
     "en": "blender",
@@ -2045,6 +2015,36 @@
      },
      "engines": {
       "dsh": "0.1.0-rc.6"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@c3ll256/dsh-toy",
+   "title": {
+    "en": "dsh-toy",
+    "zh": "dsh-toy"
+   },
+   "description": {
+    "en": "Toy Control Protocol for DSH",
+    "zh": "给 DeepSeek Harness 加个玩具控制协议，让你能远程操控和调试插件，玩起来更顺手。"
+   },
+   "author": "c3ll256",
+   "homepage": "https://github.com/c3ll256/dsh-toy",
+   "repository": {
+    "url": "https://github.com/c3ll256/dsh-toy"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1788872757,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/c3ll256/dsh-toy",
+      "commit": "51b582507aa8aad8332e1a5b5a0bc2ae607f4860"
+     },
+     "engines": {
+      "dsh": "^0.1.2-rc.1"
      }
     }
    ]
@@ -2131,7 +2131,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/AITabby/dockyard-dsh",
-      "commit": "e90edc09b71c4205d195f4d71d073ef2f40a03ad"
+      "commit": "2adc79a2e10d5e5ea7eb62089becce730d59861e"
      },
      "engines": {
       "dsh": ">=0.1.7-alpha.2"
@@ -2140,31 +2140,31 @@
    ]
   },
   {
-   "name": "@eri64/dsh-claude-ux",
+   "name": "@opdsh/unity-plugin",
    "title": {
-    "en": "dsh-claude-ux",
-    "zh": "dsh-claude-ux"
+    "en": "unity-plugin",
+    "zh": "unity-plugin"
    },
    "description": {
-    "en": "DSH plugin: Claude-style Chinese risk control & conversation autonomy for DeepSeek Harness web",
-    "zh": "给 DeepSeek Harness 网页版加上 Claude 式区域风控和自动结束对话，本地判定更省心。"
+    "en": "DeepSeek Harness plugin: control the Unity Editor through the unity CLI",
+    "zh": "通过 unity 命令行驱动 Unity 编辑器，让智能体帮你自动构建和调试游戏。"
    },
-   "author": "eri64",
-   "homepage": "https://github.com/eri64/dsh-claude-web",
+   "author": "opdsh",
+   "homepage": "https://github.com/opdsh/unity-plugin",
    "repository": {
-    "url": "https://github.com/eri64/dsh-claude-ux"
+    "url": "https://github.com/opdsh/unity-plugin"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1792045210,
+     "publishTimestamp": 1790563306,
      "source": {
       "type": "git",
-      "url": "https://github.com/eri64/dsh-claude-ux",
-      "commit": "23f565aee7ffb55924ee6e36e30259f06a67877c"
+      "url": "https://github.com/opdsh/unity-plugin",
+      "commit": "1cfcc6c33962152c8db22ada853179957d69c43b"
      },
      "engines": {
-      "dsh": ">=0.1.0"
+      "dsh": "0.1.7-rc.2"
      }
     }
    ]
@@ -2200,31 +2200,31 @@
    ]
   },
   {
-   "name": "@opdsh/unity-plugin",
+   "name": "@eri64/dsh-claude-ux",
    "title": {
-    "en": "unity-plugin",
-    "zh": "unity-plugin"
+    "en": "dsh-claude-ux",
+    "zh": "dsh-claude-ux"
    },
    "description": {
-    "en": "DeepSeek Harness plugin: control the Unity Editor through the unity CLI",
-    "zh": "通过 unity 命令行驱动 Unity 编辑器，让智能体帮你自动构建和调试游戏。"
+    "en": "DSH plugin: Claude-style Chinese risk control & conversation autonomy for DeepSeek Harness web",
+    "zh": "给 DeepSeek Harness 网页版加上 Claude 式区域风控和自动结束对话，本地判定更省心。"
    },
-   "author": "opdsh",
-   "homepage": "https://github.com/opdsh/unity-plugin",
+   "author": "eri64",
+   "homepage": "https://github.com/eri64/dsh-claude-web",
    "repository": {
-    "url": "https://github.com/opdsh/unity-plugin"
+    "url": "https://github.com/eri64/dsh-claude-ux"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1790563306,
+     "publishTimestamp": 1792045210,
      "source": {
       "type": "git",
-      "url": "https://github.com/opdsh/unity-plugin",
-      "commit": "1cfcc6c33962152c8db22ada853179957d69c43b"
+      "url": "https://github.com/eri64/dsh-claude-ux",
+      "commit": "23f565aee7ffb55924ee6e36e30259f06a67877c"
      },
      "engines": {
-      "dsh": "0.1.7-rc.2"
+      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -2307,11 +2307,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796823281,
+     "publishTimestamp": 1797055761,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-plugin-guide",
-      "commit": "39af09b33b5047721c768d118d7c85d3e768ce6a"
+      "commit": "1750c4d7ff2dea5fe0a1b67728f77973d4a968d5"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.3.0"
@@ -2350,6 +2350,36 @@
    ]
   },
   {
+   "name": "@drscrewdriver/dsh-browser-cdp",
+   "title": {
+    "en": "dsh-browser-cdp",
+    "zh": "dsh-browser-cdp"
+   },
+   "description": {
+    "en": "多环境支持DSH 浏览器插件：让 Agent 通过 CDP 接入真实 Chrome edge ego-lite browser tabbit —— 远程目标序列与激活、实时视频/截图回传、登录导入。Remote-CDP agent browser for DeepSeek Harness.",
+    "zh": "让 Agent 通过 CDP 接管真实 Chrome，能远程操作、实时看画面、导入登录状态，浏览器自动化更省心。"
+   },
+   "author": "drscrewdriver",
+   "homepage": "https://www.npmjs.com/package/dsh-browser-cdp",
+   "repository": {
+    "url": "https://github.com/drscrewdriver/dsh-browser-cdp"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1797056880,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/drscrewdriver/dsh-browser-cdp",
+      "commit": "4fe914a47852ab31e8bad05c17a1e3678d77c5d9"
+     },
+     "engines": {
+      "dsh": "^0.2.1-rc.3"
+     }
+    }
+   ]
+  },
+  {
    "name": "@masknull/dsh-qoder-connect",
    "title": {
     "en": "dsh-qoder-connect",
@@ -2375,36 +2405,6 @@
      },
      "engines": {
       "dsh": ">=0.2.1-rc.1"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@perrylink/dsh-fund-research",
-   "title": {
-    "en": "dsh-fund-research",
-    "zh": "dsh-fund-research"
-   },
-   "description": {
-    "en": "Deterministic research reports for Chinese public mutual funds: public-source data collection (Tiantian Fund/Eastmoney), pure-function metrics (performance decomposition, holdings penetration, style attribution, manager profile), and versioned reports with a per-number snapshot traceability appendix.",
-    "zh": "自动抓取天天基金等公开数据，为国内公募基金生成可复现的研究报告，业绩拆解、持仓穿透、风格分析一次搞定。"
-   },
-   "author": "PerryLink",
-   "homepage": "https://www.npmjs.com/package/dsh-fund-research",
-   "repository": {
-    "url": "https://github.com/PerryLink/dsh-fund-research"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796822871,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/PerryLink/dsh-fund-research",
-      "commit": "0ed85898557eca92850b7a740e8bf86273088465"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-0 <0.3.0"
      }
     }
    ]
