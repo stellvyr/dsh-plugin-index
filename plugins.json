@@ -57,14 +57,14 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797349774,
+     "publishTimestamp": 1797432874,
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "1ad2836a5b3bc93d94a25a930d84c6b7524fad8a"
+      "commit": "fbc14ca519d1f2258b43c4c6db1b16da67107d16"
      },
      "engines": {
-      "dsh": "^0.3.0-rc.2"
+      "dsh": "^0.3.0-rc.3"
      }
     }
    ]
@@ -567,7 +567,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797267703,
+     "publishTimestamp": 1797437423,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
@@ -597,7 +597,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797326839,
+     "publishTimestamp": 1797387772,
      "source": {
       "type": "git",
       "url": "https://github.com/YUsaltyfish/dsh-onebot-qq",
@@ -837,11 +837,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797349686,
+     "publishTimestamp": 1797419594,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-research-report",
-      "commit": "ded6564ee685202e30470d9fd9a08a98ae62c722"
+      "commit": "7057507d47209f760d282a5380299aac9e6a96b3"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
@@ -970,6 +970,36 @@
    ]
   },
   {
+   "name": "@gluztm/dsh-chief",
+   "title": {
+    "en": "dsh-chief",
+    "zh": "dsh-chief"
+   },
+   "description": {
+    "en": "AI 协作范式革命：你的AI助手，从管理对话到管理任务。对话可以换，任务接着做。任务线串起目标、任务板与工程档案，支持只读复核和项目记忆隔离。DeepSeek Harness task lines keep goals, boards and project notes across chats.",
+    "zh": "换对话也不丢任务，任务线串起目标、任务板和项目档案，还能只读复核、隔离项目记忆。"
+   },
+   "author": "gluztm",
+   "homepage": "https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/",
+   "repository": {
+    "url": "https://github.com/gluztm/dsh-chief"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1797392804,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/gluztm/dsh-chief",
+      "commit": "04b35af0a73aed9cf5969b0d9e6a447b8c2bd6e9"
+     },
+     "engines": {
+      "dsh": ">=0.2.2-rc.2"
+     }
+    }
+   ]
+  },
+  {
    "name": "@yuuyuko-uu/dsh-qq-link",
    "title": {
     "en": "dsh-qq-link",
@@ -1025,36 +1055,6 @@
      },
      "engines": {
       "dsh": "0.2.1-rc.5"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@gluztm/dsh-chief",
-   "title": {
-    "en": "dsh-chief",
-    "zh": "dsh-chief"
-   },
-   "description": {
-    "en": "AI 协作范式革命：你的AI助手，从管理对话到管理任务。对话可以换，任务接着做。任务线串起目标、任务板与工程档案，支持只读复核和项目记忆隔离。DeepSeek Harness task lines keep goals, boards and project notes across chats.",
-    "zh": "换对话也不丢任务，任务线串起目标、任务板和项目档案，还能只读复核、隔离项目记忆。"
-   },
-   "author": "gluztm",
-   "homepage": "https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/",
-   "repository": {
-    "url": "https://github.com/gluztm/dsh-chief"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797226471,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/gluztm/dsh-chief",
-      "commit": "04b35af0a73aed9cf5969b0d9e6a447b8c2bd6e9"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.2"
      }
     }
    ]
@@ -1377,11 +1377,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797274708,
+     "publishTimestamp": 1797433772,
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "069696f9a27e393ffcd3095840997918c6ace7c3"
+      "commit": "a1f446e0efd88ab7fb0dd562fd8ca3c498646228"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1570,36 +1570,6 @@
    ]
   },
   {
-   "name": "@andersen216/dsh-whale-girl-live2d",
-   "title": {
-    "en": "dsh-whale-girl-live2d",
-    "zh": "dsh-whale-girl-live2d"
-   },
-   "description": {
-    "en": "🐋 鲸鱼娘桌宠 · Whale Girl Live2D —— DSH（DeepSeek Harness）Web 界面里的 Live2D 桌宠：跟着 agent 的真实状态换表情与动作，点一下就能直接跟 agent 说话，右键是钱包。A Live2D desktop pet for the DSH Web UI. 安装 Install: dsh plugin --profile web add github:Andersen216/dsh-whale-girl-live2d",
-    "zh": "DSH 网页界面里的鲸鱼娘 Live2D 桌宠，跟着 agent 状态变表情动作，点一下就能聊天，右键开钱包。"
-   },
-   "author": "Andersen216",
-   "homepage": "https://github.com/Andersen216/dsh-whale-girl-live2d#-安装--install",
-   "repository": {
-    "url": "https://github.com/Andersen216/dsh-whale-girl-live2d"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1792514475,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Andersen216/dsh-whale-girl-live2d",
-      "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@luminousyyh/skill-wb-exec",
    "title": {
     "en": "skill-wb-exec",
@@ -1622,6 +1592,36 @@
       "type": "git",
       "url": "https://github.com/Luminousyyh/skill-wb-exec",
       "commit": "f02c7f259bab490722dc2f2adc41481500cfd61d"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@andersen216/dsh-whale-girl-live2d",
+   "title": {
+    "en": "dsh-whale-girl-live2d",
+    "zh": "dsh-whale-girl-live2d"
+   },
+   "description": {
+    "en": "🐋 鲸鱼娘桌宠 · Whale Girl Live2D —— DSH（DeepSeek Harness）Web 界面里的 Live2D 桌宠：跟着 agent 的真实状态换表情与动作，点一下就能直接跟 agent 说话，右键是钱包。A Live2D desktop pet for the DSH Web UI. 安装 Install: dsh plugin --profile web add github:Andersen216/dsh-whale-girl-live2d",
+    "zh": "DSH 网页界面里的鲸鱼娘 Live2D 桌宠，跟着 agent 状态变表情动作，点一下就能聊天，右键开钱包。"
+   },
+   "author": "Andersen216",
+   "homepage": "https://github.com/Andersen216/dsh-whale-girl-live2d#-安装--install",
+   "repository": {
+    "url": "https://github.com/Andersen216/dsh-whale-girl-live2d"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1792514475,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Andersen216/dsh-whale-girl-live2d",
+      "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1707,14 +1707,14 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797340018,
+     "publishTimestamp": 1797433767,
      "source": {
       "type": "git",
       "url": "https://github.com/Vncntvx/dsh-zotero",
-      "commit": "c503a371f2bf883207db23b33097b9f9298ce53f"
+      "commit": "498501a55ec7a5165face96fef74dc6f9909dcdd"
      },
      "engines": {
-      "dsh": ">=0.3.0-rc.1"
+      "dsh": ">=0.3.0-rc.3"
      }
     }
    ]
@@ -2020,36 +2020,6 @@
    ]
   },
   {
-   "name": "@c3ll256/dsh-toy",
-   "title": {
-    "en": "dsh-toy",
-    "zh": "dsh-toy"
-   },
-   "description": {
-    "en": "Toy Control Protocol for DSH",
-    "zh": "给 DeepSeek Harness 加个玩具控制协议，让你能远程操控和调试插件，玩起来更顺手。"
-   },
-   "author": "c3ll256",
-   "homepage": "https://github.com/c3ll256/dsh-toy",
-   "repository": {
-    "url": "https://github.com/c3ll256/dsh-toy"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1788872757,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/c3ll256/dsh-toy",
-      "commit": "51b582507aa8aad8332e1a5b5a0bc2ae607f4860"
-     },
-     "engines": {
-      "dsh": "^0.1.2-rc.1"
-     }
-    }
-   ]
-  },
-  {
    "name": "@yiheng-guo/dsh-boot-animation-pro",
    "title": {
     "en": "dsh-boot-animation-pro",
@@ -2075,6 +2045,36 @@
      },
      "engines": {
       "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@c3ll256/dsh-toy",
+   "title": {
+    "en": "dsh-toy",
+    "zh": "dsh-toy"
+   },
+   "description": {
+    "en": "Toy Control Protocol for DSH",
+    "zh": "给 DeepSeek Harness 加个玩具控制协议，让你能远程操控和调试插件，玩起来更顺手。"
+   },
+   "author": "c3ll256",
+   "homepage": "https://github.com/c3ll256/dsh-toy",
+   "repository": {
+    "url": "https://github.com/c3ll256/dsh-toy"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1788872757,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/c3ll256/dsh-toy",
+      "commit": "51b582507aa8aad8332e1a5b5a0bc2ae607f4860"
+     },
+     "engines": {
+      "dsh": "^0.1.2-rc.1"
      }
     }
    ]
@@ -2110,6 +2110,36 @@
    ]
   },
   {
+   "name": "@drscrewdriver/dsh-browser-cdp",
+   "title": {
+    "en": "dsh-browser-cdp",
+    "zh": "dsh-browser-cdp"
+   },
+   "description": {
+    "en": "多环境支持DSH 浏览器插件：让 Agent 通过 CDP 接入真实 Chrome edge ego-lite browser tabbit —— 远程目标序列与激活、实时视频/截图回传、登录导入。Remote-CDP agent browser for DeepSeek Harness.",
+    "zh": "让 Agent 通过 CDP 接管真实 Chrome，能远程操作、实时看画面、导入登录状态，浏览器自动化更省心。"
+   },
+   "author": "drscrewdriver",
+   "homepage": "https://www.npmjs.com/package/dsh-browser-cdp",
+   "repository": {
+    "url": "https://github.com/drscrewdriver/dsh-browser-cdp"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1797436106,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/drscrewdriver/dsh-browser-cdp",
+      "commit": "53d12aaa8adea7f6b724e643e3fdb4601e313645"
+     },
+     "engines": {
+      "dsh": "^0.2.1-rc.3"
+     }
+    }
+   ]
+  },
+  {
    "name": "@aitabby/dockyard-dsh",
    "title": {
     "en": "dockyard-dsh",
@@ -2127,11 +2157,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797321121,
+     "publishTimestamp": 1797415667,
      "source": {
       "type": "git",
       "url": "https://github.com/AITabby/dockyard-dsh",
-      "commit": "7fe74890da8d90211550690d51a05774de02d6f7"
+      "commit": "bb0cde40ac8c015952330f6318910934610ef378"
      },
      "engines": {
       "dsh": ">=0.1.7-alpha.2"
@@ -2170,61 +2200,31 @@
    ]
   },
   {
-   "name": "@drscrewdriver/dsh-browser-cdp",
+   "name": "@xiazhi88/dshgo",
    "title": {
-    "en": "dsh-browser-cdp",
-    "zh": "dsh-browser-cdp"
+    "en": "dshgo",
+    "zh": "dshgo"
    },
    "description": {
-    "en": "多环境支持DSH 浏览器插件：让 Agent 通过 CDP 接入真实 Chrome edge ego-lite browser tabbit —— 远程目标序列与激活、实时视频/截图回传、登录导入。Remote-CDP agent browser for DeepSeek Harness.",
-    "zh": "让 Agent 通过 CDP 接管真实 Chrome，能远程操作、实时看画面、导入登录状态，浏览器自动化更省心。"
+    "en": "DSH Go —— 在手机/平板上用 DeepSeek Harness。Android App + 让电脑可达的 DSH 插件。",
+    "zh": "装个安卓 App，再给电脑加个插件，就能在手机平板上随时用 DSH，还能收通知、传附件。"
    },
-   "author": "drscrewdriver",
-   "homepage": "https://www.npmjs.com/package/dsh-browser-cdp",
+   "author": "xiazhi88",
+   "homepage": "https://github.com/xiazhi88/dshgo",
    "repository": {
-    "url": "https://github.com/drscrewdriver/dsh-browser-cdp"
+    "url": "https://github.com/xiazhi88/dshgo"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797336182,
+     "publishTimestamp": 1789748145,
      "source": {
       "type": "git",
-      "url": "https://github.com/drscrewdriver/dsh-browser-cdp",
-      "commit": "db2aa889edee5b27c0afbf67bff1d6172ce39c05"
+      "url": "https://github.com/xiazhi88/dshgo",
+      "commit": "f213fb4b861178e71025465d0f1d6fb659444e2c"
      },
      "engines": {
-      "dsh": "^0.2.1-rc.3"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@wm-coder/custom-first-control-prompt",
-   "title": {
-    "en": "custom-first-control-prompt",
-    "zh": "custom-first-control-prompt"
-   },
-   "description": {
-    "en": "DeepSeek Harness plugin for insert custom prompt",
-    "zh": "允许你在对话开头优先插入自定义提示词，灵活覆盖默认设定，精准把控AI的初始指令。"
-   },
-   "author": "WM-CODER",
-   "homepage": "https://github.com/WM-CODER/custom-first-control-prompt",
-   "repository": {
-    "url": "https://github.com/WM-CODER/custom-first-control-prompt"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1788262015,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/WM-CODER/custom-first-control-prompt",
-      "commit": "cab57abe28d565839e026e0018b292aa32d55531"
-     },
-     "engines": {
-      "dsh": "0.1.x"
+      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -2260,31 +2260,31 @@
    ]
   },
   {
-   "name": "@xiazhi88/dshgo",
+   "name": "@wm-coder/custom-first-control-prompt",
    "title": {
-    "en": "dshgo",
-    "zh": "dshgo"
+    "en": "custom-first-control-prompt",
+    "zh": "custom-first-control-prompt"
    },
    "description": {
-    "en": "DSH Go —— 在手机/平板上用 DeepSeek Harness。Android App + 让电脑可达的 DSH 插件。",
-    "zh": "装个安卓 App，再给电脑加个插件，就能在手机平板上随时用 DSH，还能收通知、传附件。"
+    "en": "DeepSeek Harness plugin for insert custom prompt",
+    "zh": "允许你在对话开头优先插入自定义提示词，灵活覆盖默认设定，精准把控AI的初始指令。"
    },
-   "author": "xiazhi88",
-   "homepage": "https://github.com/xiazhi88/dshgo",
+   "author": "WM-CODER",
+   "homepage": "https://github.com/WM-CODER/custom-first-control-prompt",
    "repository": {
-    "url": "https://github.com/xiazhi88/dshgo"
+    "url": "https://github.com/WM-CODER/custom-first-control-prompt"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1789748145,
+     "publishTimestamp": 1788262015,
      "source": {
       "type": "git",
-      "url": "https://github.com/xiazhi88/dshgo",
-      "commit": "f213fb4b861178e71025465d0f1d6fb659444e2c"
+      "url": "https://github.com/WM-CODER/custom-first-control-prompt",
+      "commit": "cab57abe28d565839e026e0018b292aa32d55531"
      },
      "engines": {
-      "dsh": ">=0.1.0"
+      "dsh": "0.1.x"
      }
     }
    ]
@@ -2367,11 +2367,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797331583,
+     "publishTimestamp": 1797418069,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-plugin-guide",
-      "commit": "cd52a8dc8d79f5874fcf5365ad38069ff118bd69"
+      "commit": "0a04e1ae9943244e94487bd90ddea30f8b159fe8"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
