@@ -91,7 +91,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "de7cc15ecb62093268df93e52bab7260145f2325"
+      "commit": "e96db80146b823fbf73ff690c9a7b6418feeb161"
      },
      "engines": {
       "dsh": "^0.3.0-rc.4"
@@ -151,7 +151,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/QingYunA/answer-me-with-html",
-      "commit": "954545c7b6b8fefb18890be5bc8dfe65ce8882e6"
+      "commit": "2025df59acca9ebf3eccb3cd3ccb73b9fac6157a"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -481,7 +481,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/XDTrees/dsh-xdpool",
-      "commit": "71c02558b07210cf050bba655a257cfb52c053dc"
+      "commit": "8e2b974b6c1df0dc8989eb7ab140444c4274d33d"
      },
      "engines": {
       "dsh": "0.1.5-rc.2"
@@ -871,7 +871,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/keli-wen/cospan",
-      "commit": "84e99592dacbd4c4fd64e4a0b8c4509a0bbd5bd7"
+      "commit": "fd0e4f06688886cd9b588d6bac46bb4618a5afbe"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1051,37 +1051,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume",
-      "commit": "64e141df933ece74abfbde1e567a45985844d807"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@momasiku/dsh-pilot",
-   "title": {
-    "en": "dsh-pilot",
-    "zh": "dsh-pilot"
-   },
-   "description": {
-    "en": "DeepSeek Harness 的桌面自动化：给整台 Windows 机器装上眼睛和手。可以做人能做的任何事，包括且不仅限于CAD，WPS，浏览器操作，发微信。安全，快速，可靠，聪明，人性化。",
-    "zh": "给 DeepSeek Harness 装上眼睛和手，能截屏看桌面、操控鼠标键盘，一句话跑完整个电脑操作任务。"
-   },
-   "author": "momasiku",
-   "homepage": "https://www.npmjs.com/package/@momasiku/dsh-pilot",
-   "repository": {
-    "url": "https://github.com/momasiku/dsh-pilot"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797123843,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/momasiku/dsh-pilot",
-      "commit": "150d12f11343b9f9342e6a45697efd47de5cbdcb"
+      "commit": "05ad8574747e82ceab08881ca316320a117fc4d4"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1120,6 +1090,36 @@
    ]
   },
   {
+   "name": "@momasiku/dsh-pilot",
+   "title": {
+    "en": "dsh-pilot",
+    "zh": "dsh-pilot"
+   },
+   "description": {
+    "en": "DeepSeek Harness 的桌面自动化：给整台 Windows 机器装上眼睛和手。可以做人能做的任何事，包括且不仅限于CAD，WPS，浏览器操作，发微信。安全，快速，可靠，聪明，人性化。",
+    "zh": "给 DeepSeek Harness 装上眼睛和手，能截屏看桌面、操控鼠标键盘，一句话跑完整个电脑操作任务。"
+   },
+   "author": "momasiku",
+   "homepage": "https://www.npmjs.com/package/@momasiku/dsh-pilot",
+   "repository": {
+    "url": "https://github.com/momasiku/dsh-pilot"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1797123843,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/momasiku/dsh-pilot",
+      "commit": "150d12f11343b9f9342e6a45697efd47de5cbdcb"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@hsiangnianian/dsh-auto-continue",
    "title": {
     "en": "dsh-auto-continue",
@@ -1141,7 +1141,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/HsiangNianian/dsh-auto-continue",
-      "commit": "0a776726d2be4533b746dfc450ed8d21acb18f01"
+      "commit": "3c8960fdcde034a6aeb6371037b1ef3d44329ff7"
      },
      "engines": {
       "dsh": "0.3.0-rc.1"
@@ -1291,7 +1291,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/lire1131/dsh-undo-savepoint",
-      "commit": "58018c7bf942b113bca91b70c6d50bc2bb9b3256"
+      "commit": "a4fb27d59d7fb3bc9e7e0d98e00c806b2c9aa534"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1330,36 +1330,6 @@
    ]
   },
   {
-   "name": "@frostming/dsh-hongguo",
-   "title": {
-    "en": "dsh-hongguo",
-    "zh": "dsh-hongguo"
-   },
-   "description": {
-    "en": "DSH plugin: watch Hongguo short dramas in the right sidebar while the agent works (built on openhongguo)",
-    "zh": "在右侧边栏偷偷播短剧，Agent 干活时提醒你打开，摸鱼追剧两不误。"
-   },
-   "author": "frostming",
-   "homepage": "https://github.com/frostming/dsh-hongguo",
-   "repository": {
-    "url": "https://github.com/frostming/dsh-hongguo"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797325548,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/frostming/dsh-hongguo",
-      "commit": "9c4823d496cef2d49928919a6511fb1a65317e4b"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@e2mcc/dsh-popout-sidebar",
    "title": {
     "en": "dsh-popout-sidebar",
@@ -1390,31 +1360,31 @@
    ]
   },
   {
-   "name": "@graysilver/dsh-evolve-modes",
+   "name": "@frostming/dsh-hongguo",
    "title": {
-    "en": "dsh-evolve-modes",
-    "zh": "dsh-evolve-modes"
+    "en": "dsh-hongguo",
+    "zh": "dsh-hongguo"
    },
    "description": {
-    "en": "让 Agent 的工作方式可组合、可审查、可持续改进，最终实现 Agent Self Evoling。 DeepSeek Harness Web plugin with composable task controls and isolated, human-reviewed self-evolution.",
-    "zh": "让 Agent 的工作方式可组合、可审查、可持续改进，实现自我进化。"
+    "en": "DSH plugin: watch Hongguo short dramas in the right sidebar while the agent works (built on openhongguo)",
+    "zh": "在右侧边栏偷偷播短剧，Agent 干活时提醒你打开，摸鱼追剧两不误。"
    },
-   "author": "GraySilver",
-   "homepage": "https://www.npmjs.com/package/@graysilver/dsh-evolve-modes",
+   "author": "frostming",
+   "homepage": "https://github.com/frostming/dsh-hongguo",
    "repository": {
-    "url": "https://github.com/GraySilver/dsh-evolve-modes"
+    "url": "https://github.com/frostming/dsh-hongguo"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1793868445,
+     "publishTimestamp": 1797325548,
      "source": {
       "type": "git",
-      "url": "https://github.com/GraySilver/dsh-evolve-modes",
-      "commit": "1b8753fc905e440cedc06e78a20176398a8b2aff"
+      "url": "https://github.com/frostming/dsh-hongguo",
+      "commit": "9c4823d496cef2d49928919a6511fb1a65317e4b"
      },
      "engines": {
-      "dsh": "0.2.1-rc.5"
+      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -1445,6 +1415,36 @@
      },
      "engines": {
       "dsh": ">=0.2.1-rc.2"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@graysilver/dsh-evolve-modes",
+   "title": {
+    "en": "dsh-evolve-modes",
+    "zh": "dsh-evolve-modes"
+   },
+   "description": {
+    "en": "让 Agent 的工作方式可组合、可审查、可持续改进，最终实现 Agent Self Evoling。 DeepSeek Harness Web plugin with composable task controls and isolated, human-reviewed self-evolution.",
+    "zh": "让 Agent 的工作方式可组合、可审查、可持续改进，实现自我进化。"
+   },
+   "author": "GraySilver",
+   "homepage": "https://www.npmjs.com/package/@graysilver/dsh-evolve-modes",
+   "repository": {
+    "url": "https://github.com/GraySilver/dsh-evolve-modes"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1793868445,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/GraySilver/dsh-evolve-modes",
+      "commit": "1b8753fc905e440cedc06e78a20176398a8b2aff"
+     },
+     "engines": {
+      "dsh": "0.2.1-rc.5"
      }
     }
    ]
@@ -1801,7 +1801,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "b54418b4b5ea5d6688eac1a0707e04b9d6f5b141"
+      "commit": "070a34cb2e5914eb88e25a755fad1b74ea9a3563"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1831,7 +1831,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-permission-rules",
-      "commit": "12d2e026bcecf669593c0367332bf62625da2f44"
+      "commit": "5e2e232f77775967fbdb3c9f67d881761217815b"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
@@ -1861,7 +1861,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Ianzhyh/workbuddy-to-dsh",
-      "commit": "13ddeaf8e911eda9ef9073cd3ce924d387bb95db"
+      "commit": "0a1a22bfa5f0f47fd8a11eb735ff130a0cd9fb1b"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1900,36 +1900,6 @@
    ]
   },
   {
-   "name": "@rosynb666/dsh-whale-catch",
-   "title": {
-    "en": "dsh-whale-catch",
-    "zh": "dsh-whale-catch"
-   },
-   "description": {
-    "en": "深海鱼篓：给 DeepSeek Harness 的零登记交付物篮子——右侧栏 Document Preview 预览、行内差异、搜索排序、一键打包 zip 与归档。Zero-registration deliverable basket for DeepSeek Harness.",
-    "zh": "本场会话产出的文件自动收进鱼篓，右侧栏预览、看差异、一键打包 zip 或归档，不用手动登记。"
-   },
-   "author": "Rosynb666",
-   "homepage": "https://npmjs.com/package/dsh-whale-catch",
-   "repository": {
-    "url": "https://github.com/Rosynb666/dsh-whale-catch"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797440069,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Rosynb666/dsh-whale-catch",
-      "commit": "7ce8c109e0117e3522602a5a7061a269baa311ac"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@aa2246740/dsh-better-display",
    "title": {
     "en": "dsh-better-display",
@@ -1955,6 +1925,36 @@
      },
      "engines": {
       "dsh": "0.3.0-rc.1"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@rosynb666/dsh-whale-catch",
+   "title": {
+    "en": "dsh-whale-catch",
+    "zh": "dsh-whale-catch"
+   },
+   "description": {
+    "en": "深海鱼篓：给 DeepSeek Harness 的零登记交付物篮子——右侧栏 Document Preview 预览、行内差异、搜索排序、一键打包 zip 与归档。Zero-registration deliverable basket for DeepSeek Harness.",
+    "zh": "本场会话产出的文件自动收进鱼篓，右侧栏预览、看差异、一键打包 zip 或归档，不用手动登记。"
+   },
+   "author": "Rosynb666",
+   "homepage": "https://npmjs.com/package/dsh-whale-catch",
+   "repository": {
+    "url": "https://github.com/Rosynb666/dsh-whale-catch"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1797440069,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Rosynb666/dsh-whale-catch",
+      "commit": "7ce8c109e0117e3522602a5a7061a269baa311ac"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -2110,36 +2110,6 @@
    ]
   },
   {
-   "name": "@titanwings/dsh-automation",
-   "title": {
-    "en": "dsh-automation",
-    "zh": "dsh-automation"
-   },
-   "description": {
-    "en": "DSH 自动化插件：让 Coding 任务按计划在全新 Agent Session 中运行，并由用户或 Agent 创建和管理定时任务。 / Run coding tasks in fresh Agent sessions and manage schedules from DSH Web or an Agent.",
-    "zh": "定时在全新 Agent 会话中自动运行 Coding 任务，支持在网页或通过 Agent 灵活创建和管理计划任务。"
-   },
-   "author": "titanwings",
-   "homepage": "https://github.com/titanwings/dsh-automation",
-   "repository": {
-    "url": "https://github.com/titanwings/dsh-automation"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1788869348,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/titanwings/dsh-automation",
-      "commit": "0d73a4e03639d4f63d0771ae4490e2718b7e7aa0"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@luminousyyh/skill-wb-exec",
    "title": {
     "en": "skill-wb-exec",
@@ -2162,6 +2132,36 @@
       "type": "git",
       "url": "https://github.com/Luminousyyh/skill-wb-exec",
       "commit": "f02c7f259bab490722dc2f2adc41481500cfd61d"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@titanwings/dsh-automation",
+   "title": {
+    "en": "dsh-automation",
+    "zh": "dsh-automation"
+   },
+   "description": {
+    "en": "DSH 自动化插件：让 Coding 任务按计划在全新 Agent Session 中运行，并由用户或 Agent 创建和管理定时任务。 / Run coding tasks in fresh Agent sessions and manage schedules from DSH Web or an Agent.",
+    "zh": "定时在全新 Agent 会话中自动运行 Coding 任务，支持在网页或通过 Agent 灵活创建和管理计划任务。"
+   },
+   "author": "titanwings",
+   "homepage": "https://github.com/titanwings/dsh-automation",
+   "repository": {
+    "url": "https://github.com/titanwings/dsh-automation"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1788869348,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/titanwings/dsh-automation",
+      "commit": "0d73a4e03639d4f63d0771ae4490e2718b7e7aa0"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -2251,7 +2251,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Vncntvx/dsh-zotero",
-      "commit": "498501a55ec7a5165face96fef74dc6f9909dcdd"
+      "commit": "7cc1c4bf510207a7fbcf37b2d7ec0d6eb83964c9"
      },
      "engines": {
       "dsh": ">=0.3.0-rc.3"
@@ -2380,31 +2380,31 @@
    ]
   },
   {
-   "name": "@unclek/dsh-think-translate",
+   "name": "@tonyzdev/dsh-session-messaging",
    "title": {
-    "en": "dsh-think-translate",
-    "zh": "dsh-think-translate"
+    "en": "dsh-session-messaging",
+    "zh": "dsh-session-messaging"
    },
    "description": {
-    "en": "Translate the reasoning / thinking chain (chain-of-thought), task cards and answers of the DeepSeek Harness Web UI into one of 8 target languages",
-    "zh": "把 DeepSeek Harness 网页里的思考链、任务卡和回答一键翻成 8 种语言，看 AI 推理不再卡在英文上。"
+    "en": "DeepSeek Harness plugin: let top-level sessions find, message, and spawn each other (session_list / session_send_message / session_create) · 支持一句话让 DSH 自动安装",
+    "zh": "让 DSH 会话之间互相找得到、发消息、开新会话派活，多会话协作更顺手。"
    },
-   "author": "UncleK",
-   "homepage": "https://github.com/UncleK/dsh-think-translate",
+   "author": "tonyzdev",
+   "homepage": "https://github.com/tonyzdev/dsh-session-messaging",
    "repository": {
-    "url": "https://github.com/UncleK/dsh-think-translate"
+    "url": "https://github.com/tonyzdev/dsh-session-messaging"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797078192,
+     "publishTimestamp": 1793822142,
      "source": {
       "type": "git",
-      "url": "https://github.com/UncleK/dsh-think-translate",
-      "commit": "7ce75e7739cd23cf2413ce13583bb08500ba4d92"
+      "url": "https://github.com/tonyzdev/dsh-session-messaging",
+      "commit": "69a97309ab3462249bdd02802d700ed93d08c55f"
      },
      "engines": {
-      "dsh": ">=0.1.0-rc.6"
+      "dsh": ">=0.1.0"
      }
     }
    ]
