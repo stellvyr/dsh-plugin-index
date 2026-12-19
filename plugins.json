@@ -87,11 +87,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797527223,
+     "publishTimestamp": 1797585170,
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "e96db80146b823fbf73ff690c9a7b6418feeb161"
+      "commit": "60af69bbbcd253c092ba7d5c666b1fba9a84c645"
      },
      "engines": {
       "dsh": "^0.3.0-rc.4"
@@ -147,7 +147,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797450850,
+     "publishTimestamp": 1797581112,
      "source": {
       "type": "git",
       "url": "https://github.com/QingYunA/answer-me-with-html",
@@ -271,7 +271,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/yexi-by/dsh-unrestricted",
-      "commit": "6380eeadd8e9eb126cd5e06128f0e71c345f622f"
+      "commit": "c619cf68cd71dee6cac27e0845c072e0a2eb5520"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -477,11 +477,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797483628,
+     "publishTimestamp": 1797616307,
      "source": {
       "type": "git",
       "url": "https://github.com/XDTrees/dsh-xdpool",
-      "commit": "8e2b974b6c1df0dc8989eb7ab140444c4274d33d"
+      "commit": "536a2d2e6e2c57bd27d5bfb20d44346eb5f79df4"
      },
      "engines": {
       "dsh": "0.1.5-rc.2"
@@ -610,36 +610,6 @@
    ]
   },
   {
-   "name": "@fanqi89/dsh-craft-anything",
-   "title": {
-    "en": "dsh-craft-anything",
-    "zh": "dsh-craft-anything"
-   },
-   "description": {
-    "en": "Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page, a CLI runner and a SHA256-verified installer. 把 Craft Anything 接入 DSH 的插件。",
-    "zh": "把本地 craft-anything CLI 接进 DeepSeek Harness，在输入框一键切换净室/深度模式，还能跑命令、看状态、校验安装包。"
-   },
-   "author": "Fanqi89",
-   "homepage": "https://github.com/storytold/craft-anything",
-   "repository": {
-    "url": "https://github.com/Fanqi89/dsh-craft-anything"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1795410532,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Fanqi89/dsh-craft-anything",
-      "commit": "8362f0180e545b2c57cc587be1f3638ef71634d0"
-     },
-     "engines": {
-      "dsh": ">=0.2.1-rc.2"
-     }
-    }
-   ]
-  },
-  {
    "name": "@xqpsec/dsh-jailbreak",
    "title": {
     "en": "dsh-jailbreak",
@@ -665,6 +635,36 @@
      },
      "engines": {
       "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@fanqi89/dsh-craft-anything",
+   "title": {
+    "en": "dsh-craft-anything",
+    "zh": "dsh-craft-anything"
+   },
+   "description": {
+    "en": "Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page, a CLI runner and a SHA256-verified installer. 把 Craft Anything 接入 DSH 的插件。",
+    "zh": "把本地 craft-anything CLI 接进 DeepSeek Harness，在输入框一键切换净室/深度模式，还能跑命令、看状态、校验安装包。"
+   },
+   "author": "Fanqi89",
+   "homepage": "https://github.com/storytold/craft-anything",
+   "repository": {
+    "url": "https://github.com/Fanqi89/dsh-craft-anything"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1795410532,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Fanqi89/dsh-craft-anything",
+      "commit": "8362f0180e545b2c57cc587be1f3638ef71634d0"
+     },
+     "engines": {
+      "dsh": ">=0.2.1-rc.2"
      }
     }
    ]
@@ -777,7 +777,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797508140,
+     "publishTimestamp": 1797593348,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
@@ -867,11 +867,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797527726,
+     "publishTimestamp": 1797599038,
      "source": {
       "type": "git",
       "url": "https://github.com/keli-wen/cospan",
-      "commit": "fd0e4f06688886cd9b588d6bac46bb4618a5afbe"
+      "commit": "e2dec7fc9124f9d9dc38c67a8283a05fbfe2ea02"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -991,7 +991,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-auto-review",
-      "commit": "cda1ae6d2468606d5cddf3224ff541802629d927"
+      "commit": "8838ce4bb543b3cc92b1269ddb4f2b57864bae4e"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
@@ -1047,11 +1047,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797500451,
+     "publishTimestamp": 1797586105,
      "source": {
       "type": "git",
       "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume",
-      "commit": "05ad8574747e82ceab08881ca316320a117fc4d4"
+      "commit": "18c5edeca418d9640b4ec12b3d44fa9f968c01d0"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1137,7 +1137,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797233212,
+     "publishTimestamp": 1797570888,
      "source": {
       "type": "git",
       "url": "https://github.com/HsiangNianian/dsh-auto-continue",
@@ -1171,7 +1171,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-research-report",
-      "commit": "1f9ce4b12ace592839434be474c64e93d58dfc9a"
+      "commit": "69e0cae22d97f79d09c282ea061a4e586c640d23"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
@@ -1270,36 +1270,6 @@
    ]
   },
   {
-   "name": "@lire1131/dsh-undo-savepoint",
-   "title": {
-    "en": "dsh-undo-savepoint",
-    "zh": "dsh-undo-savepoint"
-   },
-   "description": {
-    "en": "DSH crash-rescue plugin: undo config & plugin-code changes, secret-safe snapshots, one-click SAFE MODE, plus offline CLI/GUI that work even when DSH won't boot.",
-    "zh": "DSH 崩溃救急插件：一键撤销配置和插件改动、快照备份，还能在 DSH 起不来时用离线工具救回。"
-   },
-   "author": "lire1131",
-   "homepage": "https://github.com/lire1131/dsh-undo-savepoint",
-   "repository": {
-    "url": "https://github.com/lire1131/dsh-undo-savepoint"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797262419,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/lire1131/dsh-undo-savepoint",
-      "commit": "a4fb27d59d7fb3bc9e7e0d98e00c806b2c9aa534"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@gluztm/dsh-chief",
    "title": {
     "en": "dsh-chief",
@@ -1321,7 +1291,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/gluztm/dsh-chief",
-      "commit": "73339020e2f5ae62e7e42e676ceb454a792dd56e"
+      "commit": "663cabbbeb8fcbafbbae54376c29106672b4d774"
      },
      "engines": {
       "dsh": ">=0.2.2-rc.2"
@@ -1330,28 +1300,28 @@
    ]
   },
   {
-   "name": "@e2mcc/dsh-popout-sidebar",
+   "name": "@lire1131/dsh-undo-savepoint",
    "title": {
-    "en": "dsh-popout-sidebar",
-    "zh": "dsh-popout-sidebar"
+    "en": "dsh-undo-savepoint",
+    "zh": "dsh-undo-savepoint"
    },
    "description": {
-    "en": "A sidebar can pop out a separate browser tab (drag it to another monitor)",
-    "zh": "侧边栏展示文件树和产物，支持多种预览，还能弹出成独立标签页拖到别的显示器看。"
+    "en": "DSH crash-rescue plugin: undo config & plugin-code changes, secret-safe snapshots, one-click SAFE MODE, plus offline CLI/GUI that work even when DSH won't boot.",
+    "zh": "DSH 崩溃救急插件：一键撤销配置和插件改动、快照备份，还能在 DSH 起不来时用离线工具救回。"
    },
-   "author": "e2mcc",
-   "homepage": "https://github.com/e2mcc/dsh-popout-sidebar",
+   "author": "lire1131",
+   "homepage": "https://github.com/lire1131/dsh-undo-savepoint",
    "repository": {
-    "url": "https://github.com/e2mcc/dsh-popout-sidebar"
+    "url": "https://github.com/lire1131/dsh-undo-savepoint"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1791656733,
+     "publishTimestamp": 1797607742,
      "source": {
       "type": "git",
-      "url": "https://github.com/e2mcc/dsh-popout-sidebar",
-      "commit": "f2c72d6b39df536072c075b1f0c55eff84b12e77"
+      "url": "https://github.com/lire1131/dsh-undo-savepoint",
+      "commit": "aedd2b98255b80c7c9ec242a814aaae20e98edcf"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1382,6 +1352,36 @@
       "type": "git",
       "url": "https://github.com/frostming/dsh-hongguo",
       "commit": "9c4823d496cef2d49928919a6511fb1a65317e4b"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@e2mcc/dsh-popout-sidebar",
+   "title": {
+    "en": "dsh-popout-sidebar",
+    "zh": "dsh-popout-sidebar"
+   },
+   "description": {
+    "en": "A sidebar can pop out a separate browser tab (drag it to another monitor)",
+    "zh": "侧边栏展示文件树和产物，支持多种预览，还能弹出成独立标签页拖到别的显示器看。"
+   },
+   "author": "e2mcc",
+   "homepage": "https://github.com/e2mcc/dsh-popout-sidebar",
+   "repository": {
+    "url": "https://github.com/e2mcc/dsh-popout-sidebar"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1791656733,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/e2mcc/dsh-popout-sidebar",
+      "commit": "f2c72d6b39df536072c075b1f0c55eff84b12e77"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1501,7 +1501,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/hkkz9522/dsh-session-manager",
-      "commit": "bc73536ab08b461eec53ad75ff6722ce82bb701b"
+      "commit": "5ee11ff25b3e0217230a722f5cef6e3b471fbb36"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1561,7 +1561,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/2026heshao/dsh-armory",
-      "commit": "c261b28389844ca25464bebd3fff8e1ba9a63a78"
+      "commit": "0105c4b0177beba6e146912f2c6e287c2850dcc6"
      },
      "engines": {
       "dsh": ">=0.1.5-rc.1"
@@ -1681,7 +1681,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-memento",
-      "commit": "5bb111ff4ec0468626f230f9394bebd0f3c0faf5"
+      "commit": "d6ef92cb00f1f47eee30053e850600595e2867c9"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
@@ -1750,6 +1750,36 @@
    ]
   },
   {
+   "name": "@noob-stupid/dsh-plugin-gating-hub",
+   "title": {
+    "en": "dsh-plugin-gating-hub",
+    "zh": "dsh-plugin-gating-hub"
+   },
+   "description": {
+    "en": "A plugin manager and GitHub dsh-plugin marketplace for the DSH Web UI.",
+    "zh": "在 DSH Web 界面里管理插件、逛 GitHub 插件市场，还能安全升级和回滚。"
+   },
+   "author": "Noob-stupid",
+   "homepage": "https://github.com/Noob-stupid/dsh-plugin-hub/tree/main/docs",
+   "repository": {
+    "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1797622894,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
+      "commit": "124c0fee06ff5325e85e54b28f8707add252882e"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@tabbit-browser/dsh-tabbit",
    "title": {
     "en": "dsh-tabbit",
@@ -1780,36 +1810,6 @@
    ]
   },
   {
-   "name": "@noob-stupid/dsh-plugin-gating-hub",
-   "title": {
-    "en": "dsh-plugin-gating-hub",
-    "zh": "dsh-plugin-gating-hub"
-   },
-   "description": {
-    "en": "A plugin manager and GitHub dsh-plugin marketplace for the DSH Web UI.",
-    "zh": "在 DSH Web 界面里管理插件、逛 GitHub 插件市场，还能安全升级和回滚。"
-   },
-   "author": "Noob-stupid",
-   "homepage": "https://github.com/Noob-stupid/dsh-plugin-hub/tree/main/docs",
-   "repository": {
-    "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797500293,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "070a34cb2e5914eb88e25a755fad1b74ea9a3563"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@perrylink/dsh-permission-rules",
    "title": {
     "en": "dsh-permission-rules",
@@ -1827,11 +1827,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797486798,
+     "publishTimestamp": 1797592007,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-permission-rules",
-      "commit": "5e2e232f77775967fbdb3c9f67d881761217815b"
+      "commit": "ed25c6a7cea3b6d5c0554249999b10bed085fa2d"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
@@ -1857,11 +1857,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797512317,
+     "publishTimestamp": 1797607596,
      "source": {
       "type": "git",
       "url": "https://github.com/Ianzhyh/workbuddy-to-dsh",
-      "commit": "0a1a22bfa5f0f47fd8a11eb735ff130a0cd9fb1b"
+      "commit": "d71943173b2dda41291f9eb089cad59f6a76fcf4"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -2050,36 +2050,6 @@
    ]
   },
   {
-   "name": "@louke6572/dsh-dfy",
-   "title": {
-    "en": "dsh-Dfy",
-    "zh": "dsh-Dfy"
-   },
-   "description": {
-    "en": "DeepSeek Harness (DSH) all-in-one plugin: balance whale widget, 106-clip transparent desktop pet, QQ message card via SnowLuma, Bilibili interaction, local redacted memory. 一个 DSH 插件：小鲸鱼余额挂件 + 桌宠 + QQ 消息卡 + B站 + 双向脱敏记忆；数据只存本机。",
-    "zh": "小鲸鱼余额挂件加106段透明动画桌宠，还能收QQ消息卡、玩B站互动，记忆本地脱敏。"
-   },
-   "author": "louke6572",
-   "homepage": "https://github.com/louke6572/dsh-Dfy#readme",
-   "repository": {
-    "url": "https://github.com/louke6572/dsh-Dfy"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797250321,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/louke6572/dsh-Dfy",
-      "commit": "bfccc1a776a600f9f534ab9eeb2a4a253681fd1c"
-     },
-     "engines": {
-      "dsh": ">=0.2.1-rc.2"
-     }
-    }
-   ]
-  },
-  {
    "name": "@sanqi-normal/dsh-webui-market-plugin",
    "title": {
     "en": "dsh-webui-market-plugin",
@@ -2110,31 +2080,31 @@
    ]
   },
   {
-   "name": "@luminousyyh/skill-wb-exec",
+   "name": "@louke6572/dsh-dfy",
    "title": {
-    "en": "skill-wb-exec",
-    "zh": "skill-wb-exec"
+    "en": "dsh-Dfy",
+    "zh": "dsh-Dfy"
    },
    "description": {
-    "en": "Delegate bounded coding tasks to a headless WorkBuddy/CodeBuddy CLI agent from DeepSeek Harness — structured result, real diff, path whitelist and worktree isolation.",
-    "zh": "把有限的编码任务交给后台 CLI 代理执行，自动返回结构化结果和真实 diff，省心又安全。"
+    "en": "DeepSeek Harness (DSH) all-in-one plugin: balance whale widget, 106-clip transparent desktop pet, QQ message card via SnowLuma, Bilibili interaction, local redacted memory. 一个 DSH 插件：小鲸鱼余额挂件 + 桌宠 + QQ 消息卡 + B站 + 双向脱敏记忆；数据只存本机。",
+    "zh": "小鲸鱼余额挂件加106段透明动画桌宠，还能收QQ消息卡、玩B站互动，记忆本地脱敏。"
    },
-   "author": "Luminousyyh",
-   "homepage": "https://github.com/Luminousyyh/skill-wb-exec",
+   "author": "louke6572",
+   "homepage": "https://github.com/louke6572/dsh-Dfy#readme",
    "repository": {
-    "url": "https://github.com/Luminousyyh/skill-wb-exec"
+    "url": "https://github.com/louke6572/dsh-Dfy"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1794156537,
+     "publishTimestamp": 1797250321,
      "source": {
       "type": "git",
-      "url": "https://github.com/Luminousyyh/skill-wb-exec",
-      "commit": "f02c7f259bab490722dc2f2adc41481500cfd61d"
+      "url": "https://github.com/louke6572/dsh-Dfy",
+      "commit": "bfccc1a776a600f9f534ab9eeb2a4a253681fd1c"
      },
      "engines": {
-      "dsh": ">=0.1.0"
+      "dsh": ">=0.2.1-rc.2"
      }
     }
    ]
@@ -2200,6 +2170,36 @@
    ]
   },
   {
+   "name": "@luminousyyh/skill-wb-exec",
+   "title": {
+    "en": "skill-wb-exec",
+    "zh": "skill-wb-exec"
+   },
+   "description": {
+    "en": "Delegate bounded coding tasks to a headless WorkBuddy/CodeBuddy CLI agent from DeepSeek Harness — structured result, real diff, path whitelist and worktree isolation.",
+    "zh": "把有限的编码任务交给后台 CLI 代理执行，自动返回结构化结果和真实 diff，省心又安全。"
+   },
+   "author": "Luminousyyh",
+   "homepage": "https://github.com/Luminousyyh/skill-wb-exec",
+   "repository": {
+    "url": "https://github.com/Luminousyyh/skill-wb-exec"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1794156537,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Luminousyyh/skill-wb-exec",
+      "commit": "f02c7f259bab490722dc2f2adc41481500cfd61d"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@john-walks-slow/dsh-inject",
    "title": {
     "en": "dsh-inject",
@@ -2230,6 +2230,36 @@
    ]
   },
   {
+   "name": "@vibe-any/dsh-plugin-save-token",
+   "title": {
+    "en": "dsh-plugin-save-token",
+    "zh": "dsh-plugin-save-token"
+   },
+   "description": {
+    "en": "A DeepSeek Harness (dsh) dynamic plugin that cuts token cost without cutting model intelligence",
+    "zh": "自动精简过大的工具输出，在不牺牲模型能力的前提下大幅降低Token消耗，省钱又省心。"
+   },
+   "author": "vibe-any",
+   "homepage": "https://playwithai.fun",
+   "repository": {
+    "url": "https://github.com/vibe-any/dsh-plugin-save-token"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1792804576,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/vibe-any/dsh-plugin-save-token",
+      "commit": "eb85c421758e56d6a1ae8c87dd10f0d38e621559"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@vncntvx/dsh-zotero",
    "title": {
     "en": "dsh-zotero",
@@ -2247,14 +2277,14 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797433767,
+     "publishTimestamp": 1797580184,
      "source": {
       "type": "git",
       "url": "https://github.com/Vncntvx/dsh-zotero",
       "commit": "7cc1c4bf510207a7fbcf37b2d7ec0d6eb83964c9"
      },
      "engines": {
-      "dsh": ">=0.3.0-rc.3"
+      "dsh": ">=0.3.0-rc.4"
      }
     }
    ]
@@ -2281,40 +2311,10 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-mcp-panel",
-      "commit": "f16a2de9cc5e9435cb7e1189517211196ff9335b"
+      "commit": "9aa12f3760e83014d0b6b4c975f0320338bf59ae"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@vibe-any/dsh-plugin-save-token",
-   "title": {
-    "en": "dsh-plugin-save-token",
-    "zh": "dsh-plugin-save-token"
-   },
-   "description": {
-    "en": "A DeepSeek Harness (dsh) dynamic plugin that cuts token cost without cutting model intelligence",
-    "zh": "自动精简过大的工具输出，在不牺牲模型能力的前提下大幅降低Token消耗，省钱又省心。"
-   },
-   "author": "vibe-any",
-   "homepage": "https://playwithai.fun",
-   "repository": {
-    "url": "https://github.com/vibe-any/dsh-plugin-save-token"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1792804576,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/vibe-any/dsh-plugin-save-token",
-      "commit": "eb85c421758e56d6a1ae8c87dd10f0d38e621559"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -2380,31 +2380,31 @@
    ]
   },
   {
-   "name": "@tonyzdev/dsh-session-messaging",
+   "name": "@unclek/dsh-think-translate",
    "title": {
-    "en": "dsh-session-messaging",
-    "zh": "dsh-session-messaging"
+    "en": "dsh-think-translate",
+    "zh": "dsh-think-translate"
    },
    "description": {
-    "en": "DeepSeek Harness plugin: let top-level sessions find, message, and spawn each other (session_list / session_send_message / session_create) · 支持一句话让 DSH 自动安装",
-    "zh": "让 DSH 会话之间互相找得到、发消息、开新会话派活，多会话协作更顺手。"
+    "en": "Translate the reasoning / thinking chain (chain-of-thought), task cards and answers of the DeepSeek Harness Web UI into one of 8 target languages",
+    "zh": "把 DeepSeek Harness 网页里的思考链、任务卡和回答一键翻成 8 种语言，看 AI 推理不再卡在英文上。"
    },
-   "author": "tonyzdev",
-   "homepage": "https://github.com/tonyzdev/dsh-session-messaging",
+   "author": "UncleK",
+   "homepage": "https://github.com/UncleK/dsh-think-translate",
    "repository": {
-    "url": "https://github.com/tonyzdev/dsh-session-messaging"
+    "url": "https://github.com/UncleK/dsh-think-translate"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1793822142,
+     "publishTimestamp": 1797078192,
      "source": {
       "type": "git",
-      "url": "https://github.com/tonyzdev/dsh-session-messaging",
-      "commit": "69a97309ab3462249bdd02802d700ed93d08c55f"
+      "url": "https://github.com/UncleK/dsh-think-translate",
+      "commit": "7ce75e7739cd23cf2413ce13583bb08500ba4d92"
      },
      "engines": {
-      "dsh": ">=0.1.0"
+      "dsh": ">=0.1.0-rc.6"
      }
     }
    ]
