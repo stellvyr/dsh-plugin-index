@@ -31,7 +31,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/alchaincyf/nuwa-skill",
-      "commit": "f6bd92f972c79cf40b967551170be16c8b2b0e51"
+      "commit": "5512559b3a37f2466e28a421216c152bca2ccb5f"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -61,7 +61,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/alchaincyf/huashu-design",
-      "commit": "43dc901889c24750a5661fd8defdd98695c57155"
+      "commit": "5a9ece81e7774a1a1bbdbab8da55daef571e2b68"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -77,7 +77,7 @@
    },
    "description": {
     "en": "DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop",
-    "zh": "给 DSH 网页版装上一整套插件：任务看板、远程控制、SSH 终端、Git 可视化和主题皮肤，一键挂载。"
+    "zh": "给 DSH Web 界面装插件和主题的开源生态，创意工坊一键分发，不用改源码。"
    },
    "author": "zhu1090093659",
    "homepage": "https://dsh-market.com",
@@ -87,11 +87,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797690292,
+     "publishTimestamp": 1797773803,
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "605aaead624f068b71ba194b1a16236b76246617"
+      "commit": "b75058898bd43fb2be218d300b762624fcd95fea"
      },
      "engines": {
       "dsh": "^0.3.0-rc.4"
@@ -477,11 +477,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797700692,
+     "publishTimestamp": 1797796688,
      "source": {
       "type": "git",
       "url": "https://github.com/XDTrees/dsh-xdpool",
-      "commit": "536a2d2e6e2c57bd27d5bfb20d44346eb5f79df4"
+      "commit": "7f6bc305a29c5cf88b0e11f08c45ecbae9d5d1f2"
      },
      "engines": {
       "dsh": "0.1.5-rc.2"
@@ -597,11 +597,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797697366,
+     "publishTimestamp": 1797736919,
      "source": {
       "type": "git",
       "url": "https://github.com/dhicoc/dsh-reverse-skill",
-      "commit": "4fdf3bab377b8b22cce92034d52b99d2981a1b21"
+      "commit": "1df660ce3bdc4f54a5153f241888945680ba1b2e"
      },
      "engines": {
       "dsh": ">=0.1.7-rc.2"
@@ -717,7 +717,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797099256,
+     "publishTimestamp": 1797757884,
      "source": {
       "type": "git",
       "url": "https://github.com/Phant0Meow/dsh-meow-memory",
@@ -751,7 +751,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/cv-superding/dsh-deepseek-web-login",
-      "commit": "bda16cd9fc3eb18c4a93f174573086983fac79fe"
+      "commit": "5be6288199280d8f8c1ecf3c5caba613204b9d02"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -777,11 +777,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797677656,
+     "publishTimestamp": 1797780734,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
-      "commit": "d474b0ac361da8c899fb6200e7d2b0439a6fbc4a"
+      "commit": "09f1194b6b7101e6a64c437ef361d5b76a1b0f74"
      },
      "engines": {
       "dsh": ">=0.2.1-rc.5"
@@ -820,6 +820,36 @@
    ]
   },
   {
+   "name": "@keli-wen/cospan",
+   "title": {
+    "en": "cospan",
+    "zh": "cospan"
+   },
+   "description": {
+    "en": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
+    "zh": "把 Antigravity、Codex、Claude Code 和 DSH 接到同一个异步委派协议下，统一调度多个编程智能体。"
+   },
+   "author": "keli-wen",
+   "homepage": "https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/",
+   "repository": {
+    "url": "https://github.com/keli-wen/cospan"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1797768590,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/keli-wen/cospan",
+      "commit": "dca5dc32ac57a8e0025679d94c88befca3fe2455"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@fishquito7/dsh-skill-mcp-panel",
    "title": {
     "en": "dsh-skill-mcp-panel",
@@ -850,36 +880,6 @@
    ]
   },
   {
-   "name": "@keli-wen/cospan",
-   "title": {
-    "en": "cospan",
-    "zh": "cospan"
-   },
-   "description": {
-    "en": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
-    "zh": "把 Antigravity、Codex、Claude Code 和 DSH 接到同一个异步委派协议下，统一调度多个编程智能体。"
-   },
-   "author": "keli-wen",
-   "homepage": "https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/",
-   "repository": {
-    "url": "https://github.com/keli-wen/cospan"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797711924,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/keli-wen/cospan",
-      "commit": "1c229f6d7fcf378fae715fcaf71fa66518682982"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@inaringt-ofiicial/dsh-bili-humanism",
    "title": {
     "en": "dsh-bili-humanism",
@@ -897,7 +897,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1794922495,
+     "publishTimestamp": 1797752964,
      "source": {
       "type": "git",
       "url": "https://github.com/InariNGT-Ofiicial/dsh-bili-humanism",
@@ -987,11 +987,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797696208,
+     "publishTimestamp": 1797759903,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-auto-review",
-      "commit": "fca7e4553a5113e3298f4f10a29503a3a9356f3e"
+      "commit": "cc1b9500c1767a030ab46b69db946905f29396c1"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
@@ -1047,11 +1047,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797671070,
+     "publishTimestamp": 1797758121,
      "source": {
       "type": "git",
       "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume",
-      "commit": "bbe17fd93584fa2c62d5c143dc445a6c42e1eaa1"
+      "commit": "4135f08117cd68bf6af8ddbf18145ec5cc25bf50"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1167,11 +1167,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797696471,
+     "publishTimestamp": 1797759925,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-research-report",
-      "commit": "4ce5073b71de6b4070f5c714e2066483a557dd8c"
+      "commit": "c3d000aaffb2fcf12cad1dd15dd1fc01615b56b1"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
@@ -1291,7 +1291,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/lire1131/dsh-undo-savepoint",
-      "commit": "aedd2b98255b80c7c9ec242a814aaae20e98edcf"
+      "commit": "ca695a7fa8dd674284c3aea27bbeab0934860050"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1317,7 +1317,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797648904,
+     "publishTimestamp": 1797736606,
      "source": {
       "type": "git",
       "url": "https://github.com/gluztm/dsh-chief",
@@ -1441,7 +1441,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/hkkz9522/dsh-session-manager",
-      "commit": "5ee11ff25b3e0217230a722f5cef6e3b471fbb36"
+      "commit": "cc8e502a887293a1d1bc775d0c89cc6207f066f9"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1557,7 +1557,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797649921,
+     "publishTimestamp": 1797774320,
      "source": {
       "type": "git",
       "url": "https://github.com/2026heshao/dsh-armory",
@@ -1677,11 +1677,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797696570,
+     "publishTimestamp": 1797760018,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-memento",
-      "commit": "7efdbe280d12b1ff06ce8ea8c4b06da613bc20c7"
+      "commit": "1288ce844bd3759be8274c758f9f6148dd2e3bdb"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
@@ -1767,11 +1767,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797622894,
+     "publishTimestamp": 1797794123,
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "b40c4fc0782c493a4e156d670aee82cc3981cce6"
+      "commit": "e55425a07cd3518ffa3c2e3cb2c8edb81d5c71e7"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1827,11 +1827,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797696437,
+     "publishTimestamp": 1797759844,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-permission-rules",
-      "commit": "35ed4d09478460b7fe20b913b04455038a9d1c8e"
+      "commit": "eb742a911a948f8272fc0d64c46ef46ba89d26cb"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
@@ -1857,11 +1857,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797688450,
+     "publishTimestamp": 1797785201,
      "source": {
       "type": "git",
       "url": "https://github.com/Ianzhyh/workbuddy-to-dsh",
-      "commit": "dc319eb4ed2d05dbb5bb8ec10c21dce1b5dccd6c"
+      "commit": "9a94f2678144a1cb7ec447c5e561e045abb7128d"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -2170,6 +2170,36 @@
    ]
   },
   {
+   "name": "@john-walks-slow/dsh-inject",
+   "title": {
+    "en": "dsh-inject",
+    "zh": "dsh-inject"
+   },
+   "description": {
+    "en": "Advanced model-context injection and request-only rewriting for DeepSeek Harness with native Keysmith rules compatibility.",
+    "zh": "只改发给模型的请求副本，不碰会话记录和本地文件，随时开关无痕的上下文注入插件"
+   },
+   "author": "john-walks-slow",
+   "homepage": "https://www.npmjs.com/package/dsh-inject",
+   "repository": {
+    "url": "https://github.com/john-walks-slow/dsh-inject"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1794594462,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/john-walks-slow/dsh-inject",
+      "commit": "334b7a677e3f7673f934697611382d43e55c0ffa"
+     },
+     "engines": {
+      "dsh": "^0.2.1-rc.2"
+     }
+    }
+   ]
+  },
+  {
    "name": "@titanwings/dsh-automation",
    "title": {
     "en": "dsh-automation",
@@ -2251,40 +2281,10 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Vncntvx/dsh-zotero",
-      "commit": "7cc1c4bf510207a7fbcf37b2d7ec0d6eb83964c9"
+      "commit": "6fd5dab3aeecdbc8d96ade45b84fc475762c2c87"
      },
      "engines": {
       "dsh": ">=0.3.0-rc.4"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@john-walks-slow/dsh-inject",
-   "title": {
-    "en": "dsh-inject",
-    "zh": "dsh-inject"
-   },
-   "description": {
-    "en": "Advanced model-context injection and request-only rewriting for DeepSeek Harness with native Keysmith rules compatibility.",
-    "zh": "只改发给模型的请求副本，不碰会话记录和本地文件，随时开关无痕的上下文注入插件"
-   },
-   "author": "john-walks-slow",
-   "homepage": "https://www.npmjs.com/package/dsh-inject",
-   "repository": {
-    "url": "https://github.com/john-walks-slow/dsh-inject"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1794594462,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/john-walks-slow/dsh-inject",
-      "commit": "334b7a677e3f7673f934697611382d43e55c0ffa"
-     },
-     "engines": {
-      "dsh": "^0.2.1-rc.2"
      }
     }
    ]
@@ -2307,11 +2307,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797696413,
+     "publishTimestamp": 1797759890,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-mcp-panel",
-      "commit": "4d500cf62c05e781096b06b8428f9a5c1cd16428"
+      "commit": "3d01a4f044705fe544825f8ffd33837802df6cd9"
      },
      "engines": {
       "dsh": ">=0.2.2-0 <0.4.0-0"
