@@ -27,7 +27,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797932161,
+     "publishTimestamp": 1798024566,
      "source": {
       "type": "git",
       "url": "https://github.com/alchaincyf/nuwa-skill",
@@ -57,7 +57,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797932156,
+     "publishTimestamp": 1798024565,
      "source": {
       "type": "git",
       "url": "https://github.com/alchaincyf/huashu-design",
@@ -87,11 +87,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797955325,
+     "publishTimestamp": 1798037893,
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "f41c21b0ce7f5d845fa84f547bd3d76a44811b52"
+      "commit": "7dd3b4ecfcb7143478e80035815eb22b77bbe321"
      },
      "engines": {
       "dsh": "^0.3.0-rc.4"
@@ -147,11 +147,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797581112,
+     "publishTimestamp": 1798055633,
      "source": {
       "type": "git",
       "url": "https://github.com/QingYunA/answer-me-with-html",
-      "commit": "c68659545901507d99b9f0ed1d4d6397f591f2ce"
+      "commit": "0cb929d89232ab64a70c96620410f026a43b087a"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -267,7 +267,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797646476,
+     "publishTimestamp": 1798030090,
      "source": {
       "type": "git",
       "url": "https://github.com/yexi-by/dsh-unrestricted",
@@ -447,11 +447,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797511440,
+     "publishTimestamp": 1798041126,
      "source": {
       "type": "git",
       "url": "https://github.com/Han-1413141/dsh-cost-meter",
-      "commit": "3c2c78f4d76efc4090b7d6a59dbca3f692d6c46b"
+      "commit": "84233b421fedae97f531a1aed35b6feb471c1579"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -477,11 +477,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797970484,
+     "publishTimestamp": 1798045552,
      "source": {
       "type": "git",
       "url": "https://github.com/XDTrees/dsh-xdpool",
-      "commit": "741e4c63e0c8d5fcb6446db1cd06bbe582c8e7cf"
+      "commit": "cfa960a6d766765dce9fa76ed7f02fa2ae9aa981"
      },
      "engines": {
       "dsh": "0.1.5-rc.2"
@@ -537,14 +537,44 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797926717,
+     "publishTimestamp": 1798016072,
      "source": {
       "type": "git",
       "url": "https://github.com/V1ki/dsh-plugin-subscriptions",
-      "commit": "95526aa2afbd5741ac4b1db89c054d8e71511b1c"
+      "commit": "3aef10b10e8f4ae55819f66e7965e8defceccb4f"
      },
      "engines": {
       "dsh": "0.3.0-rc.1"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@dhicoc/dsh-reverse-skill",
+   "title": {
+    "en": "dsh-reverse-skill",
+    "zh": "dsh-reverse-skill"
+   },
+   "description": {
+    "en": "A DeepSeek Harness Cordis plugin that routes an 85-skill pack for reverse engineering and authorized security research.",
+    "zh": "内置 85 个逆向工程与授权安全研究技能包，帮你快速上手 CTF、渗透测试和安全分析。"
+   },
+   "author": "dhicoc",
+   "homepage": "https://github.com/dhicoc/dsh-reverse-skill",
+   "repository": {
+    "url": "https://github.com/dhicoc/dsh-reverse-skill"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1798029993,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/dhicoc/dsh-reverse-skill",
+      "commit": "ffc27f8e002a80a8986d4f942389a3f1736e22a1"
+     },
+     "engines": {
+      "dsh": ">=0.1.7-rc.2"
      }
     }
    ]
@@ -717,7 +747,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797951203,
+     "publishTimestamp": 1798048265,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
@@ -760,6 +790,36 @@
    ]
   },
   {
+   "name": "@keli-wen/cospan",
+   "title": {
+    "en": "cospan",
+    "zh": "cospan"
+   },
+   "description": {
+    "en": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
+    "zh": "把 Antigravity、Codex、Claude Code 和 DSH 接到同一个异步委派协议下，统一调度多个编程智能体。"
+   },
+   "author": "keli-wen",
+   "homepage": "https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/",
+   "repository": {
+    "url": "https://github.com/keli-wen/cospan"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1797881252,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/keli-wen/cospan",
+      "commit": "bc65fd98fff932cdfa18be3e93c3d50492899d05"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@yusaltyfish/dsh-onebot-qq",
    "title": {
     "en": "dsh-onebot-qq",
@@ -790,36 +850,6 @@
    ]
   },
   {
-   "name": "@keli-wen/cospan",
-   "title": {
-    "en": "cospan",
-    "zh": "cospan"
-   },
-   "description": {
-    "en": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
-    "zh": "把 Antigravity、Codex、Claude Code 和 DSH 接到同一个异步委派协议下，统一调度多个编程智能体。"
-   },
-   "author": "keli-wen",
-   "homepage": "https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/",
-   "repository": {
-    "url": "https://github.com/keli-wen/cospan"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797881252,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/keli-wen/cospan",
-      "commit": "dca5dc32ac57a8e0025679d94c88befca3fe2455"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@fishquito7/dsh-skill-mcp-panel",
    "title": {
     "en": "dsh-skill-mcp-panel",
@@ -837,11 +867,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797254649,
+     "publishTimestamp": 1798027879,
      "source": {
       "type": "git",
       "url": "https://github.com/Fishquito7/dsh-skill-mcp-panel",
-      "commit": "b2c2320642b4cead93fbd5c35012fa7bd207e344"
+      "commit": "2e7431c93b0557e52dddb052741c98d21d15c05f"
      },
      "engines": {
       "dsh": "^0.2.2-rc.1"
@@ -871,7 +901,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/InariNGT-Ofiicial/dsh-bili-humanism",
-      "commit": "97bd3902db671d92571fc03120d17bc565b992bc"
+      "commit": "936d47e888dacdb81c2a5a1f12a17ad312262274"
      },
      "engines": {
       "dsh": "0.2.1-rc.2"
@@ -961,7 +991,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-auto-review",
-      "commit": "9e41313a177f4baf52a52042e247ea81204b4a48"
+      "commit": "c2ca31875e22d749db46fd2219c22549355e70af"
      },
      "engines": {
       "dsh": "0.3.0-rc.4"
@@ -1047,11 +1077,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797933802,
+     "publishTimestamp": 1798019543,
      "source": {
       "type": "git",
       "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume",
-      "commit": "a0e8016cd0ef4404082dfc6ba56f31eeae8712ce"
+      "commit": "4e89859438002564c236fc0532365b36644dabdb"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1077,7 +1107,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797401474,
+     "publishTimestamp": 1798006271,
      "source": {
       "type": "git",
       "url": "https://github.com/Amakurai/dsh-liketavern",
@@ -1107,11 +1137,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797959013,
+     "publishTimestamp": 1798040778,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-industry-research",
-      "commit": "113a78f984b791b00e08e92cd70d8bfe7e215a2f"
+      "commit": "e37ed9c495d562955722b0d533514270f4b0051e"
      },
      "engines": {
       "dsh": "0.3.0-rc.4"
@@ -1210,6 +1240,36 @@
    ]
   },
   {
+   "name": "@gluztm/dsh-chief",
+   "title": {
+    "en": "dsh-chief",
+    "zh": "dsh-chief"
+   },
+   "description": {
+    "en": "AI 协作范式革命：你的AI助手，从管理对话到管理任务。对话可以换，任务接着做。任务线串起目标、任务板与工程档案，支持只读复核和项目记忆隔离。DeepSeek Harness task lines keep goals, boards and project notes across chats.",
+    "zh": "换对话也不丢任务，任务线串起目标、任务板和项目档案，还能只读复核、隔离项目记忆。"
+   },
+   "author": "gluztm",
+   "homepage": "https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/",
+   "repository": {
+    "url": "https://github.com/gluztm/dsh-chief"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1797736606,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/gluztm/dsh-chief",
+      "commit": "5674082ab2632197dfdecc3abd32b458c807d1d8"
+     },
+     "engines": {
+      "dsh": ">=0.2.2-rc.2"
+     }
+    }
+   ]
+  },
+  {
    "name": "@oriliz/dsh-mcp-apps-host",
    "title": {
     "en": "dsh-mcp-apps-host",
@@ -1235,36 +1295,6 @@
      },
      "engines": {
       "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@gluztm/dsh-chief",
-   "title": {
-    "en": "dsh-chief",
-    "zh": "dsh-chief"
-   },
-   "description": {
-    "en": "AI 协作范式革命：你的AI助手，从管理对话到管理任务。对话可以换，任务接着做。任务线串起目标、任务板与工程档案，支持只读复核和项目记忆隔离。DeepSeek Harness task lines keep goals, boards and project notes across chats.",
-    "zh": "换对话也不丢任务，任务线串起目标、任务板和项目档案，还能只读复核、隔离项目记忆。"
-   },
-   "author": "gluztm",
-   "homepage": "https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/",
-   "repository": {
-    "url": "https://github.com/gluztm/dsh-chief"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797736606,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/gluztm/dsh-chief",
-      "commit": "d100d222f623583d36ec8d42840d1e7289b004e7"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-rc.2"
      }
     }
    ]
@@ -1321,7 +1351,37 @@
      "source": {
       "type": "git",
       "url": "https://github.com/lire1131/dsh-undo-savepoint",
-      "commit": "cb33be68b7156b8efab9fd5907d63683d668d579"
+      "commit": "9a79988c927094c27510e491e8f4a89d3cccd473"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@hkkz9522/dsh-session-manager",
+   "title": {
+    "en": "dsh-session-manager",
+    "zh": "dsh-session-manager"
+   },
+   "description": {
+    "en": "DeepSeek Harness session and workspace manager —— Workspaces: archive and visibility. Sessions: move, migrate presets, delete, favorite, review later, prioritize, tag, and annotate. Batch operations. | DSH 会话与工作区管理——工作区：归档与显示。会话：跨工作区移动、预设迁移、删除；收藏、待回看、优先级、标签、备注。批量操作。",
+    "zh": "管理 DeepSeek Harness 会话，支持归档、删除、跨工作区移动，还能迁移智能体预设。"
+   },
+   "author": "hkkz9522",
+   "homepage": "https://github.com/hkkz9522/dsh-session-manager",
+   "repository": {
+    "url": "https://github.com/hkkz9522/dsh-session-manager"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1798029277,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/hkkz9522/dsh-session-manager",
+      "commit": "86090f6cceeaac4a57b5d366500c7156940b8b94"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1382,36 +1442,6 @@
       "type": "git",
       "url": "https://github.com/frostming/dsh-hongguo",
       "commit": "9c4823d496cef2d49928919a6511fb1a65317e4b"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@hkkz9522/dsh-session-manager",
-   "title": {
-    "en": "dsh-session-manager",
-    "zh": "dsh-session-manager"
-   },
-   "description": {
-    "en": "DeepSeek Harness session and workspace manager —— Workspaces: archive and visibility. Sessions: move, migrate presets, delete, favorite, review later, prioritize, tag, and annotate. Batch operations. | DSH 会话与工作区管理——工作区：归档与显示。会话：跨工作区移动、预设迁移、删除；收藏、待回看、优先级、标签、备注。批量操作。",
-    "zh": "管理 DeepSeek Harness 会话，支持归档、删除、跨工作区移动，还能迁移智能体预设。"
-   },
-   "author": "hkkz9522",
-   "homepage": "https://github.com/hkkz9522/dsh-session-manager",
-   "repository": {
-    "url": "https://github.com/hkkz9522/dsh-session-manager"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797867996,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/hkkz9522/dsh-session-manager",
-      "commit": "86090f6cceeaac4a57b5d366500c7156940b8b94"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1561,7 +1591,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/LayneChai/superpowers-dsh",
-      "commit": "5c57d32ef9b15a2d8256a794c273a10d40503a21"
+      "commit": "038f6840d644733fd09e5efd876e40ef34cca4d4"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1677,11 +1707,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797959065,
+     "publishTimestamp": 1798040756,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-memento",
-      "commit": "aa18f126ba03a42e8e3695a9e14dcb0475b5be2b"
+      "commit": "893b942570337321a11be7ca6516b153ffe4d583"
      },
      "engines": {
       "dsh": "0.3.0-rc.4"
@@ -1720,6 +1750,36 @@
    ]
   },
   {
+   "name": "@tabbit-browser/dsh-tabbit",
+   "title": {
+    "en": "dsh-tabbit",
+    "zh": "dsh-tabbit"
+   },
+   "description": {
+    "en": "Drive the user's Tabbit Browser from DSH via its Browser-owned, task-isolated Playwright CLI (`tabbit-cli`): bundled `tabbit-browser` skill, ≥1.9.0 runtime preflight, region-aware installer download, and persistent named task spaces (no Chrome/Ego/CDP fallback).",
+    "zh": "在 DSH 里直接操控 Tabbit 浏览器，自动完成网页操作任务。"
+   },
+   "author": "Tabbit-Browser",
+   "homepage": "https://www.tabbit.ai",
+   "repository": {
+    "url": "https://github.com/Tabbit-Browser/dsh-tabbit"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1796807687,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Tabbit-Browser/dsh-tabbit",
+      "commit": "84579bca331999259ce43bdb1c5a45be60c0ee6c"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@perrylink/dsh-permission-rules",
    "title": {
     "en": "dsh-permission-rules",
@@ -1737,11 +1797,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797959093,
+     "publishTimestamp": 1798040687,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-permission-rules",
-      "commit": "550e077c6cdd08c5431a0541db4e4d4b007b365d"
+      "commit": "da91031c6561ff5ec18233e3de51b95425ffb525"
      },
      "engines": {
       "dsh": "0.3.0-rc.4"
@@ -1797,41 +1857,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797892269,
+     "publishTimestamp": 1798058152,
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "7ffd898ca53c908ed2e4f29fb61ae639cad11d01"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@tabbit-browser/dsh-tabbit",
-   "title": {
-    "en": "dsh-tabbit",
-    "zh": "dsh-tabbit"
-   },
-   "description": {
-    "en": "Drive the user's Tabbit Browser from DSH via its Browser-owned, task-isolated Playwright CLI (`tabbit-cli`): bundled `tabbit-browser` skill, ≥1.9.0 runtime preflight, region-aware installer download, and persistent named task spaces (no Chrome/Ego/CDP fallback).",
-    "zh": "在 DSH 里直接操控 Tabbit 浏览器，自动完成网页操作任务。"
-   },
-   "author": "Tabbit-Browser",
-   "homepage": "https://www.tabbit.ai",
-   "repository": {
-    "url": "https://github.com/Tabbit-Browser/dsh-tabbit"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1796807687,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Tabbit-Browser/dsh-tabbit",
-      "commit": "84579bca331999259ce43bdb1c5a45be60c0ee6c"
+      "commit": "daac06218cd7fa97c3d13ea08d248c94edb2d5dd"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1857,11 +1887,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797940527,
+     "publishTimestamp": 1798038562,
      "source": {
       "type": "git",
       "url": "https://github.com/Ianzhyh/workbuddy-to-dsh",
-      "commit": "d171a220eb5613aa0a1fc48fbf84afcdca315b23"
+      "commit": "9105efc2794faa5e9fe08bc6d596a914ab2817e3"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1990,36 +2020,6 @@
    ]
   },
   {
-   "name": "@rosynb666/dsh-whale-catch",
-   "title": {
-    "en": "dsh-whale-catch",
-    "zh": "dsh-whale-catch"
-   },
-   "description": {
-    "en": "深海鱼篓：给 DeepSeek Harness 的零登记交付物篮子——右侧栏 Document Preview 预览、行内差异、搜索排序、一键打包 zip 与归档。Zero-registration deliverable basket for DeepSeek Harness.",
-    "zh": "本场会话产出的文件自动收进鱼篓，右侧栏预览、看差异、一键打包 zip 或归档，不用手动登记。"
-   },
-   "author": "Rosynb666",
-   "homepage": "https://npmjs.com/package/dsh-whale-catch",
-   "repository": {
-    "url": "https://github.com/Rosynb666/dsh-whale-catch"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797440069,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Rosynb666/dsh-whale-catch",
-      "commit": "7ce8c109e0117e3522602a5a7061a269baa311ac"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@tasihi89/dsh-talk-map",
    "title": {
     "en": "dsh-talk-map",
@@ -2050,28 +2050,28 @@
    ]
   },
   {
-   "name": "@sanqi-normal/dsh-webui-market-plugin",
+   "name": "@rosynb666/dsh-whale-catch",
    "title": {
-    "en": "dsh-webui-market-plugin",
-    "zh": "dsh-webui-market-plugin"
+    "en": "dsh-whale-catch",
+    "zh": "dsh-whale-catch"
    },
    "description": {
-    "en": "dsh Web GUI 社区插件市场：浏览 awesome-dsh-plugin.com 插件目录，一键安装/卸载到 profile。Community plugin market for the DeepSeek Harness (dsh) web GUI: browse, install and uninstall plugins into a profile.",
-    "zh": "在 dsh Web 界面里直接逛社区插件市场，看中哪个一键装进 profile，不想要了也能随手卸掉。"
+    "en": "深海鱼篓：给 DeepSeek Harness 的零登记交付物篮子——右侧栏 Document Preview 预览、行内差异、搜索排序、一键打包 zip 与归档。Zero-registration deliverable basket for DeepSeek Harness.",
+    "zh": "本场会话产出的文件自动收进鱼篓，右侧栏预览、看差异、一键打包 zip 或归档，不用手动登记。"
    },
-   "author": "Sanqi-normal",
-   "homepage": "https://github.com/Sanqi-normal/dsh-webui-market-plugin",
+   "author": "Rosynb666",
+   "homepage": "https://npmjs.com/package/dsh-whale-catch",
    "repository": {
-    "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin"
+    "url": "https://github.com/Rosynb666/dsh-whale-catch"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1787376980,
+     "publishTimestamp": 1798044851,
      "source": {
       "type": "git",
-      "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin",
-      "commit": "f0cfc501a9e66b3c77da37e346d311d092cb1e41"
+      "url": "https://github.com/Rosynb666/dsh-whale-catch",
+      "commit": "7ce8c109e0117e3522602a5a7061a269baa311ac"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -2110,58 +2110,28 @@
    ]
   },
   {
-   "name": "@luminousyyh/skill-wb-exec",
+   "name": "@sanqi-normal/dsh-webui-market-plugin",
    "title": {
-    "en": "skill-wb-exec",
-    "zh": "skill-wb-exec"
+    "en": "dsh-webui-market-plugin",
+    "zh": "dsh-webui-market-plugin"
    },
    "description": {
-    "en": "Delegate bounded coding tasks to a headless WorkBuddy/CodeBuddy CLI agent from DeepSeek Harness — structured result, real diff, path whitelist and worktree isolation.",
-    "zh": "把有限的编码任务交给后台 CLI 代理执行，自动返回结构化结果和真实 diff，省心又安全。"
+    "en": "dsh Web GUI 社区插件市场：浏览 awesome-dsh-plugin.com 插件目录，一键安装/卸载到 profile。Community plugin market for the DeepSeek Harness (dsh) web GUI: browse, install and uninstall plugins into a profile.",
+    "zh": "在 dsh Web 界面里直接逛社区插件市场，看中哪个一键装进 profile，不想要了也能随手卸掉。"
    },
-   "author": "Luminousyyh",
-   "homepage": "https://github.com/Luminousyyh/skill-wb-exec",
+   "author": "Sanqi-normal",
+   "homepage": "https://github.com/Sanqi-normal/dsh-webui-market-plugin",
    "repository": {
-    "url": "https://github.com/Luminousyyh/skill-wb-exec"
+    "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1794156537,
+     "publishTimestamp": 1787376980,
      "source": {
       "type": "git",
-      "url": "https://github.com/Luminousyyh/skill-wb-exec",
-      "commit": "f02c7f259bab490722dc2f2adc41481500cfd61d"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@andersen216/dsh-whale-girl-live2d",
-   "title": {
-    "en": "dsh-whale-girl-live2d",
-    "zh": "dsh-whale-girl-live2d"
-   },
-   "description": {
-    "en": "🐋 鲸鱼娘桌宠 · Whale Girl Live2D —— DSH（DeepSeek Harness）Web 界面里的 Live2D 桌宠：跟着 agent 的真实状态换表情与动作，点一下就能直接跟 agent 说话，右键是钱包。A Live2D desktop pet for the DSH Web UI. 安装 Install: dsh plugin --profile web add github:Andersen216/dsh-whale-girl-live2d",
-    "zh": "DSH 网页界面里的鲸鱼娘 Live2D 桌宠，跟着 agent 状态变表情动作，点一下就能聊天，右键开钱包。"
-   },
-   "author": "Andersen216",
-   "homepage": "https://github.com/Andersen216/dsh-whale-girl-live2d#-安装--install",
-   "repository": {
-    "url": "https://github.com/Andersen216/dsh-whale-girl-live2d"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1792514475,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Andersen216/dsh-whale-girl-live2d",
-      "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0"
+      "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin",
+      "commit": "f0cfc501a9e66b3c77da37e346d311d092cb1e41"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -2230,28 +2200,58 @@
    ]
   },
   {
-   "name": "@titanwings/dsh-automation",
+   "name": "@andersen216/dsh-whale-girl-live2d",
    "title": {
-    "en": "dsh-automation",
-    "zh": "dsh-automation"
+    "en": "dsh-whale-girl-live2d",
+    "zh": "dsh-whale-girl-live2d"
    },
    "description": {
-    "en": "DSH 自动化插件：让 Coding 任务按计划在全新 Agent Session 中运行，并由用户或 Agent 创建和管理定时任务。 / Run coding tasks in fresh Agent sessions and manage schedules from DSH Web or an Agent.",
-    "zh": "定时在全新 Agent 会话中自动运行 Coding 任务，支持在网页或通过 Agent 灵活创建和管理计划任务。"
+    "en": "🐋 鲸鱼娘桌宠 · Whale Girl Live2D —— DSH（DeepSeek Harness）Web 界面里的 Live2D 桌宠：跟着 agent 的真实状态换表情与动作，点一下就能直接跟 agent 说话，右键是钱包。A Live2D desktop pet for the DSH Web UI. 安装 Install: dsh plugin --profile web add github:Andersen216/dsh-whale-girl-live2d",
+    "zh": "DSH 网页界面里的鲸鱼娘 Live2D 桌宠，跟着 agent 状态变表情动作，点一下就能聊天，右键开钱包。"
    },
-   "author": "titanwings",
-   "homepage": "https://github.com/titanwings/dsh-automation",
+   "author": "Andersen216",
+   "homepage": "https://github.com/Andersen216/dsh-whale-girl-live2d#-安装--install",
    "repository": {
-    "url": "https://github.com/titanwings/dsh-automation"
+    "url": "https://github.com/Andersen216/dsh-whale-girl-live2d"
    },
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1788869348,
+     "publishTimestamp": 1792514475,
      "source": {
       "type": "git",
-      "url": "https://github.com/titanwings/dsh-automation",
-      "commit": "0d73a4e03639d4f63d0771ae4490e2718b7e7aa0"
+      "url": "https://github.com/Andersen216/dsh-whale-girl-live2d",
+      "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@luminousyyh/skill-wb-exec",
+   "title": {
+    "en": "skill-wb-exec",
+    "zh": "skill-wb-exec"
+   },
+   "description": {
+    "en": "Delegate bounded coding tasks to a headless WorkBuddy/CodeBuddy CLI agent from DeepSeek Harness — structured result, real diff, path whitelist and worktree isolation.",
+    "zh": "把有限的编码任务交给后台 CLI 代理执行，自动返回结构化结果和真实 diff，省心又安全。"
+   },
+   "author": "Luminousyyh",
+   "homepage": "https://github.com/Luminousyyh/skill-wb-exec",
+   "repository": {
+    "url": "https://github.com/Luminousyyh/skill-wb-exec"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1794156537,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Luminousyyh/skill-wb-exec",
+      "commit": "f02c7f259bab490722dc2f2adc41481500cfd61d"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -2290,6 +2290,36 @@
    ]
   },
   {
+   "name": "@titanwings/dsh-automation",
+   "title": {
+    "en": "dsh-automation",
+    "zh": "dsh-automation"
+   },
+   "description": {
+    "en": "DSH 自动化插件：让 Coding 任务按计划在全新 Agent Session 中运行，并由用户或 Agent 创建和管理定时任务。 / Run coding tasks in fresh Agent sessions and manage schedules from DSH Web or an Agent.",
+    "zh": "定时在全新 Agent 会话中自动运行 Coding 任务，支持在网页或通过 Agent 灵活创建和管理计划任务。"
+   },
+   "author": "titanwings",
+   "homepage": "https://github.com/titanwings/dsh-automation",
+   "repository": {
+    "url": "https://github.com/titanwings/dsh-automation"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1788869348,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/titanwings/dsh-automation",
+      "commit": "0d73a4e03639d4f63d0771ae4490e2718b7e7aa0"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
    "name": "@unclek/dsh-think-translate",
    "title": {
     "en": "dsh-think-translate",
@@ -2311,7 +2341,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/UncleK/dsh-think-translate",
-      "commit": "7ce75e7739cd23cf2413ce13583bb08500ba4d92"
+      "commit": "838225bd9e80a6bf43e49a392824b62db17546f9"
      },
      "engines": {
       "dsh": ">=0.1.0-rc.6"
@@ -2367,44 +2397,14 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797955131,
+     "publishTimestamp": 1797989476,
      "source": {
       "type": "git",
       "url": "https://github.com/drscrewdriver/dsh-browser-cdp",
-      "commit": "5406738434ebd04ac001dfae98a7a9c9945d9e56"
+      "commit": "86440bf66bbcccddb63f9311a51da527522ae8dc"
      },
      "engines": {
       "dsh": "^0.2.1-rc.3"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@01men/ybkkasi",
-   "title": {
-    "en": "ybkkasi",
-    "zh": "ybkkasi"
-   },
-   "description": {
-    "en": "Enterprise AI asset governance: registers MCP servers, skills, agents, AI apps, model channels, SaaS connectors and NAS storage in one self-hosted ledger with lifecycle state machines, per-tool RBAC, department x agent x skill cost attribution, dependency topology and an append-only audit trail.",
-    "zh": "把 MCP 服务器、技能、智能体等 AI 资产统一管起来，自部署、带权限和成本核算，还能审计。"
-   },
-   "author": "01men",
-   "homepage": "https://demo.ybkkasi.com/launch",
-   "repository": {
-    "url": "https://github.com/01men/ybkkasi"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797897658,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/01men/ybkkasi",
-      "commit": "c49c8275792b987896b30fb0ac3fd7962536a67e"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
      }
     }
    ]
