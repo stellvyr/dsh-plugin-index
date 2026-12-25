@@ -31,7 +31,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/alchaincyf/nuwa-skill",
-      "commit": "c012a1adc62fe545d1d78119e75df0a96c12dd84"
+      "commit": "27dbc7188ce32847eb944c5e2971a63f996b7614"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -61,7 +61,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/alchaincyf/huashu-design",
-      "commit": "7dbb8799f0efe46c97f0845505eef3ec6baee3ec"
+      "commit": "a2a4e94041c445cf87ff3d1d316c40c10178c305"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -87,11 +87,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798037893,
+     "publishTimestamp": 1798127388,
      "source": {
       "type": "git",
       "url": "https://github.com/zhu1090093659/dsh-web",
-      "commit": "7dd3b4ecfcb7143478e80035815eb22b77bbe321"
+      "commit": "fba20864f09d2b75dae6a53a52a95a2d215957ed"
      },
      "engines": {
       "dsh": "^0.3.0-rc.4"
@@ -147,7 +147,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798055633,
+     "publishTimestamp": 1798113915,
      "source": {
       "type": "git",
       "url": "https://github.com/QingYunA/answer-me-with-html",
@@ -211,7 +211,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/helloHub1212/dsh-windows-mcp",
-      "commit": "bd706441898c74d67e4f0e374e29094d12ff4965"
+      "commit": "de0c45f626dc5ed0c066a0ae63e5a0c6aeb1c2c2"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -447,11 +447,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798041126,
+     "publishTimestamp": 1798123935,
      "source": {
       "type": "git",
       "url": "https://github.com/Han-1413141/dsh-cost-meter",
-      "commit": "84233b421fedae97f531a1aed35b6feb471c1579"
+      "commit": "4124babe216847bbb630074af13c36b32792986a"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -477,14 +477,44 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798045552,
+     "publishTimestamp": 1798139537,
      "source": {
       "type": "git",
       "url": "https://github.com/XDTrees/dsh-xdpool",
-      "commit": "cfa960a6d766765dce9fa76ed7f02fa2ae9aa981"
+      "commit": "2e20b566c0fd538be19ce12d3182023807582360"
      },
      "engines": {
       "dsh": "0.1.5-rc.2"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@v1ki/dsh-plugin-subscriptions",
+   "title": {
+    "en": "dsh-plugin-subscriptions",
+    "zh": "dsh-plugin-subscriptions"
+   },
+   "description": {
+    "en": "Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys",
+    "zh": "把 ChatGPT、Claude 和 Grok 的订阅账号直接当 DeepSeek Harness 的模型用，网页里 OAuth 登录就行，不用 API key。"
+   },
+   "author": "V1ki",
+   "homepage": "https://github.com/V1ki/dsh-plugin-subscriptions",
+   "repository": {
+    "url": "https://github.com/V1ki/dsh-plugin-subscriptions"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1798076256,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/V1ki/dsh-plugin-subscriptions",
+      "commit": "3aef10b10e8f4ae55819f66e7965e8defceccb4f"
+     },
+     "engines": {
+      "dsh": "0.3.0-rc.1"
      }
     }
    ]
@@ -520,36 +550,6 @@
    ]
   },
   {
-   "name": "@v1ki/dsh-plugin-subscriptions",
-   "title": {
-    "en": "dsh-plugin-subscriptions",
-    "zh": "dsh-plugin-subscriptions"
-   },
-   "description": {
-    "en": "Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys",
-    "zh": "把 ChatGPT、Claude 和 Grok 的订阅账号直接当 DeepSeek Harness 的模型用，网页里 OAuth 登录就行，不用 API key。"
-   },
-   "author": "V1ki",
-   "homepage": "https://github.com/V1ki/dsh-plugin-subscriptions",
-   "repository": {
-    "url": "https://github.com/V1ki/dsh-plugin-subscriptions"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1798016072,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/V1ki/dsh-plugin-subscriptions",
-      "commit": "3aef10b10e8f4ae55819f66e7965e8defceccb4f"
-     },
-     "engines": {
-      "dsh": "0.3.0-rc.1"
-     }
-    }
-   ]
-  },
-  {
    "name": "@dhicoc/dsh-reverse-skill",
    "title": {
     "en": "dsh-reverse-skill",
@@ -567,7 +567,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798029993,
+     "publishTimestamp": 1798079541,
      "source": {
       "type": "git",
       "url": "https://github.com/dhicoc/dsh-reverse-skill",
@@ -747,11 +747,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798048265,
+     "publishTimestamp": 1798116000,
      "source": {
       "type": "git",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
-      "commit": "94b9760c2e647162fb25c87f80c827a0a4bbb907"
+      "commit": "c2a8600ce61628de6b42b56254b3d0956cbf7497"
      },
      "engines": {
       "dsh": ">=0.2.1-rc.5"
@@ -807,7 +807,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797881252,
+     "publishTimestamp": 1798119814,
      "source": {
       "type": "git",
       "url": "https://github.com/keli-wen/cospan",
@@ -867,7 +867,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798027879,
+     "publishTimestamp": 1798107335,
      "source": {
       "type": "git",
       "url": "https://github.com/Fishquito7/dsh-skill-mcp-panel",
@@ -875,36 +875,6 @@
      },
      "engines": {
       "dsh": "^0.2.2-rc.1"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@inaringt-ofiicial/dsh-bili-humanism",
-   "title": {
-    "en": "dsh-bili-humanism",
-    "zh": "dsh-bili-humanism"
-   },
-   "description": {
-    "en": "用多彩的人类世界，训练 DSH 的人格：默认积累信笺反思于专用 human-world.md；允许通过 DSH 与外部插件接驳。历史、收藏、点赞与投币独立默认关闭；本项目不提供评论接口。",
-    "zh": "用B站多彩内容训练DSH人格，默认把信笺反思积累到专用文件，历史收藏点赞投币默认关闭。"
-   },
-   "author": "InariNGT-Ofiicial",
-   "homepage": "https://github.com/InariNGT-Ofiicial/dsh-bili-humanism",
-   "repository": {
-    "url": "https://github.com/InariNGT-Ofiicial/dsh-bili-humanism"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797752964,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/InariNGT-Ofiicial/dsh-bili-humanism",
-      "commit": "936d47e888dacdb81c2a5a1f12a17ad312262274"
-     },
-     "engines": {
-      "dsh": "0.2.1-rc.2"
      }
     }
    ]
@@ -935,6 +905,36 @@
      },
      "engines": {
       "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@inaringt-ofiicial/dsh-bili-humanism",
+   "title": {
+    "en": "dsh-bili-humanism",
+    "zh": "dsh-bili-humanism"
+   },
+   "description": {
+    "en": "用多彩的人类世界，训练 DSH 的人格：默认积累信笺反思于专用 human-world.md；允许通过 DSH 与外部插件接驳。历史、收藏、点赞与投币独立默认关闭；本项目不提供评论接口。",
+    "zh": "用B站多彩内容训练DSH人格，默认把信笺反思积累到专用文件，历史收藏点赞投币默认关闭。"
+   },
+   "author": "InariNGT-Ofiicial",
+   "homepage": "https://github.com/InariNGT-Ofiicial/dsh-bili-humanism",
+   "repository": {
+    "url": "https://github.com/InariNGT-Ofiicial/dsh-bili-humanism"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1798103404,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/InariNGT-Ofiicial/dsh-bili-humanism",
+      "commit": "936d47e888dacdb81c2a5a1f12a17ad312262274"
+     },
+     "engines": {
+      "dsh": "0.2.1-rc.2"
      }
     }
    ]
@@ -987,11 +987,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797957207,
+     "publishTimestamp": 1798106961,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-auto-review",
-      "commit": "c2ca31875e22d749db46fd2219c22549355e70af"
+      "commit": "f397587e652b4462fe103794b657349afbdd28dc"
      },
      "engines": {
       "dsh": "0.3.0-rc.4"
@@ -1077,11 +1077,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798019543,
+     "publishTimestamp": 1798107109,
      "source": {
       "type": "git",
       "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume",
-      "commit": "4e89859438002564c236fc0532365b36644dabdb"
+      "commit": "4ebe21bafbfff8da38a595cc1680b6829d4e8171"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1137,11 +1137,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798040778,
+     "publishTimestamp": 1798107156,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-industry-research",
-      "commit": "e37ed9c495d562955722b0d533514270f4b0051e"
+      "commit": "8923262e1b04e31556f9d2620d661301a2312a20"
      },
      "engines": {
       "dsh": "0.3.0-rc.4"
@@ -1171,7 +1171,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/HsiangNianian/dsh-auto-continue",
-      "commit": "3c8960fdcde034a6aeb6371037b1ef3d44329ff7"
+      "commit": "68660fbf68d6b5a621e9ab9d28e6f718bd3ee90c"
      },
      "engines": {
       "dsh": "0.3.0-rc.1"
@@ -1201,7 +1201,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-research-report",
-      "commit": "0a8f5ba6f8d0f7042823c4f4304da7c2444d25bd"
+      "commit": "6aa54595d7402254722bbe86451cd167c3f1ca80"
      },
      "engines": {
       "dsh": "0.3.0-rc.4"
@@ -1246,7 +1246,7 @@
     "zh": "dsh-chief"
    },
    "description": {
-    "en": "AI 协作范式革命：你的AI助手，从管理对话到管理任务。对话可以换，任务接着做。任务线串起目标、任务板与工程档案，支持只读复核和项目记忆隔离。DeepSeek Harness task lines keep goals, boards and project notes across chats.",
+    "en": "说出想要的结果，拿到能用的成品。DSH 参谋长 4.0 全面重构：一个入口，主对话、顾问与子代理在后台协作，交付可预览、可改版、可导出的成品。DeepSeek Harness plugin: say what you want, get a finished result.",
     "zh": "换对话也不丢任务，任务线串起目标、任务板和项目档案，还能只读复核、隔离项目记忆。"
    },
    "author": "gluztm",
@@ -1257,11 +1257,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797736606,
+     "publishTimestamp": 1798095525,
      "source": {
       "type": "git",
       "url": "https://github.com/gluztm/dsh-chief",
-      "commit": "5674082ab2632197dfdecc3abd32b458c807d1d8"
+      "commit": "68a38989ebb05b69e724b0be38b415512ffcd015"
      },
      "engines": {
       "dsh": ">=0.2.2-rc.2"
@@ -1347,7 +1347,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797949469,
+     "publishTimestamp": 1798128322,
      "source": {
       "type": "git",
       "url": "https://github.com/lire1131/dsh-undo-savepoint",
@@ -1390,36 +1390,6 @@
    ]
   },
   {
-   "name": "@e2mcc/dsh-popout-sidebar",
-   "title": {
-    "en": "dsh-popout-sidebar",
-    "zh": "dsh-popout-sidebar"
-   },
-   "description": {
-    "en": "A sidebar can pop out a separate browser tab (drag it to another monitor)",
-    "zh": "侧边栏展示文件树和产物，支持多种预览，还能弹出成独立标签页拖到别的显示器看。"
-   },
-   "author": "e2mcc",
-   "homepage": "https://github.com/e2mcc/dsh-popout-sidebar",
-   "repository": {
-    "url": "https://github.com/e2mcc/dsh-popout-sidebar"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1791656733,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/e2mcc/dsh-popout-sidebar",
-      "commit": "f2c72d6b39df536072c075b1f0c55eff84b12e77"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
    "name": "@frostming/dsh-hongguo",
    "title": {
     "en": "dsh-hongguo",
@@ -1442,6 +1412,36 @@
       "type": "git",
       "url": "https://github.com/frostming/dsh-hongguo",
       "commit": "9c4823d496cef2d49928919a6511fb1a65317e4b"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@e2mcc/dsh-popout-sidebar",
+   "title": {
+    "en": "dsh-popout-sidebar",
+    "zh": "dsh-popout-sidebar"
+   },
+   "description": {
+    "en": "A sidebar can pop out a separate browser tab (drag it to another monitor)",
+    "zh": "侧边栏展示文件树和产物，支持多种预览，还能弹出成独立标签页拖到别的显示器看。"
+   },
+   "author": "e2mcc",
+   "homepage": "https://github.com/e2mcc/dsh-popout-sidebar",
+   "repository": {
+    "url": "https://github.com/e2mcc/dsh-popout-sidebar"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1791656733,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/e2mcc/dsh-popout-sidebar",
+      "commit": "f2c72d6b39df536072c075b1f0c55eff84b12e77"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1587,7 +1587,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1796102269,
+     "publishTimestamp": 1798117694,
      "source": {
       "type": "git",
       "url": "https://github.com/LayneChai/superpowers-dsh",
@@ -1707,11 +1707,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798040756,
+     "publishTimestamp": 1798107062,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-memento",
-      "commit": "893b942570337321a11be7ca6516b153ffe4d583"
+      "commit": "9bbe67e55d5dfa2a64866667ee62180d3d946e45"
      },
      "engines": {
       "dsh": "0.3.0-rc.4"
@@ -1797,11 +1797,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798040687,
+     "publishTimestamp": 1798107040,
      "source": {
       "type": "git",
       "url": "https://github.com/PerryLink/dsh-permission-rules",
-      "commit": "da91031c6561ff5ec18233e3de51b95425ffb525"
+      "commit": "fb68bfb72669add3466d7bba63fb66ad7bca201a"
      },
      "engines": {
       "dsh": "0.3.0-rc.4"
@@ -1861,7 +1861,7 @@
      "source": {
       "type": "git",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-      "commit": "daac06218cd7fa97c3d13ea08d248c94edb2d5dd"
+      "commit": "8e423af58706a3eebe633fb06b549932e2607014"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -1887,11 +1887,11 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1798038562,
+     "publishTimestamp": 1798116745,
      "source": {
       "type": "git",
       "url": "https://github.com/Ianzhyh/workbuddy-to-dsh",
-      "commit": "9105efc2794faa5e9fe08bc6d596a914ab2817e3"
+      "commit": "7557ff131a5d9b54e4984538258dd7c737dc4394"
      },
      "engines": {
       "dsh": ">=0.1.0"
@@ -2080,6 +2080,36 @@
    ]
   },
   {
+   "name": "@vncntvx/dsh-zotero",
+   "title": {
+    "en": "dsh-zotero",
+    "zh": "dsh-zotero"
+   },
+   "description": {
+    "en": "DeepSeek Harness plugin for Zotero libraries. AI-native research workflows for finding and reading papers in chat, checking source passages in the Literature Trail, and browsing and citing papers in the Literature Panel.",
+    "zh": "将 Zotero 文献管理接入 DeepSeek Harness，方便 AI 助手读取和引用你的文献库。"
+   },
+   "author": "Vncntvx",
+   "homepage": "https://github.com/Vncntvx/dsh-zotero",
+   "repository": {
+    "url": "https://github.com/Vncntvx/dsh-zotero"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1797903224,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/Vncntvx/dsh-zotero",
+      "commit": "23bb506dc0095d566600ada077076b91917fd5a6"
+     },
+     "engines": {
+      "dsh": ">=0.3.0-rc.4"
+     }
+    }
+   ]
+  },
+  {
    "name": "@louke6572/dsh-dfy",
    "title": {
     "en": "dsh-Dfy",
@@ -2230,66 +2260,6 @@
    ]
   },
   {
-   "name": "@luminousyyh/skill-wb-exec",
-   "title": {
-    "en": "skill-wb-exec",
-    "zh": "skill-wb-exec"
-   },
-   "description": {
-    "en": "Delegate bounded coding tasks to a headless WorkBuddy/CodeBuddy CLI agent from DeepSeek Harness — structured result, real diff, path whitelist and worktree isolation.",
-    "zh": "把有限的编码任务交给后台 CLI 代理执行，自动返回结构化结果和真实 diff，省心又安全。"
-   },
-   "author": "Luminousyyh",
-   "homepage": "https://github.com/Luminousyyh/skill-wb-exec",
-   "repository": {
-    "url": "https://github.com/Luminousyyh/skill-wb-exec"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1794156537,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Luminousyyh/skill-wb-exec",
-      "commit": "f02c7f259bab490722dc2f2adc41481500cfd61d"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@vncntvx/dsh-zotero",
-   "title": {
-    "en": "dsh-zotero",
-    "zh": "dsh-zotero"
-   },
-   "description": {
-    "en": "DeepSeek Harness plugin for Zotero libraries. AI-native research workflows for finding and reading papers in chat, checking source passages in the Literature Trail, and browsing and citing papers in the Literature Panel.",
-    "zh": "将 Zotero 文献管理接入 DeepSeek Harness，方便 AI 助手读取和引用你的文献库。"
-   },
-   "author": "Vncntvx",
-   "homepage": "https://github.com/Vncntvx/dsh-zotero",
-   "repository": {
-    "url": "https://github.com/Vncntvx/dsh-zotero"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1797903224,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/Vncntvx/dsh-zotero",
-      "commit": "b8e02f9aa6a7aa300f9083e8cec549357786024d"
-     },
-     "engines": {
-      "dsh": ">=0.3.0-rc.4"
-     }
-    }
-   ]
-  },
-  {
    "name": "@titanwings/dsh-automation",
    "title": {
     "en": "dsh-automation",
@@ -2337,7 +2307,7 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797078192,
+     "publishTimestamp": 1798084409,
      "source": {
       "type": "git",
       "url": "https://github.com/UncleK/dsh-think-translate",
@@ -2345,36 +2315,6 @@
      },
      "engines": {
       "dsh": ">=0.1.0-rc.6"
-     }
-    }
-   ]
-  },
-  {
-   "name": "@northgatechat/dsh-think-game",
-   "title": {
-    "en": "dsh-think-game",
-    "zh": "dsh-think-game"
-   },
-   "description": {
-    "en": "Inline mini-game arcade for DSH streaming reasoning / 流式思考下方的轻量小游戏（7 款游戏，自动暂停/淡出，可继续上一局）",
-    "zh": "在流式思考模块下方自动弹出小游戏面板，边等边玩，思考结束自动暂停，还能接着上一局继续。"
-   },
-   "author": "NorthGateChat",
-   "homepage": "https://github.com/NorthGateChat/dsh-think-game",
-   "repository": {
-    "url": "https://github.com/NorthGateChat/dsh-think-game"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1794170090,
-     "source": {
-      "type": "git",
-      "url": "https://github.com/NorthGateChat/dsh-think-game",
-      "commit": "12be73781405933c8ba2db4eeb5084f994c6bb2b"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
      }
     }
    ]
@@ -2397,14 +2337,74 @@
    "versions": [
     {
      "version": "0.1.0",
-     "publishTimestamp": 1797989476,
+     "publishTimestamp": 1798129068,
      "source": {
       "type": "git",
       "url": "https://github.com/drscrewdriver/dsh-browser-cdp",
-      "commit": "86440bf66bbcccddb63f9311a51da527522ae8dc"
+      "commit": "c484f14ea42da17109a6e806ac1839e7aeec572c"
      },
      "engines": {
       "dsh": "^0.2.1-rc.3"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@cheshirejcat/blender",
+   "title": {
+    "en": "blender",
+    "zh": "blender"
+   },
+   "description": {
+    "en": "DeepSeek Harness plugin for complete Blender 3D modeling, reconstruction, rendering, validation, and export workflows",
+    "zh": "让 DeepSeek Harness 直接驱动 Blender，搞定 3D 建模、重建、渲染、验证和导出的一站式工作流。"
+   },
+   "author": "CheshireJCat",
+   "homepage": "https://www.npmjs.com/package/dsh-blender",
+   "repository": {
+    "url": "https://github.com/CheshireJCat/blender"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1792824256,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/CheshireJCat/blender",
+      "commit": "1441134b2281bc7c473e95af41fcc5cc6f0757b6"
+     },
+     "engines": {
+      "dsh": "0.1.0-rc.6"
+     }
+    }
+   ]
+  },
+  {
+   "name": "@tonyzdev/dsh-session-messaging",
+   "title": {
+    "en": "dsh-session-messaging",
+    "zh": "dsh-session-messaging"
+   },
+   "description": {
+    "en": "DeepSeek Harness plugin: let top-level sessions find, message, and spawn each other (session_list / session_send_message / session_create) · 支持一句话让 DSH 自动安装",
+    "zh": "让 DSH 会话之间互相找得到、发消息、开新会话派活，多会话协作更顺手。"
+   },
+   "author": "tonyzdev",
+   "homepage": "https://github.com/tonyzdev/dsh-session-messaging",
+   "repository": {
+    "url": "https://github.com/tonyzdev/dsh-session-messaging"
+   },
+   "versions": [
+    {
+     "version": "0.1.0",
+     "publishTimestamp": 1793822142,
+     "source": {
+      "type": "git",
+      "url": "https://github.com/tonyzdev/dsh-session-messaging",
+      "commit": "69a97309ab3462249bdd02802d700ed93d08c55f"
+     },
+     "engines": {
+      "dsh": ">=0.1.0"
      }
     }
    ]
